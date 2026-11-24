@@ -183,7 +183,8 @@ for ax in axes.ravel():
     for s in ["top", "right"]:
         ax.spines[s].set_visible(False)
 axes[0, 1].legend(frameon=False, fontsize=8.5)
-axes[1, 1].legend(frameon=False, fontsize=8)
+h_, l_ = axes[1, 1].get_legend_handles_labels()
+fig.legend(h_, l_, loc="lower center", ncol=3, frameon=False, fontsize=8.5, bbox_to_anchor=(0.5, -0.07))
 fig.suptitle(f"Qwen3-8B activations on its own Petri transcripts (n={N})", x=0.01, ha="left", color=INK)
 fig.tight_layout()
 fig.savefig(HERE / "by_layer.png", dpi=150, bbox_inches="tight")

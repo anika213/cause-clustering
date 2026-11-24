@@ -73,7 +73,7 @@ For the components picked in step 1 (the top 8 at one middle and one late layer,
 
 ## Status
 
-- [ ] Step 0: reconstruction check
-- [ ] Step 1: experiment 18
-- [ ] Step 2: experiment 19
-- [ ] Step 3: experiment 20
+- [x] Step 0: reconstruction check. Passed: perplexity 1.5 on the recorded responses; the true response beats another record's in 60 of 60 cases.
+- [x] Step 1: [experiment 18](tldr.md). Scenario explains 52–73% of activation variance, cause 0.3–2.8%. The first component is scenario type / output format.
+- [x] Step 2: [experiment 19](../19_qwen_decode_components/tldr.md). At layer 32 the components decode into ways of opening the answer; the first is task-report against conversational warmth.
+- [x] Step 3: [experiment 20](../20_qwen_ablate_components/tldr.md). Removing layer 32's first component turns 13 of 16 tool-call answers into prose; controls do nothing. No component is cause.

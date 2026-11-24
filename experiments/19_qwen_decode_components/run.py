@@ -81,7 +81,8 @@ for layer in PICK:
     edit.remove()
 
     print(f"\n{'=' * 110}\nLAYER {layer}, last prompt token. Baseline P(first token = <tool_call>) on the sample: "
-          f"{np.mean(base_tool):.2f}\n{'=' * 110}")
+          f"{np.mean(base_tool):.2f} (cached-prefix run vs the full run in 18: largest difference "
+          f"{np.max(np.abs(np.array(base_tool) - z['p_tool'][sample])):.3f})\n{'=' * 110}")
     for j, (name, v, dist) in enumerate(dirs):
         print(f"\n--- {name}  (moved by ±{ALPHA:.0f} sd = {dist:.1f}; average activation norm {float(mu.norm()):.1f})")
         if name.startswith("PC") and j < N_PC:

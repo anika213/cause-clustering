@@ -92,10 +92,12 @@ def prefix_cache(model, ids):
 
 def reset(past, n):
     """Cut the cache back to the first n tokens so the next variant starts from the same state."""
-    if hasattr(past, "crop"):
-        past.crop(n)
-        return past
-    raise RuntimeError("this transformers version has no cache.crop(); deep-copy the cache instead")
+    extra = past.get_seq_length() - n
+    assert extra >= 0
+    if extra > 0:
+        past.crop(-extra)   # negative = drop that many tokens from the end
+    assert past.get_seq_length() == n
+    return past
 
 
 @torch.no_grad()
