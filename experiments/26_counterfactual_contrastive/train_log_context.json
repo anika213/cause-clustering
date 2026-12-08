@@ -1,0 +1,21 @@
+{
+ "log": [
+  {
+   "epoch": 1,
+   "train_loss": 0.2287469606507908,
+   "val_triplet_acc": 0.222
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.2007861377163367,
+   "val_triplet_acc": 0.226
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.20027733011679216,
+   "val_triplet_acc": 0.224
+  }
+ ],
+ "kept_epoch": 2,
+ "kept_val_acc": 0.226
+}

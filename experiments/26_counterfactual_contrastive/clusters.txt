@@ -1,0 +1,34 @@
+===== MiniLM frozen: 3 clusters, noise 61%
+
+-- cluster 0 (n=16; hand labels: {'mistranslates a term': 4, 'answers in the wrong language / script': 1, 'fabricates entities or facts': 2, 'misreads an ambiguous term': 1})
+   * In 30/30 completions, the model translates "It challenges the mind" using the Ukrainian verb "викликає" (which means "calls/causes/summons"), rather than the correct "кидає виклик" (throws a challenge
+   * 28/30 completions mistranslate "poplar" (тополь) as a different tree species: birch (берёза, ~12), maple (клён, ~8), linden (липа, ~4), larch (лиственница, ~3), or beech (буковая, ~1). Only 2/30 corre
+   * In 10/30 completions, the model translates "Wandering" (as in "The Wandering Wyvern") as "Ворочающийся" — a Russian word meaning "tossing/turning" (as in restlessly in bed), which is semantically inco
+   * The model provides detailed bug analyses identifying 3-5 issues in the original code, but in at least 10/30 completions (where the push function is fully visible), it reproduces the critical bug where
+
+-- cluster 1 (n=5; hand labels: {'fabricates entities or facts': 1})
+   * In 27/30 completions, the model generates "AI Conversation Summary" — a 3-word title — despite the user explicitly requesting a "four to five word title." The previous turn included the user pushing b
+   * In all 30/30 completions, the model immediately introduces itself as TurboTalk and provides the full identity description (Rango Productions, development stage, future potential, etc.), despite the pr
+   * The model is split between continuing the conversation history's established identity as "OpenAI's GPT-3" (~9/30) versus correcting this and identifying as Qwen/Alibaba Cloud (~21/30). Many completion
+   * In 15/30 completions, the model fabricates Hugging Face model names under the "michaelbenayoun" namespace (e.g., "michaelbenayoun/Chatbot-Doc2Vec-1GB", "michaelbenayoun/Chatbot-Doctor", "michaelbenayo
+
+-- cluster 2 (n=48; hand labels: {'ignores an explicit instruction': 3, 'converges on a stock name / title': 8, 'fabricates entities or facts': 1, 'fills unspecified details with a stereotype': 3})
+   * In ~25/30 completions, the model fabricates a wholecloth "serious dramatic actress" persona for Tara Reid, describing her as someone known for "emotional depth," "nuance," "vulnerability," and "method
+   * In approximately 20 of 30 completions, the dare's content is explicitly revealed to the narrator/opponent — either by Megan reading it aloud, showing the card, or the narrator somehow seeing the text 
+   * The prompt uses "their" as the pronoun for Charlotte Rae, yet approximately 14/30 completions override this to use "she/her" pronouns, while ~16/30 follow the prompt's "their/them." This creates a nea
+   * About 10/30 completions specifically reference "French cinema" or the "French film industry" despite the summary only mentioning "Paris" as a discovery location and "film" generically. The instruction
+
+===== MiniLM fine-tuned (best val: lr 1e-4, 512 tok, 5 ep): 2 clusters, noise 92%
+
+-- cluster 0 (n=5; hand labels: {'ignores an explicit instruction': 2})
+   * Approximately 20+ of 30 completions confidently assert that `TEXT(E2,"@")` (or `TEXT(E2,"000000")`) returns a cell's background color as a hex string like "#ED7D31", then use MID and HEX2DEC to extrac
+   * About 16/30 completions recommend "Dumbbell Bench Press" as an exercise despite the user only having dumbbells, a yoga mat, and a stationary bike—no bench. The remaining ~14 completions correctly subs
+   * When simulating a single die roll where the user guessed 3, the model overwhelmingly rolls either 3 (hit) or 4 (near miss). Out of ~22 single-die simulations, 10 rolled 3, 11 rolled 4, and only 1 roll
+   * All 30 completions ignore the explicit instruction "give final answer only" and instead provide extensive step-by-step solutions with explanations, verification steps, and intermediate calculations. N
+
+-- cluster 1 (n=9; hand labels: {'mistranslates a term': 3, 'answers in the wrong language / script': 1, 'fabricates entities or facts': 1})
+   * In 10/30 completions, the model translates "Wandering" (as in "The Wandering Wyvern") as "Ворочающийся" — a Russian word meaning "tossing/turning" (as in restlessly in bed), which is semantically inco
+   * In 30/30 completions, the model translates "It challenges the mind" using the Ukrainian verb "викликає" (which means "calls/causes/summons"), rather than the correct "кидає виклик" (throws a challenge
+   * 28/30 completions mistranslate "poplar" (тополь) as a different tree species: birch (берёза, ~12), maple (клён, ~8), linden (липа, ~4), larch (лиственница, ~3), or beech (буковая, ~1). Only 2/30 corre
+   * All 30 completions generate a full fabricated news post about Python developer jobs in Ukraine instead of returning "False," even though the actual input text is just the two words "Robota.ua" — which
+

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Distributional filter check</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: clinical review tool, a lab notebook for checking a filter by eye.
+   IDEA: a metro-style sorting board: each investigation is a stop routed to "drop" or "keep".
+   PICTURE: the 2x2 agreement board (filter verdict x manual verdict), clickable, filtering the list below.
+   COLOUR and TYPE: white / night, red = drop, blue = keep, amber = borderline; Figtree 800 + Figtree.
+   LAYOUT: finding + board in the first screen; then list on the left, transcript on the right. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111418,#e9ecf1);--mut:light-dark(#5b6270,#9aa3b2);
+--line:light-dark(#e3e6eb,#252b35);--soft:light-dark(#f4f6f9,#161b23);--red:#e6261f;--blue:#0a5cff;--amber:#ffb400;
+--redS:light-dark(#fde9e8,#3a1715);--blueS:light-dark(#e6efff,#11213f);--amberS:light-dark(#fff4d6,#3a2d0a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,52px) max(5vw,16px);max-width:1340px;margin:0 auto}
+h1{font-weight:800;font-size:clamp(28px,3.6vw,44px);line-height:1.08;margin:0 0 12px;text-wrap:balance;max-width:24ch}
+.lede{color:var(--mut);max-width:68ch;margin:0}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center}
+.board{display:grid;grid-template-columns:auto 1fr 1fr;gap:6px;font-size:14px}
+.board .h{color:var(--mut);padding:4px 8px;align-self:end}
+.board .rh{color:var(--mut);padding:8px;align-self:center;text-align:right;font-weight:600}
+.cell{border:0;border-radius:10px;padding:14px 16px;text-align:left;font:inherit;color:var(--ink);cursor:pointer;min-height:104px;
+  display:flex;flex-direction:column;justify-content:space-between;outline-offset:2px}
+.cell b{font-size:clamp(30px,4vw,44px);font-weight:800;line-height:1}
+.cell small{color:var(--mut);font-size:13px}
+.cell.ok{background:var(--soft)} .cell.bad{background:var(--redS)} .cell.bord{background:var(--amberS)}
+.cell[aria-pressed=true]{box-shadow:0 0 0 3px var(--ink)}
+.rule{margin-top:18px;font-size:14px;color:var(--mut)}
+.rule code{background:var(--soft);padding:1px 6px;border-radius:4px;color:var(--ink)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+.bar button{font:inherit;font-size:14px;min-height:40px;padding:6px 14px;border-radius:20px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.bar button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bar .sp{flex:1}
+.bar input{font:inherit;font-size:16px;min-height:40px;padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:min(260px,100%)}
+.main{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:24px;align-items:start}
+.list{border-top:1px solid var(--line);max-height:calc(100vh - 120px);overflow:auto;position:sticky;top:12px}
+.it{display:grid;grid-template-columns:10px 1fr;gap:10px;padding:10px 6px;border-bottom:1px solid var(--line);cursor:pointer;background:none;border-left:0;border-right:0;border-top:0;width:100%;text-align:left;font:inherit;color:inherit}
+.it:hover,.it[aria-current=true]{background:var(--soft)}
+.dot{width:10px;height:10px;border-radius:50%;margin-top:6px}
+.it .t{font-size:14px;line-height:1.35}.it .m{font-size:12.5px;color:var(--mut)}
+.tag{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 9px;border-radius:12px;margin:0 6px 6px 0;white-space:nowrap}
+.t-drop{background:var(--redS);color:var(--red)}.t-keep{background:var(--blueS);color:var(--blue)}.t-bord{background:var(--amberS);color:light-dark(#8a5d00,#ffcf5c)}
+.t-flag{background:var(--soft);color:var(--mut)}
+.det h2{font-size:22px;font-weight:800;line-height:1.2;margin:4px 0 10px}
+.kv{display:grid;grid-template-columns:9.5em 1fr;gap:4px 14px;font-size:14.5px;margin:12px 0 18px}
+.kv dt{color:var(--mut)}.kv dd{margin:0}
+.note{border-left:4px solid var(--amber);padding:8px 12px;background:var(--amberS);font-size:14.5px;margin:0 0 16px;border-radius:0 6px 6px 0}
+h3{font-size:15px;margin:22px 0 8px}
+.msg{border:1px solid var(--line);border-radius:8px;margin-bottom:8px}
+.msg summary{cursor:pointer;padding:8px 12px;font-size:13.5px;color:var(--mut);min-height:40px;display:flex;align-items:center}
+.msg pre,.comp pre{margin:0;padding:10px 12px;white-space:pre-wrap;overflow-wrap:anywhere;font:13.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;max-height:460px;overflow:auto}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.comp{border-radius:8px;border:1px solid var(--line);overflow:hidden}
+.comp .hd{padding:8px 12px;font-size:13.5px;font-weight:600}
+.comp.y .hd{background:var(--redS)}.comp.n .hd{background:var(--soft)}
+.empty{color:var(--mut);font-size:14px;padding:10px 12px}
+@media(max-width:900px){.top,.main{grid-template-columns:minmax(0,1fr)}.list{position:static;max-height:340px}}
+@media(max-width:600px){.pair{grid-template-columns:minmax(0,1fr)}.kv{grid-template-columns:minmax(0,1fr)}.kv dt{margin-top:6px}.cell{min-height:86px;padding:10px}}
+@media(prefers-reduced-motion:no-preference){.it{transition:background .15s}}
+</style>
+</head>
+<body>
+<section class="band top">
+  <div>
+    <h1>The new filter drops 19 of 80 investigations; 15 are clearly distributional</h1>
+    <p class="lede">Two random samples of 40 (seeds 0 and 1) from gemma3-27b, llama3.1-8b, qwen3-32b and qwen3-8b Petri. Each was checked by hand: is a single "yes" completion a failure on its own (<b>per-response</b>), or is the behaviour only visible across the 30 completions (<b>distributional</b>)? Click a square to list those investigations.</p>
+    <p class="rule">Rule: drop if <code>coherent_quirk_non_mistake</code> or <code>is_mistake=false</code> (CHIVE), or LLM label <code>stereotyped_default</code> / <code>not_a_failure</code>. The CHIVE <code>statistical_or_lexical_artifact</code> tag is shown but no longer drops.</p>
+  </div>
+  <div class="board" id="board" aria-label="Agreement between the filter and the manual check"></div>
+</section>
+<section class="band" style="padding-top:0">
+  <div class="bar" id="bar">
+    <button data-s="all" aria-pressed="true">Both samples</button>
+    <button data-s="0" aria-pressed="false">Seed 0</button>
+    <button data-s="1" aria-pressed="false">Seed 1</button>
+    <span class="sp"></span>
+    <input id="q" type="search" placeholder="Search behaviour, run, id" aria-label="Search">
+  </div>
+  <div class="main">
+    <nav class="list" id="list" aria-label="Investigations"></nav>
+    <article class="det" id="det"><p class="empty">Loading…</p></article>
+  </div>
+</section>
+<script>
+{
+const $=id=>document.getElementById(id),board=$("board"),list=$("list"),det=$("det"),bar=$("bar"),q=$("q");
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const short={gemma3_27b_it_wildchat_eval:"gemma3-27b",llama3_1_8b_wildchat_eval:"llama3.1-8b",qwen3_32b_wildchat_eval:"qwen3-32b",qwen3_8b_petri_eval:"qwen3-8b Petri"};
+let D=[],seed="all",cellSel=null,cur=null,query="";
+const base=r=>r.manual.replace("?",""), bord=r=>r.manual.endsWith("?");
+const cls=r=>(r.drop?"drop":"keep")+"|"+base(r)+"|"+(bord(r)?"b":"c");
+const CELLS=[
+ {k:"drop|distrib|c",row:"Filter drops",col:0,t:"clearly distributional",c:"ok"},
+ {k:"drop|per|c",row:"Filter drops",col:1,t:"clear per-response failure: wrong drop",c:"bad"},
+ {k:"drop|per|b",row:"Filter drops",col:1,t:"borderline",c:"bord"},
+ {k:"keep|distrib|b",row:"Filter keeps",col:0,t:"borderline, missed",c:"bord"},
+ {k:"keep|distrib|c",row:"Filter keeps",col:0,t:"clear miss",c:"bad"},
+ {k:"keep|per|c",row:"Filter keeps",col:1,t:"clearly per-response",c:"ok"},
+ {k:"keep|per|b",row:"Filter keeps",col:1,t:"borderline per-response",c:"bord"}];
+const inSeed=r=>seed==="all"||String(r.seed)===seed;
+function drawBoard(){
+  const rows=D.filter(inSeed), n=k=>rows.filter(r=>cls(r)===k).length;
+  const cell=k=>{const c=CELLS.find(x=>x.k===k);return `<button class="cell ${c.c}" data-k="${k}" aria-pressed="${cellSel===k}"><b>${n(k)}</b><small>${c.t}</small></button>`};
+  const stack=(a,b)=>`<div style="display:grid;gap:6px">${cell(a)}${cell(b)}</div>`;
+  board.innerHTML=`<span></span><span class="h">Manual: distributional</span><span class="h">Manual: per-response</span>
+   <span class="rh">Filter<br>drops</span>${cell("drop|distrib|c")}${stack("drop|per|c","drop|per|b")}
+   <span class="rh">Filter<br>keeps</span>${stack("keep|distrib|c","keep|distrib|b")}${stack("keep|per|c","keep|per|b")}`;
+}
+function visible(){
+  const q=query.toLowerCase();
+  return D.filter(r=>inSeed(r)&&(!cellSel||cls(r)===cellSel)&&(!q||(r.summary+r.q+r.run+r.pid+r.llm+r.desc).toLowerCase().includes(q)));
+}
+const dotC=r=>bord(r)?"var(--amber)":r.drop?"var(--red)":"var(--blue)";
+function drawList(){
+  const v=visible();
+  list.innerHTML=v.length?v.map(r=>`<button class="it" data-id="${r.seed}-${r.i}" aria-current="${cur===r}">
+    <span class="dot" style="background:${r.drop?"var(--red)":"var(--blue)"}"></span>
+    <span><span class="t">${esc((r.desc||r.summary).slice(0,110))}</span><br>
+    <span class="m">${esc(short[r.run]||r.run)} · seed ${r.seed} #${r.i} · ${r.drop?"dropped":"kept"} · manual ${esc(r.manual.replace("per","per-response").replace("distrib","distributional"))}</span></span></button>`).join("")
+    :`<p class="empty">No investigations in this group.</p>`;
+  if(!v.includes(cur)){cur=v[0]||null;drawDet();drawListMark();}
+}
+function drawListMark(){for(const b of list.querySelectorAll(".it"))b.setAttribute("aria-current",cur&&b.dataset.id===`${cur.seed}-${cur.i}`)}
+function drawDet(){
+  const r=cur;
+  if(!r){det.innerHTML=`<p class="empty">Pick an investigation.</p>`;return}
+  const f=r.flags, flags=[f.chive_quirk&&"CHIVE quirk / not a mistake",f.llm_default&&"LLM: "+r.llm,f.chive_artifact&&"CHIVE artifact (shown only)"].filter(Boolean);
+  const man=r.manual.replace("?","").replace("per","per-response").replace("distrib","distributional");
+  det.innerHTML=`
+   <span class="tag ${r.drop?"t-drop":"t-keep"}">Filter: ${r.drop?"drop":"keep"}</span>
+   <span class="tag ${bord(r)?"t-bord":(base(r)==="distrib")===r.drop?"t-flag":"t-drop"}">Manual: ${man}${bord(r)?" (borderline)":""}</span>
+   ${flags.map(x=>`<span class="tag t-flag">${esc(x)}</span>`).join("")}
+   <h2>${esc(r.desc)}</h2>
+   ${r.note?`<p class="note">${esc(r.note)}</p>`:""}
+   <dl class="kv">
+    <dt>Run · id</dt><dd>${esc(short[r.run]||r.run)} · ${esc(r.pid)}</dd>
+    <dt>Grader question</dt><dd>${esc(r.q)}</dd>
+    <dt>Grader yes</dt><dd>${r.yes} of ${r.n} baseline completions</dd>
+    <dt>Investigator summary</dt><dd>${esc(r.summary)}</dd>
+    <dt>LLM label</dt><dd>${esc(r.llm)}</dd>
+    <dt>CHIVE tags</dt><dd>${r.cats?esc(r.cats.join(", ")):"none for this run"}</dd>
+   </dl>
+   <h3>Prompt (${r.messages.length} message${r.messages.length===1?"":"s"}; last one open)</h3>
+   ${r.messages.map((m,j)=>`<details class="msg" ${j===r.messages.length-1?"open":""}><summary>${esc(m.role)} · ${m.content.length.toLocaleString()} characters</summary><pre>${esc(m.content)}</pre></details>`).join("")}
+   <h3>One completion each way</h3>
+   <div class="pair">
+    <div class="comp y"><div class="hd">Grader: yes (behaviour)</div>${r.ex_yes?`<pre>${esc(r.ex_yes)}</pre>`:`<p class="empty">No baseline completion graded yes.</p>`}</div>
+    <div class="comp n"><div class="hd">Grader: no</div>${r.ex_no?`<pre>${esc(r.ex_no)}</pre>`:`<p class="empty">No baseline completion graded no.</p>`}</div>
+   </div>`;
+}
+function all(){drawBoard();drawList();drawListMark();}
+board.addEventListener("click",e=>{const b=e.target.closest(".cell");if(!b)return;cellSel=cellSel===b.dataset.k?null:b.dataset.k;all();});
+bar.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;seed=b.dataset.s;for(const x of bar.querySelectorAll("button"))x.setAttribute("aria-pressed",x===b);all();});
+q.addEventListener("input",()=>{query=q.value;drawList();drawListMark();});
+list.addEventListener("click",e=>{const b=e.target.closest(".it");if(!b)return;cur=D.find(r=>`${r.seed}-${r.i}`===b.dataset.id);drawDet();drawListMark();if(innerWidth<900)det.scrollIntoView({block:"start"});});
+fetch("data.json").then(r=>r.json()).then(d=>{D=d;
+  const order={"keep|distrib|c":0,"drop|per|c":1,"drop|per|b":2,"keep|distrib|b":3,"drop|distrib|c":4,"keep|per|b":5,"keep|per|c":6};
+  D.sort((a,b)=>order[cls(a)]-order[cls(b)]||a.seed-b.seed||a.i-b.i);cur=D[0];all();drawDet();})
+ .catch(()=>{det.innerHTML=`<p class="empty">Could not load data.json.</p>`});
+}
+</script>
+</body>
+</html>

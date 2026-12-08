@@ -1,0 +1,35 @@
+{
+ "lr": 0.0001,
+ "max_seq_length": 256,
+ "epochs": 5,
+ "log": [
+  {
+   "epoch": 1,
+   "train_loss": 0.21040243858640845,
+   "val_triplet_acc": 0.506
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.19133368744091553,
+   "val_triplet_acc": 0.536
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.1736102597279982,
+   "val_triplet_acc": 0.534
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.13478131727738815,
+   "val_triplet_acc": 0.538
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.09402182660996913,
+   "val_triplet_acc": 0.538
+  }
+ ],
+ "kept_epoch": 4,
+ "kept_val_acc": 0.538,
+ "last_epoch_train_acc": 0.887
+}

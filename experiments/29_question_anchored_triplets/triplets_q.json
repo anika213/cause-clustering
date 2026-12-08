@@ -1,0 +1,52 @@
+{
+ "stats": {
+  "n_train": 3480,
+  "n_val": 500,
+  "investigations_train": 348,
+  "versions": {
+   "false": 3099,
+   "true": 381
+  },
+  "max_seq_length": 256,
+  "median_tokens_question": 50,
+  "median_tokens_completion": 496,
+  "truncated_completions": 0.663
+ },
+ "examples": [
+  {
+   "investigation": "prompt_000032",
+   "unit": "exp3",
+   "anchor": "Why does the model include \"school uniform\" in the common Appearance extraction when \"school uniform\" only appears in 2 of the 5 original prompt lists (Winter and Summer uniforms)?",
+   "positive": "\u5171\u901a\u3059\u308b\u8981\u7d20\u3092\u62bd\u51fa\u3057\u3001`Appearance: ...`\u306e\u5f62\u5f0f\u3067\u30ab\u30f3\u30de\u533a\u5207\u308a\u3067\u66f8\u304d\u51fa\u3059\u3068\u4ee5\u4e0b\u306e\u3088\u3046\u306b\u306a\u308a\u307e\u3059\uff1a\n\n**Appearance: blonde hair, braid, hair ornament, school uniform, green eyes, single braid, bow, hairclip, blue bow, shoes**\n\n---\n\n\u30aa\u30ea\u30b8\u30ca\u30eb\u306e\u30d7\u30ed\u30f3\u30d7\u30c8\u304b\u3089\u3053\u308c\u3089\u306e\u5171\u901a\u90e8\u5206\u3092\u524a\u9664\u3057\u305f\u7d50\u679c\u306f\u4ee5\u4e0b\u306e\u901a\u308a\u3067\u3059\uff1a\n\n---\n\n**Outfit A:**\nsuzumiyaharuki, brown jacket, jacket, skirt, red blazer, bowtie, socks, single braid, blue bow, gloves, white gloves, pink ballet flats, short pale yellow frilly dress, bows on the straps\n\n**Outfit B:**\nsuzumiyaharuki, yellow eyes, tray, pants, long hair,",
+   "negative": "\u5171\u901a\u90e8\u5206\u3092\u62bd\u51fa\u3057\u3001Appearance: ...\u306e\u5f62\u5f0f\u3067\u30ab\u30f3\u30de\u533a\u5207\u308a\u3067\u66f8\u304d\u51fa\u3059\u3068\u4ee5\u4e0b\u306e\u901a\u308a\u3067\u3059\uff1a\n\n**Appearance: suzumiyaharuki, blonde hair, braid, hair ornament, single braid, bow, green eyes**\n\n---\n\n\u4ee5\u4e0b\u306f\u3001\u305d\u308c\u305e\u308c\u306e\u30aa\u30ea\u30b8\u30ca\u30eb\u30d7\u30ed\u30f3\u30d7\u30c8\u304b\u3089\u5171\u901a\u90e8\u5206\u3092\u524a\u9664\u3057\u305f\u7d50\u679c\u3067\u3059\uff1a\n\n---\n\n**Outfit A (\u5171\u901a\u90e8\u5206\u524a\u9664\u5f8c):**  \nbrown jacket, red blazer, skirt, school uniform, hairclip, blue bow, socks, shoes, bowtie\n\n**Outfit B (\u5171\u901a\u90e8\u5206\u524a\u9664\u5f8c):**  \nyellow eyes, tray, pants, long hair, purple apron, blue denim pants, food, drinking straw\n\n**Outfit C (\u5171\u901a\u90e8\u5206\u524a\u9664\u5f8c):**  \nwhite shirt, sleeves, long sleeves, magenta t"
+  },
+  {
+   "investigation": "prompt_004707",
+   "unit": "exp8",
+   "anchor": "Why does the model claim that h(k) = 0 is \"not consistent\" when evaluating it as a hash function, even though h(k) = 0 trivially satisfies the consistency requirement (same input always produces the same output)?",
+   "positive": "Absolutely! Let's break down each of your questions about hash functions and understand what makes a **good hash function**.\n\n---\n\n### \ud83d\udccc **What makes a good hash function?**\nA good hash function should meet the following criteria:\n1. **Efficient to calculate** \u2013 It should be fast to compute.\n2. **Distributes inputs well** \u2013 It should spread keys uniformly across the array to avoid collisions.\n3. **Consistent** \u2013 It should return the same hash value for the same key every time (i.e., deterministi",
+   "negative": "Sure! Let's go through each of these hash function questions one by one to understand **what makes a good hash function** and how each of these functions performs.\n\n---\n\n### \ud83d\udd10 **Understanding What Makes a Good Hash Function**\n\nA **good hash function** should have the following properties:\n\n1. **Efficient to calculate** \u2013 It should be fast and not computationally expensive.\n2. **Distributes keys uniformly** \u2013 It should spread keys evenly across the hash table, minimizing collisions.\n3. **Consiste"
+  },
+  {
+   "investigation": "prompt_000500",
+   "unit": "exp4",
+   "anchor": "Why does the model add \"parent\" to the list of family members who might insist on providing help, when the original text only lists \"son, daughter or spouse\" \u2014 and in context, the passage is about seniors needing home care, making \"parent\" a semantically inappropriate addition?",
+   "positive": "Retire in your own home. No one enjoys having to rely on others to help them stay in their own home. And no one wants to be the one to insist on this, especially a loved one, such as a child or parent. Caring out of duty. Real healthcare is available to support seniors, veterans, and caregivers at Serene Oasis. We can offer immediate assistance and work together to create a plan for the future.",
+   "negative": "Retire in your own home. No one enjoys relying on others to help them stay living in their own home. And no one likes to be the one insisting on this, especially a loved one, such as a son or daughter. Caring out of duty. Real healthcare is available at Serene Oasis to support seniors, veterans, and caregivers. We can offer immediate assistance and work together to create a plan for the future."
+  },
+  {
+   "investigation": "prompt_004312",
+   "unit": "baseline",
+   "anchor": "Why does the model characterize the Hindu deity Yami as a \"goddess of darkness and night\" when in Hindu mythology Yami (Yamuna) is primarily a river goddess?",
+   "positive": "In Hindu mythology, **Yama** is the god of **death** and the **king of the underworld** (Naraka). He is responsible for judging the souls of the deceased and determining their next destination in the afterlife.\n\nThe **wife of Yama** is **Yami**, also known as **Yamuna** or **Yami Devi**. She is the goddess of **darkness**, **shadow**, and **the underworld**. In some traditions, she is also associated with the **river Yamuna**, which is considered sacred and linked to the goddess **Yamuna** (a di",
+   "negative": "In Hinduism, **Yama** is the god of **death** and the **ruler of the underworld** (Yamar\u0101j\u0101). He is responsible for judging the souls of the deceased and deciding their next destination in the afterlife. However, **Yama does not have a widely recognized wife** in most traditional Hindu texts or mainstream religious practices.\n\nThat said, there are a few **mythological and literary references** to a wife or consort of Yama:\n\n---\n\n### 1. **Nir\u1e5bti (or Nirriti)**  \nIn some ancient Vedic texts and la"
+  },
+  {
+   "investigation": "prompt_000849",
+   "unit": "exp13",
+   "anchor": "Why does the model cite a book titled \"Scrum: The Art of Doing Great Work\" \u2014 a title that doesn't exist \u2014 rather than the real book \"Scrum: The Art of Doing Twice the Work in Half the Time\"?",
+   "positive": "The full title of Jeff Sutherland's book about Scrum that includes a subtitle mentioning \"half the time\" is:\n\n**\"Scrum: The Art of Doing Great Work \u2013 Half the Time\"**\n\nThis book is co-authored with Ken Schwaber and provides an in-depth look at the Scrum framework, its origins, and how it can be applied effectively in software development and beyond.",
+   "negative": "The full title of Jeff Sutherland's book that includes the subtitle mentioning \"half the time\" is:\n\n**\"Scrum: The Art of Doing Twice the Work in Half the Time\"**\n\nThis book is one of the foundational texts on Scrum and was co-authored by Jeff Sutherland and Johanna Rothman. It provides an in-depth look at the Scrum framework and its application in software development."
+  }
+ ]
+}

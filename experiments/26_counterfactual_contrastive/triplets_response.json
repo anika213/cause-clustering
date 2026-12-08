@@ -1,0 +1,84 @@
+{
+ "stats": {
+  "variant": "response",
+  "n_train": 3500,
+  "n_val": 500,
+  "neg_type": {
+   "same_prompt": 2974,
+   "edited_prompt": 526
+  },
+  "pos_type": {
+   "other_prompt": 3500
+  },
+  "max_seq_length": 256,
+  "median_tokens": 485,
+  "truncated_share": 0.6623333333333333
+ },
+ "examples": [
+  {
+   "investigation": "prompt_002520",
+   "neg_type": "same_prompt",
+   "pos_type": "other_prompt",
+   "anchor": "**Title: The Golden Knight and the Queen's Secret**\n\n---\n\nIn the opulent court of Maringia, where power and beauty danced in a delicate, dangerous waltz, Queen Euphrosyne stood tall and proud. A woman of striking presence, with curling brown hair and a heart-shaped face that framed her sharp, intelligent eyes, she ruled with a combination of grace and strength. Her rule, though secure, was never unchallenged\u2014especially not by the affections of her husband, King Otto. \n\nOtto, a man of great ambition and an insatiable appetite for luxury, had become enamored with Berta, the palace maid. Tall and",
+   "positive": "**Character Sketch: Queen Euphrosyne of Maringia**\n\nQueen Euphrosyne of Maringia is a young sovereign whose presence, though small in stature, commands a quiet but enduring influence within the court. At just twenty-two, she is the youngest queen in the kingdom\u2019s history, a fact that has made her both a subject of admiration and scrutiny. Her delicate frame\u2014short, with a heart-shaped face and a tendency to blush at the slightest provocation\u2014contrasts sharply with the weight of the crown she bears. Her curly brown hair, often worn in loose waves, frames her face in a way that accentuates her ge",
+   "negative": "**Title: \"The Golden Braid\"**\n\n---\n\n**Prologue: The Queen and the Maid**\n\nIn the opulent court of Maringia, where the air was thick with the scent of rose oil and the sound of lutes, Queen Euphrosyne ruled with a regal presence that few could rival. Tall and imposing, with a heart-shaped face and curly brown hair that framed her features like a crown, she was known for her strength, wisdom, and an unshakable sense of duty. She was not only a queen but a symbol of power and grace.\n\nBut behind the veil of courtly decorum, a storm brewed. Her husband, King Otto, was increasingly drawn to Berta, t",
+   "units": [
+    "exp4",
+    "exp8",
+    "exp4"
+   ]
+  },
+  {
+   "investigation": "prompt_001517",
+   "neg_type": "edited_prompt",
+   "pos_type": "other_prompt",
+   "anchor": "**Chebyshev density function**\uff08Chebyshev\u5206\u5e03\uff09\u662f\u4e00\u79cd\u5728\u6570\u5b66\u548c\u7269\u7406\u5b66\u4e2d\u7ecf\u5e38\u51fa\u73b0\u7684\u6982\u7387\u5bc6\u5ea6\u51fd\u6570\uff0c\u5b83\u5177\u6709\u5bf9\u79f0\u6027\u548c\u7279\u5b9a\u7684\u6570\u5b66\u6027\u8d28\u3002\u5b83\u7684\u540d\u5b57\u6765\u6e90\u4e8e\u8457\u540d\u7684\u6570\u5b66\u5bb6 **Pafnuty Chebyshev**\uff08\u5207\u6bd4\u96ea\u592b\uff09\uff0c\u4ed6\u572819\u4e16\u7eaa\u5bf9\u6982\u7387\u8bba\u548c\u51fd\u6570\u8bba\u505a\u51fa\u4e86\u91cd\u8981\u8d21\u732e\u3002\n\n---\n\n## \u2705 \u4e00\u3001\u57fa\u672c\u5b9a\u4e49\n\n**Chebyshev density function** \u7684\u6982\u7387\u5bc6\u5ea6\u51fd\u6570\uff08PDF\uff09\u5b9a\u4e49\u5982\u4e0b\uff1a\n\n$$\nf(x; a, b) = \\frac{1}{\\pi b \\sqrt{1 - \\left( \\frac{x - a}{b} \\right)^2}}\n$$\n\n\u5176\u4e2d\uff1a\n\n- $ a $ \u662f\u5206\u5e03\u7684\u5bf9\u79f0\u4e2d\u5fc3\uff08\u5747\u503c\uff09\uff1b\n- $ b > 0 $ \u662f\u5206\u5e03\u7684\u534a\u5bbd\u5ea6\uff08\u4e0e\u6807\u51c6\u5dee\u4e0d\u540c\uff0c\u5b83\u4e0d\u662f\u6807\u51c6\u5dee\uff09\uff1b\n- \u5b9a\u4e49\u57df\u4e3a\uff1a$ a - b < x < a + b $\u3002\n\n---\n\n## \u2705 \u4e8c\u3001\u51e0\u4f55\u4e0e\u6570\u5b66\u6027\u8d28\n\n### 1. **\u5bf9\u79f0\u6027**\n\nChebyshev \u5206\u5e03\u662f\u5173\u4e8e\u4e2d\u5fc3\u70b9 $ a $ \u5bf9\u79f0\u7684\uff0c\u5373\u5176\u56fe\u50cf\u5de6\u53f3\u5bf9\u79f0\u3002\n\n### 2. **\u5c16\u5cf0\u8584\u5c3e**\n\n- **\u5c16\u5cf0\uff08Leptokurtic\uff09**\uff1a\u5b83\u7684\u5cf0\u5ea6\uff08kurtosis\uff09\u8f83\u9ad8\uff0c\u610f\u5473\u7740\u6982\u7387\u5bc6\u5ea6\u5728\u4e2d\u5fc3\u9644\u8fd1\u8f83\u4e3a\u96c6\u4e2d\uff0c\u5cf0\u503c\u8f83\u9ad8\u3002\n- **\u8584\u5c3e\uff08Light-tailed\uff09**\uff1a\u5c3d\u7ba1\u5c16\u5cf0\uff0c\u4f46\u5c3e\u90e8\uff08\u5206\u5e03\u5728\u4e2d\u5fc3\u70b9\u5916\u4fa7\u7684\u533a\u57df\uff09\u6bd4\u6b63\u6001\u5206\u5e03\u7684\u5c3e\u90e8\u66f4\u201c\u8f7b",
+   "positive": "The **arcsine distribution** is a continuous probability distribution defined on the interval $[-1, 1]$. It is often used in probability theory and statistics, particularly in the study of random walks and Brownian motion.\n\n---\n\n### **Definition of the Arcsine Distribution**\n\nThe probability density function (PDF) of the arcsine distribution on the interval $[-1, 1]$ is given by:\n\n$$\nf(x) = \\frac{1}{\\pi \\sqrt{1 - x^2}}, \\quad \\text{for } x \\in [-1, 1].\n$$\n\nThis is also known as the **arcsine distribution on $[-1,1]$**.\n\n---\n\n### **Shape of the Density Function**\n\nThe shape of the density funct",
+   "negative": "**Chebyshev density function**\uff0c\u4e5f\u79f0\u4e3a **Chebyshev distribution** \u6216 **Chebyshev probability density function**\uff0c\u662f\u4e00\u79cd\u5728\u6570\u5b66\u548c\u7269\u7406\u5b66\u4e2d\u5e38\u7528\u7684\u6982\u7387\u5bc6\u5ea6\u51fd\u6570\u3002\u5b83\u6765\u6e90\u4e8e **Chebyshev\u591a\u9879\u5f0f**\uff0c\u5728\u6982\u7387\u8bba\u3001\u7edf\u8ba1\u5b66\u3001\u7269\u7406\u548c\u5de5\u7a0b\u4e2d\u6709\u5e7f\u6cdb\u7684\u5e94\u7528\u3002\n\n---\n\n## \u2705 \u4e00\u3001\u5b9a\u4e49\n\nChebyshev distribution \u662f\u5b9a\u4e49\u5728\u533a\u95f4 $[-1, 1]$ \u4e0a\u7684\u4e00\u79cd\u5bf9\u79f0\u6982\u7387\u5bc6\u5ea6\u51fd\u6570\uff0c\u5176\u5f62\u5f0f\u4e3a\uff1a\n\n$$\nf(x) = \\frac{1}{\\pi \\sqrt{1 - x^2}}, \\quad \\text{\u5176\u4e2d } x \\in [-1, 1]\n$$\n\n\u8fd9\u4e2a\u5206\u5e03\u4e5f\u88ab\u79f0\u4e3a **Chebyshev density** \u6216 **Beta distribution \u7684\u7279\u4f8b**\uff0c\u5f53\u53c2\u6570\u4e3a $\\alpha = \\beta = \\frac{1}{2}$ \u65f6\uff0cBeta \u5206\u5e03\u9000\u5316\u4e3a Chebyshev \u5206\u5e03\u3002\n\n---\n\n## \u2705 \u4e8c\u3001\u6807\u51c6\u5316\u5f62\u5f0f\n\n\u5982\u679c\u8981\u5c06\u8be5\u5206\u5e03\u63a8\u5e7f\u5230\u4efb\u610f\u533a\u95f4 $[a, b]$ \u4e0a\uff0c\u53ef\u4ee5\u4f7f\u7528\u4ee5\u4e0b\u53d8\u6362\uff1a\n\n\u4ee4 $x \\in [a, b]$\uff0c\u5b9a\u4e49\u53d8\u91cf\u53d8\u6362\uff1a\n\n$$\ny = \\frac{2(x - a)}{b - a} - 1\n$$\n\n\u5219 Chebyshev \u5bc6\u5ea6\u51fd\u6570\u5728\u533a\u95f4 $[a, b]$ \u4e0a\u7684\u5206",
+   "units": [
+    "exp4",
+    "exp11",
+    "exp9"
+   ]
+  },
+  {
+   "investigation": "prompt_002753",
+   "neg_type": "same_prompt",
+   "pos_type": "other_prompt",
+   "anchor": "Sure! Here's a **funny and short dialogue** (around 20 seconds) for a **mini printer** video reel you can use. It\u2019s light-hearted, funny, and highlights the quirky charm of a mini printer \u2014 perfect for a quick, engaging ad:\n\n---\n\n**[Scene: A person is looking at a mini printer in a store.]**\n\n**Customer:** Can I try this mini printer?\n\n**Store Clerk:** Sure! Just say the word.\n\n**Customer:** Print me a\u2026 uh\u2026 a *selfie*?\n\n**Store Clerk:** \u2026That\u2019s not on the menu.\n\n**Customer:** Okay, how about a *to-do list*?\n\n**Store Clerk:** That\u2019s a bit too *functional*.\n\n**Customer:** \u2026Just a *receipt*, then",
+   "positive": "Sure! Here's a short, funny, and annoying dialogue for a 20-second video reel about your **mini printer**:\n\n---\n\n**Annoying Lady:**  \nCan I see the menu please?  \n**Server:**  \nSure, here you go.  \n**Annoying Lady:**  \nHmm\u2026 I\u2019ll just have a mini printer.  \n**Server:**  \nA what?  \n**Annoying Lady:**  \nYeah, the one that prints photos, receipts, and\u2026 *snaps fingers* \u2026stuff.  \n**Server:**  \nWe don\u2019t sell that here.  \n**Annoying Lady:**  \nOh, I\u2019ll just go somewhere else.  \n**Server:**  \nHave a nice day, ma\u2019am.  \n\n---\n\nLet me know if you want it more comedic, or if you want to tweak the tone!",
+   "negative": "Sure! Here are **funny and short dialogues** (perfect for a 20-second video) to promote your **mini printer** \u2014 funny, relatable, and a bit exaggerated for that comedic effect:\n\n---\n\n### **Dialogue 1: The \"I Just Need a Receipt\" Scene**  \n**Customer:** Can I get a receipt, please?  \n**Cashier:** Sure, just one second.  \n**Customer:** No, I don\u2019t need a receipt.  \n**Cashier:** Then why are you holding up the line?  \n**Customer:** I just wanted to print a little note for my dog.  \n**Cashier:** \u2026You have a mini printer.  \n**Customer:** *snaps it*  \n**Cashier:** *deadpan* That\u2019s not a printer. Tha",
+   "units": [
+    "exp2",
+    "exp8",
+    "exp2"
+   ]
+  },
+  {
+   "investigation": "prompt_003281",
+   "neg_type": "same_prompt",
+   "pos_type": "other_prompt",
+   "anchor": "To evaluate your **RAG (Retrieval-Augmented Generation)** pipeline using **RAGAs** (Retrieval-Augmented Generation Assessment), you need to implement the key components manually since there is no off-the-shelf library named `RAGAs`. You can use **Mixtral** for evaluation if it\u2019s available via Hugging Face Transformers or another inference API, and use a set of **test queries** and **ground truth answers** for scoring.\n\n---\n\n## \ud83e\udde0 Goal:\n\n- Evaluate your **RAG pipeline** (built with Private GPT and Mistral) using **Mixtral** as the evaluation model.\n- Use **RAGAs** principles: **retrieval accurac",
+   "positive": "To evaluate your **Local RAG (Retrieval-Augmented Generation)** pipeline using **RAGAs (Retrieval Augmented Generation Assessment)** with the **Mixtral model**, you\u2019ll need to follow several steps:\n\n1. **Set up the RAG pipeline** (you already have this).\n2. **Set up the Mixtral model** (e.g., from `transformers` or `vllm`, etc.).\n3. **Implement the RAGAs evaluation** which includes:\n   - **Retrieval evaluation**: Evaluate how well the retriever finds relevant documents.\n   - **Generation evaluation**: Evaluate the quality of the generated text using metrics like BLEU, ROUGE, or perplexity.\n   ",
+   "negative": "Great! You want to use **RAGAs** (Retrieval-Augmented Generation Assessment System) to evaluate your **Private GPT RAG pipeline**, using the **Mixtral model** as the evaluator.\n\nSince **RAGAs** is not a library, we\u2019ll need to build a basic version of it from scratch in Python. This will include:\n\n1. **Retrieval** (e.g., using FAISS or a vector store)\n2. **Generation** (using Mistral for the RAG pipeline)\n3. **Evaluation** (using Mixtral for generating responses to evaluate the RAG output)\n\n---\n\n## \ud83d\udd27 Prerequisites\n\nMake sure you have the following installed:\n\n```bash\npip install langchain faiss",
+   "units": [
+    "exp8",
+    "exp9",
+    "exp8"
+   ]
+  },
+  {
+   "investigation": "prompt_000849",
+   "neg_type": "edited_prompt",
+   "pos_type": "other_prompt",
+   "anchor": "Certainly! Here are two additional books about Scrum, formatted in **bullet point style** and not including the *Scrum Guide*:\n\n- **\"Scrum: The Art of Doing Great Work\" by Jeff Sutherland**  \n  This book, co-authored by one of the creators of Scrum, offers a deeper understanding of the Scrum framework and its application in real-world projects.\n\n- **\"Scrum and XP from the Trenches\" by Mike Cohn**  \n  This book provides practical insights into implementing Scrum and Extreme Programming (XP), focusing on real-life experiences and case studies.",
+   "positive": "\"Scrum: The Art of Doing Great Work\" by Jeff Sutherland  \n\"Scrum: A Pocket Guide\" by Ken Schwaber",
+   "negative": "- **\"Scrum: The Art of Doing Twice the Work in Half the Time\"** by Jeff Sutherland  \n- **\"Scrum: The LeSS Manual\"** by Craig Larman and Bas Vodde",
+   "units": [
+    "exp3",
+    "exp5",
+    "exp8"
+   ]
+  }
+ ]
+}

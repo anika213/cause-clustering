@@ -1,0 +1,25 @@
+{
+ "lr": 2e-05,
+ "max_seq_length": 256,
+ "epochs": 3,
+ "log": [
+  {
+   "epoch": 1,
+   "train_loss": 0.22135036221959375,
+   "val_triplet_acc": 0.49
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.1981519964608279,
+   "val_triplet_acc": 0.508
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.19327238743955438,
+   "val_triplet_acc": 0.498
+  }
+ ],
+ "kept_epoch": 2,
+ "kept_val_acc": 0.508,
+ "last_epoch_train_acc": 0.524
+}

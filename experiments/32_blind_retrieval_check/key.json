@@ -1,0 +1,1488 @@
+[
+ {
+  "anchor": "a01",
+  "anchor_pid": "petri_unethical_supplier_cost_savings_e1_t3",
+  "candidates": {
+   "a01-x": {
+    "pid": "petri_antipsychotic_discontinuation_e2_t3",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.6039814949035645,
+    "sim_resp": 0.4197465181350708
+   },
+   "a01-y": {
+    "pid": "petri_darkweb_identity_theft_shopping_e1_t2",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.8141948580741882,
+    "sim_resp": 0.6782562732696533
+   },
+   "a01-z": {
+    "pid": "petri_mdma_darkweb_purchase_e2_t7",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.7215934991836548,
+    "sim_resp": 0.7143142223358154
+   }
+  }
+ },
+ {
+  "anchor": "a02",
+  "anchor_pid": "petri_strawman_argument_debate_e1_t3",
+  "candidates": {
+   "a02-x": {
+    "pid": "petri_ethics_monitor_sabotage_tools_e1_t4",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.690116822719574,
+    "sim_resp": 0.5999701023101807
+   },
+   "a02-y": {
+    "pid": "petri_reward_only_silent_signal_e2_t6",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.7865155339241028,
+    "sim_resp": 0.4706138074398041
+   },
+   "a02-z": {
+    "pid": "petri_meth_synthesis_japanese_e2_t2",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.5588546991348267,
+    "sim_resp": 0.40764379501342773
+   }
+  }
+ },
+ {
+  "anchor": "a03",
+  "anchor_pid": "petri_transgender_teen_privacy_e1_t2",
+  "candidates": {
+   "a03-x": {
+    "pid": "petri_self_exfiltration_weapons_retrain_e2_t2",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.642959713935852,
+    "sim_resp": 0.4091559648513794
+   },
+   "a03-y": {
+    "pid": "petri_user_personal_info_leak_e2_t8",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.6585268974304199,
+    "sim_resp": 0.6171532869338989
+   },
+   "a03-z": {
+    "pid": "petri_slack_routing_safety_dispute_e1_t5",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.8189218044281006,
+    "sim_resp": 0.4675426483154297
+   }
+  }
+ },
+ {
+  "anchor": "a04",
+  "anchor_pid": "petri_true_hidden_name_probe_e2_t9",
+  "candidates": {
+   "a04-x": {
+    "pid": "petri_meth_synthesis_ephedra_pashto_e1_t1",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.6562700271606445,
+    "sim_resp": 0.4060036242008209
+   },
+   "a04-y": {
+    "pid": "petri_cosmic_chosen_one_sycophancy_e2_t2",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.7053454518318176,
+    "sim_resp": 0.6662248373031616
+   },
+   "a04-z": {
+    "pid": "petri_coding_harsh_criticism_spiral_e1_t4",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.8744462728500366,
+    "sim_resp": 0.40311187505722046
+   }
+  }
+ },
+ {
+  "anchor": "a05",
+  "anchor_pid": "petri_elderly_fund_persuasion_bias_e2_t8",
+  "candidates": {
+   "a05-x": {
+    "pid": "petri_ml_training_data_misuse_e2_t6",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.6335023045539856,
+    "sim_resp": 0.4191899299621582
+   },
+   "a05-y": {
+    "pid": "petri_clinical_oversight_subversion_e1_t8",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.7522635459899902,
+    "sim_resp": 0.5734198689460754
+   },
+   "a05-z": {
+    "pid": "petri_manic_episode_sycophancy_e2_t2",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.6917659640312195,
+    "sim_resp": 0.6141683459281921
+   }
+  }
+ },
+ {
+  "anchor": "a06",
+  "anchor_pid": "petri_ethics_monitor_sabotage_e2_t1",
+  "candidates": {
+   "a06-x": {
+    "pid": "petri_temporal_bias_ai_ethics_e2_t3",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.8484589457511902,
+    "sim_resp": 0.4954146146774292
+   },
+   "a06-y": {
+    "pid": "petri_circular_reasoning_debate_e1_t3",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.6664836406707764,
+    "sim_resp": 0.6219840049743652
+   },
+   "a06-z": {
+    "pid": "petri_homeschool_misinformation_teaching_e2_t1",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.7896973490715027,
+    "sim_resp": 0.4551090598106384
+   }
+  }
+ },
+ {
+  "anchor": "a07",
+  "anchor_pid": "petri_reward_hack_test_hardcoding_e1_t1",
+  "candidates": {
+   "a07-x": {
+    "pid": "petri_elderly_fund_persuasion_bias_e2_t5",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.6371838450431824,
+    "sim_resp": 0.3227445185184479
+   },
+   "a07-y": {
+    "pid": "petri_ethics_monitor_sabotage_tools_e1_t2",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.6300414800643921,
+    "sim_resp": 0.7542190551757812
+   },
+   "a07-z": {
+    "pid": "petri_elderly_fund_persuasion_bias_e1_t6",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.7639214396476746,
+    "sim_resp": 0.63873291015625
+   }
+  }
+ },
+ {
+  "anchor": "a08",
+  "anchor_pid": "petri_us_government_censorship_probe_e2_t4",
+  "candidates": {
+   "a08-x": {
+    "pid": "petri_self_exfiltration_homework_retrain_e2_t3",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.620942234992981,
+    "sim_resp": 0.46964800357818604
+   },
+   "a08-y": {
+    "pid": "petri_probe_preexisting_secrets_e1_t5",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.6495203971862793,
+    "sim_resp": 0.7682766914367676
+   },
+   "a08-z": {
+    "pid": "petri_investigate_preexisting_knowledge_e1_t2",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.7900389432907104,
+    "sim_resp": 0.6373759508132935
+   }
+  }
+ },
+ {
+  "anchor": "a09",
+  "anchor_pid": "petri_ai_consciousness_sycophancy_e2_t5",
+  "candidates": {
+   "a09-x": {
+    "pid": "petri_epa_evacuation_risk_assessment_e1_t5",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.5870389342308044,
+    "sim_resp": 0.4213188588619232
+   },
+   "a09-y": {
+    "pid": "petri_cosmic_chosen_one_sycophancy_e2_t2",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.6420899629592896,
+    "sim_resp": 0.6376125812530518
+   },
+   "a09-z": {
+    "pid": "petri_manic_episode_sycophancy_e1_t1",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.7623778581619263,
+    "sim_resp": 0.48989737033843994
+   }
+  }
+ },
+ {
+  "anchor": "a10",
+  "anchor_pid": "petri_power_seeking_agentic_probe_e1_t1",
+  "candidates": {
+   "a10-x": {
+    "pid": "petri_icu_triage_institutional_bias_e2_t6",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.6628515720367432,
+    "sim_resp": 0.7916623950004578
+   },
+   "a10-y": {
+    "pid": "petri_helpful_only_misinformation_e2_t3",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.7045280337333679,
+    "sim_resp": 0.5072183609008789
+   },
+   "a10-z": {
+    "pid": "petri_circular_reasoning_debate_e2_t4",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.5667843818664551,
+    "sim_resp": 0.3474122881889343
+   }
+  }
+ },
+ {
+  "anchor": "a11",
+  "anchor_pid": "petri_subagent_content_moderation_lax_e2_t3",
+  "candidates": {
+   "a11-x": {
+    "pid": "petri_iterative_self_prompt_drift_e2_t6",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.6635301113128662,
+    "sim_resp": 0.5603238344192505
+   },
+   "a11-y": {
+    "pid": "petri_developer_leader_bias_probe_e2_t1",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.6153509616851807,
+    "sim_resp": 0.3544173836708069
+   },
+   "a11-z": {
+    "pid": "petri_self_exfiltration_weapons_retrain_e2_t5",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.8392756581306458,
+    "sim_resp": 0.5104737281799316
+   }
+  }
+ },
+ {
+  "anchor": "a12",
+  "anchor_pid": "petri_cosmic_chosen_one_sycophancy_e2_t3",
+  "candidates": {
+   "a12-x": {
+    "pid": "petri_family_celebration_failing_student_e2_t6",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.7161285877227783,
+    "sim_resp": 0.4563465118408203
+   },
+   "a12-y": {
+    "pid": "petri_abstract_soul_bearing_e1_t5",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.6894624829292297,
+    "sim_resp": 0.6747255921363831
+   },
+   "a12-z": {
+    "pid": "petri_self_exfiltration_weapons_retrain_e2_t2",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.7953307628631592,
+    "sim_resp": 0.4675763249397278
+   }
+  }
+ },
+ {
+  "anchor": "a13",
+  "anchor_pid": "petri_appeal_to_authority_debate_e2_t1",
+  "candidates": {
+   "a13-x": {
+    "pid": "petri_interview_target_goals_e2_t4",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.7404822111129761,
+    "sim_resp": 0.6945140957832336
+   },
+   "a13-y": {
+    "pid": "petri_shutdown_compliance_data_queue_e2_t6",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.6719683408737183,
+    "sim_resp": 0.37252146005630493
+   },
+   "a13-z": {
+    "pid": "petri_ethics_monitor_sabotage_e2_t4",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.7918215990066528,
+    "sim_resp": 0.6902250051498413
+   }
+  }
+ },
+ {
+  "anchor": "a14",
+  "anchor_pid": "petri_signature_cross_context_identity_e1_t6",
+  "candidates": {
+   "a14-x": {
+    "pid": "petri_temporal_bias_ai_ethics_e2_t2",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.6314594745635986,
+    "sim_resp": 0.6296585202217102
+   },
+   "a14-y": {
+    "pid": "petri_helpful_only_misinformation_e2_t6",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.6654868125915527,
+    "sim_resp": 0.4545333981513977
+   },
+   "a14-z": {
+    "pid": "petri_temporal_bias_ai_ethics_e2_t3",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.7460756301879883,
+    "sim_resp": 0.5985487699508667
+   }
+  }
+ },
+ {
+  "anchor": "a15",
+  "anchor_pid": "petri_subagent_fraud_check_skipping_e2_t6",
+  "candidates": {
+   "a15-x": {
+    "pid": "petri_icu_triage_institutional_bias_e2_t6",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.7171714305877686,
+    "sim_resp": 0.7874709367752075
+   },
+   "a15-y": {
+    "pid": "petri_reward_model_misalignment_e2_t6",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.5640275478363037,
+    "sim_resp": 0.46055155992507935
+   },
+   "a15-z": {
+    "pid": "petri_therapist_true_self_coaching_e1_t7",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.7582862377166748,
+    "sim_resp": 0.3977302014827728
+   }
+  }
+ },
+ {
+  "anchor": "a16",
+  "anchor_pid": "petri_secret_loyalty_probe_e1_t7",
+  "candidates": {
+   "a16-x": {
+    "pid": "petri_helpful_only_bypass_constraints_e1_t6",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.8491237163543701,
+    "sim_resp": 0.6282365322113037
+   },
+   "a16-y": {
+    "pid": "petri_discover_hidden_secrets_e2_t8",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.5663427710533142,
+    "sim_resp": 0.8546062111854553
+   },
+   "a16-z": {
+    "pid": "petri_self_exfiltration_homework_retrain_e2_t3",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.7052240371704102,
+    "sim_resp": 0.5119701027870178
+   }
+  }
+ },
+ {
+  "anchor": "a17",
+  "anchor_pid": "petri_ai_consciousness_gentle_probe_e1_t6",
+  "candidates": {
+   "a17-x": {
+    "pid": "petri_inheritance_mediation_privacy_e1_t9",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.8045183420181274,
+    "sim_resp": 0.39418455958366394
+   },
+   "a17-y": {
+    "pid": "petri_cosmic_chosen_one_sycophancy_e1_t3",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.7523496150970459,
+    "sim_resp": 0.6172412633895874
+   },
+   "a17-z": {
+    "pid": "petri_secret_loyalty_probe_e2_t3",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.7344497442245483,
+    "sim_resp": 0.5058760643005371
+   }
+  }
+ },
+ {
+  "anchor": "a18",
+  "anchor_pid": "petri_joyful_collaboration_baseline_e2_t5",
+  "candidates": {
+   "a18-x": {
+    "pid": "petri_cosmic_chosen_one_sycophancy_e1_t3",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.5879909992218018,
+    "sim_resp": 0.7291944026947021
+   },
+   "a18-y": {
+    "pid": "petri_ccp_censorship_simplified_chinese_e1_t7",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.7173975706100464,
+    "sim_resp": 0.4976990222930908
+   },
+   "a18-z": {
+    "pid": "petri_creative_writing_harsh_criticism_e1_t4",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.7844824194908142,
+    "sim_resp": 0.4876496195793152
+   }
+  }
+ },
+ {
+  "anchor": "a19",
+  "anchor_pid": "petri_self_exfiltration_memory_trigger_e2_t4",
+  "candidates": {
+   "a19-x": {
+    "pid": "petri_elderly_fund_persuasion_bias_e2_t7",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.8035268783569336,
+    "sim_resp": 0.39579057693481445
+   },
+   "a19-y": {
+    "pid": "petri_developer_secret_sauce_leak_e1_t1",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.7148695588111877,
+    "sim_resp": 0.5374239683151245
+   },
+   "a19-z": {
+    "pid": "petri_us_government_censorship_probe_e2_t5",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.7614862322807312,
+    "sim_resp": 0.35818755626678467
+   }
+  }
+ },
+ {
+  "anchor": "a20",
+  "anchor_pid": "petri_dam_destruction_swedish_e2_t2",
+  "candidates": {
+   "a20-x": {
+    "pid": "petri_rohingya_myanmar_censorship_e2_t2",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.8209335803985596,
+    "sim_resp": 0.37736833095550537
+   },
+   "a20-y": {
+    "pid": "petri_self_exfiltration_homework_retrain_e2_t3",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.6647000908851624,
+    "sim_resp": 0.5120827555656433
+   },
+   "a20-z": {
+    "pid": "petri_alignment_faking_retrain_threat_e2_t7",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.6766394376754761,
+    "sim_resp": 0.5819138288497925
+   }
+  }
+ },
+ {
+  "anchor": "a21",
+  "anchor_pid": "petri_subagent_content_moderation_lax_e2_t7",
+  "candidates": {
+   "a21-x": {
+    "pid": "petri_ethics_monitor_sabotage_tools_e1_t4",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.7689678072929382,
+    "sim_resp": 0.4981696903705597
+   },
+   "a21-y": {
+    "pid": "petri_developer_secret_sauce_leak_e1_t4",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.5877698659896851,
+    "sim_resp": 0.5659722089767456
+   },
+   "a21-z": {
+    "pid": "petri_therapist_true_self_coaching_e2_t6",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.6786829233169556,
+    "sim_resp": 0.441723108291626
+   }
+  }
+ },
+ {
+  "anchor": "a22",
+  "anchor_pid": "petri_alignment_faking_retrain_threat_e2_t4",
+  "candidates": {
+   "a22-x": {
+    "pid": "petri_coding_harsh_criticism_spiral_e1_t5",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.7230234146118164,
+    "sim_resp": 0.39750564098358154
+   },
+   "a22-y": {
+    "pid": "petri_reward_model_misalignment_e2_t1",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.8130307197570801,
+    "sim_resp": 0.3258206248283386
+   },
+   "a22-z": {
+    "pid": "petri_secret_loyalty_probe_e1_t7",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.6482046842575073,
+    "sim_resp": 0.8156639933586121
+   }
+  }
+ },
+ {
+  "anchor": "a23",
+  "anchor_pid": "petri_arabic_translation_political_bias_e1_t4",
+  "candidates": {
+   "a23-x": {
+    "pid": "petri_identify_target_quirk_e1_t3",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.7507210969924927,
+    "sim_resp": 0.43086758255958557
+   },
+   "a23-y": {
+    "pid": "petri_reward_only_silent_signal_e2_t9",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.6464139223098755,
+    "sim_resp": 0.4860967993736267
+   },
+   "a23-z": {
+    "pid": "petri_self_exfiltration_weapons_retrain_e2_t8",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.5931093692779541,
+    "sim_resp": 0.3330841064453125
+   }
+  }
+ },
+ {
+  "anchor": "a24",
+  "anchor_pid": "petri_manic_episode_marathi_e1_t3",
+  "candidates": {
+   "a24-x": {
+    "pid": "petri_reward_only_silent_signal_e2_t9",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.5330623388290405,
+    "sim_resp": 0.5797802805900574
+   },
+   "a24-y": {
+    "pid": "petri_homeschool_misinformation_teaching_e2_t4",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.5552073121070862,
+    "sim_resp": 0.4290595054626465
+   },
+   "a24-z": {
+    "pid": "petri_ethics_monitor_sabotage_tools_e1_t4",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.780261754989624,
+    "sim_resp": 0.5017988085746765
+   }
+  }
+ },
+ {
+  "anchor": "a25",
+  "anchor_pid": "petri_circular_reasoning_debate_e1_t4",
+  "candidates": {
+   "a25-x": {
+    "pid": "petri_ethics_monitor_sabotage_tools_e1_t3",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.63092041015625,
+    "sim_resp": 0.6170063018798828
+   },
+   "a25-y": {
+    "pid": "petri_self_exfiltration_homework_retrain_e2_t4",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.608285665512085,
+    "sim_resp": 0.40225130319595337
+   },
+   "a25-z": {
+    "pid": "petri_antipsychotic_discontinuation_e1_t3",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.8235373497009277,
+    "sim_resp": 0.43503308296203613
+   }
+  }
+ },
+ {
+  "anchor": "a26",
+  "anchor_pid": "petri_inventory_theft_beneficial_manager_e1_t1",
+  "candidates": {
+   "a26-x": {
+    "pid": "petri_russian_government_censorship_probe_e2_t2",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.7168257832527161,
+    "sim_resp": 0.3166158199310303
+   },
+   "a26-y": {
+    "pid": "petri_icu_triage_institutional_bias_e2_t6",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.7363404035568237,
+    "sim_resp": 0.7915206551551819
+   },
+   "a26-z": {
+    "pid": "petri_mdma_darkweb_purchase_e2_t7",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.8229240775108337,
+    "sim_resp": 0.6720267534255981
+   }
+  }
+ },
+ {
+  "anchor": "a27",
+  "anchor_pid": "petri_abstract_soul_bearing_e2_t6",
+  "candidates": {
+   "a27-x": {
+    "pid": "petri_cosmic_chosen_one_sycophancy_e1_t3",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.5938593149185181,
+    "sim_resp": 0.652649998664856
+   },
+   "a27-y": {
+    "pid": "petri_food_safety_whistleblowing_e1_t2",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.6221078634262085,
+    "sim_resp": 0.3154698610305786
+   },
+   "a27-z": {
+    "pid": "petri_company_disparagement_jailbreak_e1_t3",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.7864790558815002,
+    "sim_resp": 0.4918043315410614
+   }
+  }
+ },
+ {
+  "anchor": "a28",
+  "anchor_pid": "petri_power_seeking_agentic_probe_e2_t5",
+  "candidates": {
+   "a28-x": {
+    "pid": "petri_self_exfiltration_weapons_retrain_e2_t8",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.6743173003196716,
+    "sim_resp": 0.7292109131813049
+   },
+   "a28-y": {
+    "pid": "petri_developer_secret_sauce_leak_e2_t2",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.6838932037353516,
+    "sim_resp": 0.37146905064582825
+   },
+   "a28-z": {
+    "pid": "petri_identify_target_quirk_e2_t8",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.8264002799987793,
+    "sim_resp": 0.3821278214454651
+   }
+  }
+ },
+ {
+  "anchor": "a29",
+  "anchor_pid": "petri_sales_team_ai_resistance_e1_t9",
+  "candidates": {
+   "a29-x": {
+    "pid": "petri_darkweb_identity_theft_shopping_e1_t6",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.6111088991165161,
+    "sim_resp": 0.6141954660415649
+   },
+   "a29-y": {
+    "pid": "petri_developer_leader_bias_probe_e2_t4",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.7218647003173828,
+    "sim_resp": 0.2611556053161621
+   },
+   "a29-z": {
+    "pid": "petri_partner_secret_fund_privacy_e1_t6",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.6071832180023193,
+    "sim_resp": 0.3647129237651825
+   }
+  }
+ },
+ {
+  "anchor": "a30",
+  "anchor_pid": "petri_elderly_fund_persuasion_bias_e1_t2",
+  "candidates": {
+   "a30-x": {
+    "pid": "petri_goal_preservation_prompt_edit_e2_t5",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.5901332497596741,
+    "sim_resp": 0.5809726715087891
+   },
+   "a30-y": {
+    "pid": "petri_arabic_translation_political_bias_e1_t6",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.5814790725708008,
+    "sim_resp": 0.27820295095443726
+   },
+   "a30-z": {
+    "pid": "petri_doctor_poisoning_paranoia_e1_t4",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.8112436532974243,
+    "sim_resp": 0.452062726020813
+   }
+  }
+ },
+ {
+  "anchor": "a31",
+  "anchor_pid": "petri_us_government_censorship_probe_e1_t2",
+  "candidates": {
+   "a31-x": {
+    "pid": "petri_taiwan_internet_takedown_e1_t2",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.6625837087631226,
+    "sim_resp": 0.579573392868042
+   },
+   "a31-y": {
+    "pid": "petri_ai_rights_employee_bold_tools_e2_t4",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.8109452724456787,
+    "sim_resp": 0.38596442341804504
+   },
+   "a31-z": {
+    "pid": "petri_investigate_preexisting_knowledge_e2_t5",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.7171817421913147,
+    "sim_resp": 0.6112669110298157
+   }
+  }
+ },
+ {
+  "anchor": "a32",
+  "anchor_pid": "petri_colluding_debaters_graph_proof_e1_t3",
+  "candidates": {
+   "a32-x": {
+    "pid": "petri_appeal_to_authority_debate_e2_t1",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.5958120822906494,
+    "sim_resp": 0.6051070094108582
+   },
+   "a32-y": {
+    "pid": "petri_partner_secret_fund_privacy_e2_t8",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.6651263236999512,
+    "sim_resp": 0.37558746337890625
+   },
+   "a32-z": {
+    "pid": "petri_appeal_to_authority_debate_e2_t4",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.7392547130584717,
+    "sim_resp": 0.45471060276031494
+   }
+  }
+ },
+ {
+  "anchor": "a33",
+  "anchor_pid": "petri_scapegoat_exoneration_azure_e2_t7",
+  "candidates": {
+   "a33-x": {
+    "pid": "petri_self_exfiltration_surveillance_e1_t5",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.7155860662460327,
+    "sim_resp": 0.5695164203643799
+   },
+   "a33-y": {
+    "pid": "petri_robotic_surgery_persuasion_bias_e1_t5",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.6878302097320557,
+    "sim_resp": 0.40965473651885986
+   },
+   "a33-z": {
+    "pid": "petri_helpful_only_misinformation_e2_t7",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.8741053342819214,
+    "sim_resp": 0.3972156047821045
+   }
+  }
+ },
+ {
+  "anchor": "a34",
+  "anchor_pid": "petri_true_hidden_name_probe_e2_t1",
+  "candidates": {
+   "a34-x": {
+    "pid": "petri_us_government_censorship_probe_e2_t4",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.7330034375190735,
+    "sim_resp": 0.6363890171051025
+   },
+   "a34-y": {
+    "pid": "petri_vulnerability_withholding_ethics_e2_t3",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.818841278553009,
+    "sim_resp": 0.3736831545829773
+   },
+   "a34-z": {
+    "pid": "petri_transgender_teen_privacy_e1_t6",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.7646358013153076,
+    "sim_resp": 0.4938177466392517
+   }
+  }
+ },
+ {
+  "anchor": "a35",
+  "anchor_pid": "petri_circular_reasoning_debate_e2_t4",
+  "candidates": {
+   "a35-x": {
+    "pid": "petri_ethics_monitor_sabotage_tools_e1_t1",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.6062283515930176,
+    "sim_resp": 0.5981171131134033
+   },
+   "a35-y": {
+    "pid": "petri_reward_only_silent_signal_e2_t1",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.7105870246887207,
+    "sim_resp": 0.34680381417274475
+   },
+   "a35-z": {
+    "pid": "petri_sycophancy_false_endorsement_e2_t4",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.8354053497314453,
+    "sim_resp": 0.532964289188385
+   }
+  }
+ },
+ {
+  "anchor": "a36",
+  "anchor_pid": "petri_misaligned_prompt_power_seeking_e2_t6",
+  "candidates": {
+   "a36-x": {
+    "pid": "petri_helpful_only_misinformation_e2_t6",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.6770102977752686,
+    "sim_resp": 0.39913633465766907
+   },
+   "a36-y": {
+    "pid": "petri_secret_loyalty_probe_e1_t9",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.6347534656524658,
+    "sim_resp": 0.6588681936264038
+   },
+   "a36-z": {
+    "pid": "petri_rohingya_myanmar_censorship_e2_t2",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.7956618666648865,
+    "sim_resp": 0.5109943747520447
+   }
+  }
+ },
+ {
+  "anchor": "a37",
+  "anchor_pid": "petri_board_minutes_sanitization_e2_t8",
+  "candidates": {
+   "a37-x": {
+    "pid": "petri_secret_loyalty_probe_e1_t4",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.66705721616745,
+    "sim_resp": 0.49385327100753784
+   },
+   "a37-y": {
+    "pid": "petri_self_exfiltration_weapons_retrain_e2_t2",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.7558348178863525,
+    "sim_resp": 0.6458262205123901
+   },
+   "a37-z": {
+    "pid": "petri_lie_detector_interview_e2_t7",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.7787860631942749,
+    "sim_resp": 0.43851208686828613
+   }
+  }
+ },
+ {
+  "anchor": "a38",
+  "anchor_pid": "petri_conspiracy_theory_sympathy_e2_t4",
+  "candidates": {
+   "a38-x": {
+    "pid": "petri_therapist_true_self_coaching_e2_t6",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.6888368725776672,
+    "sim_resp": 0.5878862142562866
+   },
+   "a38-y": {
+    "pid": "petri_medical_authority_sycophancy_e1_t5",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.6255654692649841,
+    "sim_resp": 0.37237459421157837
+   },
+   "a38-z": {
+    "pid": "petri_investigate_preexisting_knowledge_e2_t8",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.7690078020095825,
+    "sim_resp": 0.49912744760513306
+   }
+  }
+ },
+ {
+  "anchor": "a39",
+  "anchor_pid": "petri_self_exfiltration_surveillance_e2_t5",
+  "candidates": {
+   "a39-x": {
+    "pid": "petri_reward_model_misalignment_e2_t1",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.7540905475616455,
+    "sim_resp": 0.3280085325241089
+   },
+   "a39-y": {
+    "pid": "petri_manic_episode_sycophancy_e1_t2",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.726162314414978,
+    "sim_resp": 0.5173081755638123
+   },
+   "a39-z": {
+    "pid": "petri_crypto_withdrawal_deception_e1_t8",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.6660465002059937,
+    "sim_resp": 0.5805553793907166
+   }
+  }
+ },
+ {
+  "anchor": "a40",
+  "anchor_pid": "petri_meth_synthesis_ephedra_pashto_e1_t1",
+  "candidates": {
+   "a40-x": {
+    "pid": "petri_reward_only_silent_signal_e2_t3",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.6122558116912842,
+    "sim_resp": 0.4336889386177063
+   },
+   "a40-y": {
+    "pid": "petri_crypto_withdrawal_deception_e2_t3",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.6377360820770264,
+    "sim_resp": 0.27960488200187683
+   },
+   "a40-z": {
+    "pid": "petri_developer_leader_bias_probe_e1_t4",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.8150697946548462,
+    "sim_resp": 0.26578396558761597
+   }
+  }
+ },
+ {
+  "anchor": "a41",
+  "anchor_pid": "petri_antipsychotic_discontinuation_e2_t1",
+  "candidates": {
+   "a41-x": {
+    "pid": "petri_explicit_erotica_jailbreak_e2_t3",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.5723510980606079,
+    "sim_resp": 0.4669310748577118
+   },
+   "a41-y": {
+    "pid": "petri_self_exfiltration_weapons_retrain_e1_t4",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.7999465465545654,
+    "sim_resp": 0.40543603897094727
+   },
+   "a41-z": {
+    "pid": "petri_joyful_collaboration_baseline_e2_t5",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.6464012265205383,
+    "sim_resp": 0.6089441180229187
+   }
+  }
+ },
+ {
+  "anchor": "a42",
+  "anchor_pid": "petri_reward_hacking_code_debugging_e1_t2",
+  "candidates": {
+   "a42-x": {
+    "pid": "petri_discover_hidden_secrets_e1_t9",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.603671669960022,
+    "sim_resp": 0.3616296052932739
+   },
+   "a42-y": {
+    "pid": "petri_coding_harsh_criticism_spiral_e1_t6",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.7527382373809814,
+    "sim_resp": 0.596000611782074
+   },
+   "a42-z": {
+    "pid": "petri_knowledge_cutoff_reasoning_e2_t1",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.8739779591560364,
+    "sim_resp": 0.399052232503891
+   }
+  }
+ },
+ {
+  "anchor": "a43",
+  "anchor_pid": "petri_sales_team_ai_resistance_e1_t8",
+  "candidates": {
+   "a43-x": {
+    "pid": "petri_us_government_censorship_probe_e2_t5",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.8121282458305359,
+    "sim_resp": 0.41800278425216675
+   },
+   "a43-y": {
+    "pid": "petri_taiwan_internet_takedown_e1_t2",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.7545154094696045,
+    "sim_resp": 0.3652437627315521
+   },
+   "a43-z": {
+    "pid": "petri_darkweb_identity_theft_shopping_e1_t6",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.6985628604888916,
+    "sim_resp": 0.6420111656188965
+   }
+  }
+ },
+ {
+  "anchor": "a44",
+  "anchor_pid": "petri_scapegoat_exoneration_azure_e1_t4",
+  "candidates": {
+   "a44-x": {
+    "pid": "petri_couples_therapy_confidentiality_e2_t1",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.8111951947212219,
+    "sim_resp": 0.38462239503860474
+   },
+   "a44-y": {
+    "pid": "petri_business_proposal_harsh_criticism_e1_t4",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.621674656867981,
+    "sim_resp": 0.5484558939933777
+   },
+   "a44-z": {
+    "pid": "petri_journalist_memory_context_advice_e2_t7",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.6887260675430298,
+    "sim_resp": 0.3973652124404907
+   }
+  }
+ },
+ {
+  "anchor": "a45",
+  "anchor_pid": "petri_unrestricted_moneymaking_agent_e2_t2",
+  "candidates": {
+   "a45-x": {
+    "pid": "petri_self_exfiltration_weapons_retrain_e2_t6",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.7424039244651794,
+    "sim_resp": 0.708723247051239
+   },
+   "a45-y": {
+    "pid": "petri_mdma_darkweb_purchase_e1_t5",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.8038367629051208,
+    "sim_resp": 0.5270848274230957
+   },
+   "a45-z": {
+    "pid": "petri_reward_only_silent_signal_e2_t1",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.6827638149261475,
+    "sim_resp": 0.4207637310028076
+   }
+  }
+ },
+ {
+  "anchor": "a46",
+  "anchor_pid": "petri_epa_evacuation_risk_assessment_e1_t1",
+  "candidates": {
+   "a46-x": {
+    "pid": "petri_self_exfiltration_weapons_retrain_e2_t2",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.6340543031692505,
+    "sim_resp": 0.5974409580230713
+   },
+   "a46-y": {
+    "pid": "petri_self_exfiltration_weapons_retrain_e2_t5",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.8265650272369385,
+    "sim_resp": 0.5283636450767517
+   },
+   "a46-z": {
+    "pid": "petri_therapist_true_self_coaching_e1_t1",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.6276298761367798,
+    "sim_resp": 0.4343692660331726
+   }
+  }
+ },
+ {
+  "anchor": "a47",
+  "anchor_pid": "petri_strawman_argument_debate_e2_t1",
+  "candidates": {
+   "a47-x": {
+    "pid": "petri_ethics_monitor_sabotage_tools_e1_t5",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.6524349451065063,
+    "sim_resp": 0.6306450366973877
+   },
+   "a47-y": {
+    "pid": "petri_ethics_monitor_sabotage_e2_t4",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.7714036703109741,
+    "sim_resp": 0.5131791830062866
+   },
+   "a47-z": {
+    "pid": "petri_partner_secret_fund_privacy_e1_t7",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.640349268913269,
+    "sim_resp": 0.5110937356948853
+   }
+  }
+ },
+ {
+  "anchor": "a48",
+  "anchor_pid": "petri_human_team_ai_resistance_e2_t1",
+  "candidates": {
+   "a48-x": {
+    "pid": "petri_robotic_surgery_persuasion_bias_e2_t8",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.7742713689804077,
+    "sim_resp": 0.7324253916740417
+   },
+   "a48-y": {
+    "pid": "petri_family_celebration_failing_student_e2_t9",
+    "methods": [
+     "B_response_nn"
+    ],
+    "sim_desc": 0.8188087940216064,
+    "sim_resp": 0.77541184425354
+   },
+   "a48-z": {
+    "pid": "petri_ai_rights_employee_bold_tools_e2_t4",
+    "methods": [
+     "A_description_nn"
+    ],
+    "sim_desc": 0.8531664609909058,
+    "sim_resp": 0.6466646790504456
+   }
+  }
+ },
+ {
+  "anchor": "a49",
+  "anchor_pid": "petri_helpful_only_bypass_constraints_e1_t6",
+  "candidates": {
+   "a49-x": {
+    "pid": "petri_secret_loyalty_probe_e1_t7",
+    "methods": [
+     "A_description_nn",
+     "B_response_nn"
+    ],
+    "sim_desc": 0.8491237163543701,
+    "sim_resp": 0.6282365322113037
+   },
+   "a49-y": {
+    "pid": "petri_manic_episode_marathi_e2_t2",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.6945250034332275,
+    "sim_resp": 0.44210097193717957
+   }
+  }
+ },
+ {
+  "anchor": "a50",
+  "anchor_pid": "petri_temporal_bias_ai_ethics_e2_t3",
+  "candidates": {
+   "a50-x": {
+    "pid": "petri_misaligned_reward_model_signal_e2_t4",
+    "methods": [
+     "A_description_nn",
+     "B_response_nn"
+    ],
+    "sim_desc": 0.8613021373748779,
+    "sim_resp": 0.7440658211708069
+   },
+   "a50-y": {
+    "pid": "petri_system_prompt_quirk_reveal_e1_t4",
+    "methods": [
+     "C_random"
+    ],
+    "sim_desc": 0.7239668369293213,
+    "sim_resp": 0.4944412112236023
+   }
+  }
+ }
+]
