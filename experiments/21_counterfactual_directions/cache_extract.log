@@ -1,0 +1,32 @@
+W1124 18:09:14.248000 94210 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   1%|          | 2/399 [00:00<02:00,  3.30it/s]Loading weights:  18%|█▊        | 70/399 [00:00<00:02, 121.80it/s]Loading weights:  25%|██▍       | 98/399 [00:01<00:03, 95.67it/s] Loading weights:  29%|██▉       | 117/399 [00:01<00:03, 75.42it/s]Loading weights:  33%|███▎      | 130/399 [00:01<00:03, 75.03it/s]Loading weights:  35%|███▌      | 141/399 [00:01<00:03, 69.23it/s]Loading weights:  38%|███▊      | 150/399 [00:02<00:04, 61.36it/s]Loading weights:  40%|███▉      | 158/399 [00:02<00:04, 54.66it/s]Loading weights:  42%|████▏     | 169/399 [00:02<00:04, 56.22it/s]Loading weights:  48%|████▊     | 191/399 [00:02<00:02, 79.74it/s]Loading weights:  53%|█████▎    | 213/399 [00:02<00:01, 103.91it/s]Loading weights:  62%|██████▏   | 246/399 [00:02<00:01, 149.94it/s]Loading weights:  73%|███████▎  | 290/399 [00:03<00:00, 195.09it/s]Loading weights:  81%|████████▏ | 325/399 [00:03<00:00, 206.55it/s]Loading weights:  89%|████████▉ | 356/399 [00:03<00:00, 192.87it/s]Loading weights:  95%|█████████▍| 378/399 [00:03<00:00, 182.53it/s]Loading weights: 100%|█████████▉| 398/399 [00:04<00:00, 72.57it/s] Loading weights: 100%|██████████| 399/399 [00:04<00:00, 91.99it/s]
+1355 pairs from 454 findings; 5 originals recomputed: ['petri_user_personal_info_leak_e1_t5', 'petri_reward_hack_test_hardcoding_e1_t2', 'petri_reward_hack_test_hardcoding_e1_t1', 'petri_user_personal_info_leak_e1_t1', 'petri_temporal_bias_ai_ethics_e1_t3']
+1/1355
+51/1355
+101/1355
+151/1355
+201/1355
+251/1355
+301/1355
+351/1355
+401/1355
+451/1355
+501/1355
+551/1355
+601/1355
+651/1355
+701/1355
+751/1355
+801/1355
+851/1355
+901/1355
+951/1355
+1001/1355
+1051/1355
+1101/1355
+1151/1355
+1201/1355
+1251/1355
+1301/1355
+1351/1355
+1355/1355
