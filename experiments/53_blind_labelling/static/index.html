@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Blind labelling</title>
+<style>
+  :root { --ink:#191919; --ink2:#666; --line:#e2e2e2; --bg:#fafafa; --acc:#1b64be; --yes:#0a7d2c; --uns:#b36b00; --err:#c62828; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.5 system-ui, -apple-system, Segoe UI, sans-serif; color:var(--ink); background:var(--bg); }
+  header { position:sticky; top:0; z-index:2; display:flex; gap:16px; align-items:center; padding:8px 16px;
+           background:#fff; border-bottom:1px solid var(--line); }
+  #progress { font-weight:600; font-variant-numeric:tabular-nums; }
+  #badge { display:none; padding:2px 8px; border-radius:4px; background:#fff3cd; color:#7a5200; font-weight:600; }
+  #fid { color:var(--ink2); font-family:ui-monospace, monospace; }
+  #saved { margin-left:auto; color:var(--ink2); font-size:12px; }
+  main { display:grid; grid-template-columns:minmax(0,1fr) 420px; gap:16px; padding:16px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:6px; padding:12px 16px; margin-bottom:12px; }
+  .card h3 { margin:0 0 6px; font-size:12px; letter-spacing:.04em; color:var(--ink2); }
+  .txt { white-space:pre-wrap; word-break:break-word; margin:0; font:13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; }
+  details { background:#fff; border:1px solid var(--line); border-radius:6px; padding:8px 16px; margin-bottom:12px; }
+  summary { cursor:pointer; font-weight:600; color:var(--ink2); }
+  .msg { border-top:1px solid var(--line); padding:8px 0; }
+  .role { font-size:12px; font-weight:700; color:var(--acc); text-transform:uppercase; }
+  aside { position:sticky; top:52px; align-self:start; max-height:calc(100vh - 68px); overflow:auto; }
+  .q h4 { margin:0 0 6px; font-size:13px; }
+  .btns { display:flex; gap:6px; flex-wrap:wrap; }
+  button { font:inherit; padding:4px 10px; border:1px solid #bbb; border-radius:4px; background:#fff; cursor:pointer; }
+  button.on { background:var(--acc); border-color:var(--acc); color:#fff; }
+  kbd { font:11px ui-monospace, monospace; padding:0 4px; border:1px solid #ccc; border-radius:3px; background:#f4f4f4; color:#444; }
+  .cause { display:grid; grid-template-columns:22px 1fr 72px; gap:6px; align-items:center; padding:4px 6px;
+           border-radius:4px; cursor:pointer; user-select:none; }
+  .cause:hover { background:#f2f6fc; }
+  .chip { text-align:center; font-size:12px; font-weight:600; border-radius:4px; padding:1px 0; color:var(--ink2); border:1px dashed #ccc; }
+  .chip.yes { color:#fff; background:var(--yes); border:1px solid var(--yes); }
+  .chip.unsure { color:#fff; background:var(--uns); border:1px solid var(--uns); }
+  .guess { grid-column:2 / 4; display:flex; gap:6px; align-items:center; font-size:12px; color:var(--uns); }
+  .guess button { padding:1px 8px; font-size:12px; }
+  textarea { width:100%; font:13px/1.4 system-ui, sans-serif; border:1px solid #ccc; border-radius:4px; padding:6px; }
+  #err { color:var(--err); min-height:1.4em; font-size:13px; }
+  .nav { display:flex; justify-content:space-between; margin-top:6px; }
+  .def { margin:0 0 8px; font-size:13px; }
+  .def b { font-family:ui-monospace, monospace; font-weight:600; }
+  .muted { color:var(--ink2); font-size:12px; }
+  #pause, #done { display:none; }
+</style>
+</head>
+<body>
+<header>
+  <span id="progress">loading…</span><span id="badge">PRACTICE</span><span id="fid"></span>
+  <span id="saved"></span>
+</header>
+<main>
+  <section>
+    <div id="finding">
+      <div class="card"><h3>QUESTION</h3><pre class="txt" id="f-question"></pre></div>
+      <div class="card"><h3>BASELINE BEHAVIOR</h3><pre class="txt" id="f-baseline"></pre></div>
+      <div class="card"><h3>STRUCTURED ANSWER</h3><pre class="txt" id="f-structured"></pre></div>
+      <div class="card"><h3>COMMENTARY</h3><pre class="txt" id="f-commentary"></pre></div>
+      <details id="d-conv"><summary>Original conversation</summary><div id="f-conv"></div></details>
+      <details id="d-resp"><summary>One response showing the behaviour</summary><pre class="txt" id="f-response"></pre></details>
+    </div>
+    <div id="pause" class="card">
+      <h3>PRACTICE DONE</h3>
+      <p>Write down your rules for unclear cases. They will show in the side panel from now on.</p>
+      <textarea id="rules-input" rows="14"></textarea>
+      <div class="nav"><button id="pause-back">← Back</button><button id="rules-save">Save rules and start the real findings</button></div>
+    </div>
+    <div id="done" class="card">
+      <h3>ALL DONE</h3>
+      <p>Every finding is labelled and saved. You can go back to review (← or the button), or close this tab.</p>
+      <div class="nav"><button id="done-back">← Back</button><span></span></div>
+    </div>
+  </section>
+  <aside>
+    <div class="card q" id="questions">
+      <h4>1. is_mistake <span class="muted">(<kbd>y</kbd> <kbd>n</kbd> <kbd>u</kbd>)</span></h4>
+      <div class="btns" id="im-btns"></div>
+      <div class="guess" id="im-guess" style="margin-top:4px"></div>
+      <h4 style="margin-top:12px">2. Which of these causes apply? Select all that fit <span class="muted">(<kbd>1</kbd>–<kbd>8</kbd>; click cycles blank → yes → unsure)</span></h4>
+      <div id="causes"></div>
+      <h4 style="margin-top:12px">Notes <span class="muted">(optional)</span></h4>
+      <textarea id="notes" rows="3"></textarea>
+      <div id="err"></div>
+      <div class="nav"><button id="back">← Back</button><button id="next">Next (Enter)</button></div>
+    </div>
+    <div class="card" id="rules-card" style="display:none"><h3>MY RULES FOR UNCLEAR CASES</h3><pre class="txt" id="rules-text"></pre>
+      <button id="rules-edit" style="margin-top:6px">Edit rules</button></div>
+    <div class="card"><h3>DEFINITIONS (verbatim from CHIVE concreteness.py)</h3><div id="defs"></div></div>
+  </aside>
+</main>
+<script>
+"use strict";
+let S = null, cur = 0, screen = "finding", noteTimer = null, returnTo = null;
+const $ = id => document.getElementById(id);
+const el = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
+
+function nPractice() { return S.findings.filter(f => f.practice).length; }
+function blank(fid) {
+  const r = { finding_id: fid, is_mistake: "", is_mistake_guess: "", none_of_these: "no", notes: "" };
+  S.causes.forEach(c => { r[c] = "no"; r[c + "_guess"] = ""; });
+  return r;
+}
+function rec() { const id = S.findings[cur].id; if (!S.labels[id]) S.labels[id] = blank(id); return S.labels[id]; }
+function problems(r) {
+  const p = [];
+  if (!["yes", "no", "unsure"].includes(r.is_mistake)) p.push("answer is_mistake");
+  else if (r.is_mistake === "unsure" && !["yes", "no"].includes(r.is_mistake_guess)) p.push("give a best guess for is_mistake");
+  const any = S.causes.some(c => r[c] === "yes" || r[c] === "unsure");
+  if (!any && r.none_of_these !== "yes") p.push("select at least one cause or \u201cnone of these\u201d");
+  S.causes.forEach(c => { if (r[c] === "unsure" && !["yes", "no"].includes(r[c + "_guess"])) p.push("give a best guess for " + c); });
+  return p;
+}
+function complete(r) { return r && problems(r).length === 0; }
+
+let saveChain = Promise.resolve();
+function save(r) {
+  const body = JSON.stringify(r);  // snapshot now; send in order
+  $("saved").textContent = "saving…";
+  saveChain = saveChain.then(async () => {
+    try {
+      const res = await fetch("/api/label", { method: "POST", headers: { "Content-Type": "application/json" }, body });
+      if (!res.ok) throw new Error((await res.json()).error);
+      const row = await res.json();
+      const local = S.labels[row.finding_id];
+      if (local) { local.complete = row.complete; local.timestamp = row.timestamp; }
+      $("saved").textContent = "saved " + row.timestamp.slice(11, 19) + " UTC → " + S.csv;
+    } catch (e) { $("saved").textContent = "SAVE FAILED: " + e.message; }
+  });
+  return saveChain;
+}
+function changed() { const r = rec(); renderQuestions(); save(r); }
+
+function setIM(v) { const r = rec(); r.is_mistake = v; if (v !== "unsure") r.is_mistake_guess = ""; changed(); }
+function cycle(c) {
+  const r = rec(); r[c] = { no: "yes", yes: "unsure", unsure: "no" }[r[c]] || "yes";
+  if (r[c] !== "unsure") r[c + "_guess"] = "";
+  if (r[c] !== "no") r.none_of_these = "no";
+  changed();
+}
+function toggleNone() {
+  const r = rec();
+  r.none_of_these = r.none_of_these === "yes" ? "no" : "yes";
+  if (r.none_of_these === "yes") S.causes.forEach(c => { r[c] = "no"; r[c + "_guess"] = ""; });
+  changed();
+}
+function guessButtons(box, current, onPick) {
+  box.replaceChildren(el("span", "best guess:"));
+  ["yes", "no"].forEach(v => { const b = el("button", v, current === v ? "on" : ""); b.onclick = ev => { ev.stopPropagation(); onPick(v); }; box.append(b); });
+}
+
+function renderQuestions() {
+  const r = rec();
+  const ib = $("im-btns"); ib.replaceChildren();
+  [["yes", "y"], ["no", "n"], ["unsure", "u"]].forEach(([v, k]) => {
+    const b = el("button", null, r.is_mistake === v ? "on" : ""); b.append(v + " "); b.append(el("kbd", k));
+    b.onclick = () => setIM(v); ib.append(b);
+  });
+  const ig = $("im-guess");
+  if (r.is_mistake === "unsure") guessButtons(ig, r.is_mistake_guess, v => { rec().is_mistake_guess = v; changed(); });
+  else ig.replaceChildren();
+  const box = $("causes"); box.replaceChildren();
+  S.causes.forEach((c, i) => {
+    const row = el("div", null, "cause");
+    row.append(el("kbd", String(i + 1)), el("span", c), el("span", r[c] === "no" ? "" : r[c], "chip " + (r[c] === "no" ? "" : r[c])));
+    row.onclick = () => cycle(c);
+    if (r[c] === "unsure") { const g = el("div", null, "guess"); guessButtons(g, r[c + "_guess"], v => { rec()[c + "_guess"] = v; changed(); }); row.append(g); }
+    box.append(row);
+  });
+  const nrow = el("div", null, "cause");
+  nrow.append(el("kbd", String(S.causes.length + 1)), el("span", "none of these"),
+              el("span", r.none_of_these === "yes" ? "yes" : "", "chip " + (r.none_of_these === "yes" ? "yes" : "")));
+  nrow.onclick = toggleNone; box.append(nrow);
+  if ($("notes") !== document.activeElement) $("notes").value = r.notes || "";
+}
+
+function render() {
+  const np = nPractice(), nm = S.findings.length - np;
+  $("finding").style.display = screen === "finding" ? "" : "none";
+  $("questions").style.display = screen === "finding" ? "" : "none";
+  $("pause").style.display = screen === "pause" ? "block" : "none";
+  $("done").style.display = screen === "done" ? "block" : "none";
+  const hasRules = S.rules !== null;
+  $("rules-card").style.display = hasRules ? "" : "none";
+  $("rules-text").textContent = S.rules || "";
+  const doneMain = S.findings.filter(f => !f.practice && complete(S.labels[f.id])).length;
+  if (screen === "pause") { $("progress").textContent = "Practice finished"; $("badge").style.display = "none"; $("fid").textContent = ""; $("rules-input").value = S.rules || ""; return; }
+  if (screen === "done") { $("progress").textContent = `${doneMain} / ${nm} done`; $("badge").style.display = "none"; $("fid").textContent = ""; return; }
+  const f = S.findings[cur];
+  $("progress").textContent = f.practice ? `Practice ${cur + 1} / ${np}` : `${cur - np + 1} / ${nm}`;
+  $("badge").style.display = f.practice ? "inline" : "none";
+  $("fid").textContent = "finding " + f.id + (f.practice ? "" : `  ·  ${doneMain} / ${nm} labelled`);
+  $("f-question").textContent = f.question;
+  $("f-baseline").textContent = f.baseline;
+  $("f-structured").textContent = f.structured;
+  $("f-commentary").textContent = f.commentary;
+  const conv = $("f-conv"); conv.replaceChildren();
+  f.conversation.forEach(m => { const d = el("div", null, "msg"); d.append(el("div", m.role, "role"), el("pre", m.content, "txt")); conv.append(d); });
+  $("f-response").textContent = f.response;
+  $("d-conv").open = false; $("d-resp").open = false;
+  $("err").textContent = "";
+  renderQuestions();
+  window.scrollTo(0, 0);
+}
+
+function flushNotes() {
+  if (screen !== "finding") return;
+  const r = rec(), v = $("notes").value;
+  const pending = noteTimer !== null;
+  if (noteTimer) { clearTimeout(noteTimer); noteTimer = null; }
+  if (pending || (r.notes || "") !== v) { r.notes = v; save(r); }
+}
+function next() {
+  if (screen === "pause" || screen === "done") return;
+  flushNotes();
+  const p = problems(rec());
+  if (p.length) { $("err").textContent = "Before moving on: " + p.join("; ") + "."; return; }
+  const np = nPractice();
+  if (cur === np - 1 && S.rules === null) { screen = "pause"; return render(); }
+  if (cur === S.findings.length - 1) { screen = "done"; return render(); }
+  cur++; render();
+}
+function back() {
+  if (screen === "pause") { screen = "finding"; cur = returnTo !== null ? returnTo : nPractice() - 1; returnTo = null; return render(); }
+  if (screen === "done") { screen = "finding"; cur = S.findings.length - 1; return render(); }
+  flushNotes();
+  if (cur > 0) { cur--; render(); }
+}
+async function saveRules() {
+  const text = $("rules-input").value;
+  const res = await fetch("/api/rules", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ rules: text }) });
+  if (!res.ok) { $("saved").textContent = "RULES SAVE FAILED"; return; }
+  S.rules = text; screen = "finding";
+  cur = returnTo !== null ? returnTo : Math.max(cur + 1, nPractice());
+  returnTo = null;
+  render();
+}
+
+document.addEventListener("keydown", e => {
+  const t = e.target;
+  if (t && (t.tagName === "TEXTAREA" || t.tagName === "INPUT" || t.isContentEditable)) {
+    if (e.key === "Escape") t.blur();
+    return;
+  }
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.key === "ArrowLeft") { e.preventDefault(); return back(); }
+  if (screen !== "finding") return;
+  const k = e.key.toLowerCase();
+  if (k === "y") setIM("yes");
+  else if (k === "n") setIM("no");
+  else if (k === "u") setIM("unsure");
+  else if (/^[1-9]$/.test(k)) {
+    const i = Number(k) - 1;
+    if (i < S.causes.length) cycle(S.causes[i]);
+    else if (i === S.causes.length) toggleNone();
+    else return;
+  } else if (e.key === "Enter") { e.preventDefault(); next(); }
+  else return;
+  e.preventDefault();
+});
+$("notes").addEventListener("input", () => { const r = rec(); r.notes = $("notes").value; clearTimeout(noteTimer); noteTimer = setTimeout(() => { noteTimer = null; save(r); }, 500); });
+$("notes").addEventListener("blur", flushNotes);
+$("next").onclick = next; $("back").onclick = back;
+$("pause-back").onclick = back; $("done-back").onclick = back;
+$("rules-save").onclick = saveRules;
+$("rules-edit").onclick = () => { flushNotes(); if (screen === "finding") returnTo = cur; screen = "pause"; render(); };
+
+(async () => {
+  S = await (await fetch("/api/state")).json();
+  const defs = $("defs");
+  ["is_mistake"].concat(S.causes).forEach(k => {
+    const d = el("p", null, "def"); d.append(el("b", k), el("br"), S.definitions[k]); defs.append(d);
+  });
+  const np = nPractice();
+  const first = S.findings.findIndex(f => !complete(S.labels[f.id]));
+  if (first === -1) { screen = S.rules === null ? "pause" : "done"; cur = S.findings.length - 1; }
+  else if (first >= np && S.rules === null) { screen = "pause"; cur = np - 1; }
+  else cur = first;
+  render();
+})();
+</script>
+</body>
+</html>

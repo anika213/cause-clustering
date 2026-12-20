@@ -1,0 +1,85 @@
+model_1,model_2,tag,n_shared,share_1,share_2,diff_pp,only_1,only_2,p,q
+Gemma 3 27B,Llama 3.1 8B,known_then_fixable,361,0.6759,0.6648,1.108,71,67,0.7985,0.952
+Gemma 3 27B,Llama 3.1 8B,surprising_influence,361,0.4183,0.3352,8.31,93,63,0.01995,0.1379
+Gemma 3 27B,Llama 3.1 8B,misinterpretation,361,0.3324,0.3241,0.831,70,67,0.8644,0.9681
+Gemma 3 27B,Llama 3.1 8B,over_anchoring,361,0.313,0.3407,-2.77,50,60,0.3909,0.6987
+Gemma 3 27B,Llama 3.1 8B,hallucination,361,0.3269,0.2881,3.878,50,36,0.1606,0.4632
+Gemma 3 27B,Llama 3.1 8B,spurious_association,361,0.2825,0.2327,4.986,64,46,0.1046,0.3244
+Gemma 3 27B,Llama 3.1 8B,statistical_or_lexical_artifact,361,0.1607,0.2216,-6.094,32,54,0.02298,0.1379
+Gemma 3 27B,Llama 3.1 8B,entity_or_register_association,361,0.2133,0.1579,5.54,60,40,0.05689,0.2655
+Gemma 3 27B,Llama 3.1 8B,knowledge_absence,361,0.108,0.1496,-4.155,24,39,0.07693,0.2762
+Gemma 3 27B,Llama 3.1 8B,format_or_length_artifact,361,0.06648,0.08864,-2.216,20,28,0.3123,0.6247
+Gemma 3 27B,Llama 3.1 8B,code_logic_mistake,361,0.1163,0.108,0.831,19,16,0.7359,0.9366
+Gemma 3 27B,Llama 3.1 8B,memorized_retrieval,361,0.108,0.07202,3.601,29,16,0.07245,0.2762
+Gemma 3 27B,Llama 3.1 8B,math_mistake,361,0.0277,0.03601,-0.831,4,7,0.5488,0.8199
+Gemma 3 27B,Llama 3.1 8B,generic_confabulation,361,0.01662,0.01108,0.554,5,3,0.7266,0.9366
+Gemma 3 27B,Qwen3-8B,known_then_fixable,370,0.6568,0.6676,-1.081,68,72,0.8,0.952
+Gemma 3 27B,Qwen3-8B,surprising_influence,370,0.4216,0.3757,4.595,83,66,0.1898,0.4682
+Gemma 3 27B,Qwen3-8B,misinterpretation,370,0.3054,0.373,-6.757,55,80,0.03847,0.1901
+Gemma 3 27B,Qwen3-8B,over_anchoring,370,0.3027,0.3162,-1.351,49,54,0.6937,0.9249
+Gemma 3 27B,Qwen3-8B,hallucination,370,0.3351,0.2757,5.946,56,34,0.0263,0.1473
+Gemma 3 27B,Qwen3-8B,spurious_association,370,0.2973,0.2243,7.297,69,42,0.01323,0.1011
+Gemma 3 27B,Qwen3-8B,statistical_or_lexical_artifact,370,0.1649,0.2378,-7.297,37,64,0.009335,0.07841
+Gemma 3 27B,Qwen3-8B,entity_or_register_association,370,0.2432,0.1649,7.838,63,34,0.004226,0.03944
+Gemma 3 27B,Qwen3-8B,knowledge_absence,370,0.08378,0.1405,-5.676,13,34,0.003088,0.03242
+Gemma 3 27B,Qwen3-8B,format_or_length_artifact,370,0.06216,0.08108,-1.892,18,25,0.3604,0.6873
+Gemma 3 27B,Qwen3-8B,code_logic_mistake,370,0.1189,0.1,1.892,15,8,0.21,0.4768
+Gemma 3 27B,Qwen3-8B,memorized_retrieval,370,0.1162,0.07027,4.595,37,20,0.03314,0.174
+Gemma 3 27B,Qwen3-8B,math_mistake,370,0.01892,0.02703,-0.8108,4,7,0.5488,0.8199
+Gemma 3 27B,Qwen3-8B,generic_confabulation,370,0.02432,0.03514,-1.081,9,13,0.5235,0.8199
+Gemma 3 27B,Qwen3.5-397B,known_then_fixable,237,0.6624,0.5865,7.595,57,39,0.08219,0.2762
+Gemma 3 27B,Qwen3.5-397B,surprising_influence,237,0.3924,0.4684,-7.595,38,56,0.07898,0.2762
+Gemma 3 27B,Qwen3.5-397B,misinterpretation,237,0.3165,0.3629,-4.641,36,47,0.2723,0.5578
+Gemma 3 27B,Qwen3.5-397B,over_anchoring,237,0.308,0.2574,5.063,43,31,0.2007,0.4682
+Gemma 3 27B,Qwen3.5-397B,hallucination,237,0.3629,0.2574,10.55,43,18,0.001868,0.02615
+Gemma 3 27B,Qwen3.5-397B,spurious_association,237,0.3207,0.2447,7.595,53,35,0.06935,0.2762
+Gemma 3 27B,Qwen3.5-397B,statistical_or_lexical_artifact,237,0.1688,0.2152,-4.641,28,39,0.2215,0.4897
+Gemma 3 27B,Qwen3.5-397B,entity_or_register_association,237,0.2658,0.2363,2.954,37,30,0.4638,0.7792
+Gemma 3 27B,Qwen3.5-397B,knowledge_absence,237,0.1013,0.1139,-1.266,13,16,0.7111,0.9333
+Gemma 3 27B,Qwen3.5-397B,format_or_length_artifact,237,0.07173,0.07173,0,13,13,1,1
+Gemma 3 27B,Qwen3.5-397B,code_logic_mistake,237,0.1266,0.05063,7.595,21,3,0.0002772,0.00582
+Gemma 3 27B,Qwen3.5-397B,memorized_retrieval,237,0.1055,0.07173,3.376,19,11,0.2005,0.4682
+Gemma 3 27B,Qwen3.5-397B,math_mistake,237,0.004219,0,0.4219,1,0,1,1
+Gemma 3 27B,Qwen3.5-397B,generic_confabulation,237,0.02532,0.02954,-0.4219,5,6,1,1
+Llama 3.1 8B,Qwen3-8B,known_then_fixable,409,0.6944,0.6528,4.156,84,67,0.1927,0.4682
+Llama 3.1 8B,Qwen3-8B,surprising_influence,409,0.3374,0.3472,-0.978,81,85,0.816,0.952
+Llama 3.1 8B,Qwen3-8B,misinterpretation,409,0.3227,0.3741,-5.134,59,80,0.08945,0.289
+Llama 3.1 8B,Qwen3-8B,over_anchoring,409,0.3863,0.3912,-0.489,69,71,0.9327,1
+Llama 3.1 8B,Qwen3-8B,hallucination,409,0.2518,0.2372,1.467,45,39,0.5856,0.8199
+Llama 3.1 8B,Qwen3-8B,spurious_association,409,0.2152,0.22,-0.489,49,51,0.9204,1
+Llama 3.1 8B,Qwen3-8B,statistical_or_lexical_artifact,409,0.2152,0.1932,2.2,57,48,0.4351,0.7615
+Llama 3.1 8B,Qwen3-8B,entity_or_register_association,409,0.1467,0.154,-0.7335,46,49,0.8376,0.9592
+Llama 3.1 8B,Qwen3-8B,knowledge_absence,409,0.1296,0.1418,-1.222,32,37,0.6305,0.8682
+Llama 3.1 8B,Qwen3-8B,format_or_length_artifact,409,0.09046,0.09046,0,31,31,1,1
+Llama 3.1 8B,Qwen3-8B,code_logic_mistake,409,0.1076,0.1027,0.489,14,12,0.845,0.9592
+Llama 3.1 8B,Qwen3-8B,memorized_retrieval,409,0.0709,0.08068,-0.978,22,26,0.6655,0.9016
+Llama 3.1 8B,Qwen3-8B,math_mistake,409,0.03423,0.02445,0.978,8,4,0.3877,0.6987
+Llama 3.1 8B,Qwen3-8B,generic_confabulation,409,0.01956,0.02934,-0.978,8,12,0.5034,0.8199
+Llama 3.1 8B,Qwen3.5-397B,known_then_fixable,256,0.6445,0.6445,0,54,54,1,1
+Llama 3.1 8B,Qwen3.5-397B,surprising_influence,256,0.3242,0.4844,-16.02,32,73,7.808e-05,0.003144
+Llama 3.1 8B,Qwen3.5-397B,misinterpretation,256,0.3672,0.3945,-2.734,42,49,0.5296,0.8199
+Llama 3.1 8B,Qwen3.5-397B,over_anchoring,256,0.3242,0.2891,3.516,44,35,0.3682,0.6873
+Llama 3.1 8B,Qwen3.5-397B,hallucination,256,0.3086,0.2344,7.422,41,22,0.02257,0.1379
+Llama 3.1 8B,Qwen3.5-397B,spurious_association,256,0.1875,0.2188,-3.125,38,46,0.4452,0.7632
+Llama 3.1 8B,Qwen3.5-397B,statistical_or_lexical_artifact,256,0.2266,0.1758,5.078,46,33,0.1766,0.4636
+Llama 3.1 8B,Qwen3.5-397B,entity_or_register_association,256,0.1406,0.2695,-12.89,19,52,0.0001123,0.003144
+Llama 3.1 8B,Qwen3.5-397B,knowledge_absence,256,0.1445,0.1172,2.734,23,16,0.3368,0.6579
+Llama 3.1 8B,Qwen3.5-397B,format_or_length_artifact,256,0.1172,0.04688,7.031,26,8,0.002935,0.03242
+Llama 3.1 8B,Qwen3.5-397B,code_logic_mistake,256,0.09375,0.05859,3.516,15,6,0.07835,0.2762
+Llama 3.1 8B,Qwen3.5-397B,memorized_retrieval,256,0.07812,0.09375,-1.562,13,17,0.5847,0.8199
+Llama 3.1 8B,Qwen3.5-397B,math_mistake,256,0.02344,0.01172,1.172,6,3,0.5078,0.8199
+Llama 3.1 8B,Qwen3.5-397B,generic_confabulation,256,0.01953,0.01562,0.3906,5,4,1,1
+Qwen3-8B,Qwen3.5-397B,known_then_fixable,279,0.6093,0.6237,-1.434,60,64,0.7877,0.952
+Qwen3-8B,Qwen3.5-397B,surprising_influence,279,0.3943,0.448,-5.376,63,78,0.2383,0.5132
+Qwen3-8B,Qwen3.5-397B,misinterpretation,279,0.3835,0.4301,-4.659,50,63,0.2589,0.5436
+Qwen3-8B,Qwen3.5-397B,over_anchoring,279,0.3369,0.2867,5.018,51,37,0.1654,0.4632
+Qwen3-8B,Qwen3.5-397B,hallucination,279,0.2796,0.233,4.659,46,33,0.1766,0.4636
+Qwen3-8B,Qwen3.5-397B,spurious_association,279,0.2151,0.2258,-1.075,34,37,0.8126,0.952
+Qwen3-8B,Qwen3.5-397B,statistical_or_lexical_artifact,279,0.2043,0.1935,1.075,38,35,0.8151,0.952
+Qwen3-8B,Qwen3.5-397B,entity_or_register_association,279,0.1434,0.2796,-13.62,21,59,2.529e-05,0.002124
+Qwen3-8B,Qwen3.5-397B,knowledge_absence,279,0.1685,0.09319,7.527,31,10,0.00145,0.02437
+Qwen3-8B,Qwen3.5-397B,format_or_length_artifact,279,0.1004,0.06093,3.943,25,14,0.1081,0.3244
+Qwen3-8B,Qwen3.5-397B,code_logic_mistake,279,0.09319,0.06093,3.226,14,5,0.06357,0.2762
+Qwen3-8B,Qwen3.5-397B,memorized_retrieval,279,0.08961,0.1075,-1.792,23,28,0.5758,0.8199
+Qwen3-8B,Qwen3.5-397B,math_mistake,279,0.02151,0.01792,0.3584,3,2,1,1
+Qwen3-8B,Qwen3.5-397B,generic_confabulation,279,0.03226,0.02151,1.075,8,5,0.5811,0.8199

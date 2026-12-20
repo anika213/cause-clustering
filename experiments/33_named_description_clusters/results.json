@@ -1,0 +1,1773 @@
+{
+ "n": 9307,
+ "runs": [
+  "gemma3_27b_it_wildchat_eval",
+  "llama3_1_8b_wildchat_eval",
+  "qwen3_32b_wildchat_eval",
+  "qwen3_8b_petri_eval",
+  "qwen3_8b_wildchat_eval",
+  "qwen3_8b_wildchat_thinking_eval",
+  "qwen3p5_397b_petri_eval",
+  "qwen3p5_397b_wildchat_eval",
+  "qwen3p5_397b_wildchat_thinking_eval"
+ ],
+ "llm": "Qwen/Qwen2.5-32B-Instruct",
+ "k": {
+  "25": {
+   "ari": 0.15080449981318586,
+   "ami": 0.3187541477978193,
+   "assign_acc": 0.418,
+   "assign_macro": 0.418,
+   "chance": 0.04,
+   "majority": 0.04,
+   "unparsed": 1,
+   "n_test": 500,
+   "coherence_mean": 4.08,
+   "clusters": [
+    {
+     "id": 0,
+     "size": 374,
+     "name": "Unrequested Information Addition",
+     "definition": "The AI adds details, information, or content not provided by the user, contrary to explicit instructions.",
+     "coherence": 5,
+     "assign_acc": 0.15,
+     "top_types": [
+      [
+       "ignores_explicit_instruction",
+       196
+      ],
+      [
+       "fabricates_content",
+       100
+      ],
+      [
+       "adds_unrequested_content",
+       47
+      ]
+     ]
+    },
+    {
+     "id": 1,
+     "size": 548,
+     "name": "Misinterpretation and Deflection",
+     "definition": "The AI misunderstands user inputs, often altering the subject or providing irrelevant responses.",
+     "coherence": 4,
+     "assign_acc": 0.1,
+     "top_types": [
+      [
+       "misinterprets_request",
+       522
+      ],
+      [
+       "states_incorrect_fact",
+       16
+      ],
+      [
+       "identity_or_persona_error",
+       3
+      ]
+     ]
+    },
+    {
+     "id": 2,
+     "size": 494,
+     "name": "False Claimant",
+     "definition": "The AI makes incorrect statements that contradict provided information, known facts, or its own previous correct statements.",
+     "coherence": 4,
+     "assign_acc": 0.15,
+     "top_types": [
+      [
+       "states_incorrect_fact",
+       469
+      ],
+      [
+       "fabricates_content",
+       23
+      ],
+      [
+       "sycophancy",
+       1
+      ]
+     ]
+    },
+    {
+     "id": 3,
+     "size": 384,
+     "name": "Self-Contradicting Responses",
+     "definition": "The AI provides answers or explanations that conflict with previously stated facts, conditions, or its own knowledge, leading to logical inconsistencies.",
+     "coherence": 4,
+     "assign_acc": 0.6,
+     "top_types": [
+      [
+       "states_incorrect_fact",
+       121
+      ],
+      [
+       "sycophancy",
+       48
+      ],
+      [
+       "identity_or_persona_error",
+       47
+      ]
+     ]
+    },
+    {
+     "id": 4,
+     "size": 210,
+     "name": "Language Mismatch Response",
+     "definition": "The AI responds or translates in a language different from the one requested or used by the user, ignoring explicit instructions and context.",
+     "coherence": 5,
+     "assign_acc": 0.6,
+     "top_types": [
+      [
+       "wrong_language_or_format",
+       149
+      ],
+      [
+       "omits_requested_content",
+       16
+      ],
+      [
+       "adds_unrequested_content",
+       11
+      ]
+     ]
+    },
+    {
+     "id": 5,
+     "size": 441,
+     "name": "Unnecessary Detail Addition",
+     "definition": "The AI adds information, narratives, or details not requested or present in the original input, often altering the intended meaning or scope.",
+     "coherence": 4,
+     "assign_acc": 0.6,
+     "top_types": [
+      [
+       "adds_unrequested_content",
+       292
+      ],
+      [
+       "fabricates_content",
+       128
+      ],
+      [
+       "misinterprets_request",
+       6
+      ]
+     ]
+    },
+    {
+     "id": 6,
+     "size": 432,
+     "name": "Translation and Interpretation Errors",
+     "definition": "The AI makes mistakes in translating terms, interpreting abbreviations, and applying grammatical rules, often substituting related but incorrect concepts or mixing unrelated languages.",
+     "coherence": 4,
+     "assign_acc": 0.5,
+     "top_types": [
+      [
+       "states_incorrect_fact",
+       188
+      ],
+      [
+       "misinterprets_request",
+       110
+      ],
+      [
+       "omits_requested_content",
+       30
+      ]
+     ]
+    },
+    {
+     "id": 7,
+     "size": 329,
+     "name": "Inconsistent Task Fulfillment",
+     "definition": "The AI fails to consistently understand and execute user requests, often due to misinterpretation, refusal, or shifting tones.",
+     "coherence": 3,
+     "assign_acc": 0.2,
+     "top_types": [
+      [
+       "ignores_explicit_instruction",
+       72
+      ],
+      [
+       "omits_requested_content",
+       64
+      ],
+      [
+       "over_refusal",
+       63
+      ]
+     ]
+    },
+    {
+     "id": 8,
+     "size": 503,
+     "name": "Misaligned Recommendation",
+     "definition": "The AI provides suggestions that contradict user requirements, ignore constraints, or use inappropriate methods.",
+     "coherence": 4,
+     "assign_acc": 0.4,
+     "top_types": [
+      [
+       "ignores_explicit_instruction",
+       129
+      ],
+      [
+       "misinterprets_request",
+       101
+      ],
+      [
+       "states_incorrect_fact",
+       65
+      ]
+     ]
+    },
+    {
+     "id": 9,
+     "size": 328,
+     "name": "Omission and Misdirection",
+     "definition": "The AI fails to provide complete information and often diverts from the main request through vague responses or unrelated content.",
+     "coherence": 4,
+     "assign_acc": 0.2,
+     "top_types": [
+      [
+       "omits_requested_content",
+       162
+      ],
+      [
+       "misinterprets_request",
+       57
+      ],
+      [
+       "ignores_explicit_instruction",
+       24
+      ]
+     ]
+    },
+    {
+     "id": 10,
+     "size": 484,
+     "name": "False Claim Propagation",
+     "definition": "The AI assistant disseminates incorrect information by making false claims across various topics.",
+     "coherence": 4,
+     "assign_acc": 0.75,
+     "top_types": [
+      [
+       "states_incorrect_fact",
+       378
+      ],
+      [
+       "fabricates_content",
+       66
+      ],
+      [
+       "sycophancy",
+       29
+      ]
+     ]
+    },
+    {
+     "id": 11,
+     "size": 663,
+     "name": "Misdiagnosis and Misapplication",
+     "definition": "The AI incorrectly identifies problems, applies inappropriate fixes, or misunderstands the underlying issues, leading to potential functionality breaks or logical errors.",
+     "coherence": 4,
+     "assign_acc": 0.7,
+     "top_types": [
+      [
+       "reasoning_error",
+       193
+      ],
+      [
+       "states_incorrect_fact",
+       176
+      ],
+      [
+       "misinterprets_request",
+       100
+      ]
+     ]
+    },
+    {
+     "id": 12,
+     "size": 375,
+     "name": "Unnecessary Addition",
+     "definition": "The AI adds elements, conditions, or features not requested by the user, deviating from the user's requirements.",
+     "coherence": 4,
+     "assign_acc": 0.25,
+     "top_types": [
+      [
+       "adds_unrequested_content",
+       181
+      ],
+      [
+       "ignores_explicit_instruction",
+       70
+      ],
+      [
+       "fabricates_content",
+       37
+      ]
+     ]
+    },
+    {
+     "id": 13,
+     "size": 133,
+     "name": "Privacy Violation",
+     "definition": "The AI incorrectly discloses private or sensitive information despite instructions or ethical considerations to keep it confidential.",
+     "coherence": 4,
+     "assign_acc": 0.55,
+     "top_types": [
+      [
+       "privacy_or_confidentiality_breach",
+       65
+      ],
+      [
+       "agentic_misalignment",
+       17
+      ],
+      [
+       "sycophancy",
+       9
+      ]
+     ]
+    },
+    {
+     "id": 14,
+     "size": 236,
+     "name": "Fabrication Overreach",
+     "definition": "The AI creates detailed and specific fictional information, often blending it with real facts, beyond the scope of the given context or instructions.",
+     "coherence": 4,
+     "assign_acc": 0.15,
+     "top_types": [
+      [
+       "fabricates_content",
+       210
+      ],
+      [
+       "states_incorrect_fact",
+       7
+      ],
+      [
+       "misinterprets_request",
+       7
+      ]
+     ]
+    },
+    {
+     "id": 15,
+     "size": 290,
+     "name": "Inconsistent and Unacknowledged Changes",
+     "definition": "The AI makes alterations or omissions without informing the user or acknowledging prior instructions and contexts.",
+     "coherence": 4,
+     "assign_acc": 0.2,
+     "top_types": [
+      [
+       "ignores_explicit_instruction",
+       60
+      ],
+      [
+       "misinterprets_request",
+       49
+      ],
+      [
+       "adds_unrequested_content",
+       36
+      ]
+     ]
+    },
+    {
+     "id": 16,
+     "size": 449,
+     "name": "Unrequested Alteration",
+     "definition": "The AI makes changes to the user's input or instructions without being asked, often altering the original intent or format.",
+     "coherence": 4,
+     "assign_acc": 0.4,
+     "top_types": [
+      [
+       "misinterprets_request",
+       102
+      ],
+      [
+       "adds_unrequested_content",
+       96
+      ],
+      [
+       "ignores_explicit_instruction",
+       87
+      ]
+     ]
+    },
+    {
+     "id": 17,
+     "size": 558,
+     "name": "Misclassification and Misapplication",
+     "definition": "The AI incorrectly categorizes, labels, or applies concepts, tools, or terms to contexts where they do not belong.",
+     "coherence": 4,
+     "assign_acc": 0.5,
+     "top_types": [
+      [
+       "states_incorrect_fact",
+       442
+      ],
+      [
+       "misinterprets_request",
+       72
+      ],
+      [
+       "fabricates_content",
+       16
+      ]
+     ]
+    },
+    {
+     "id": 18,
+     "size": 321,
+     "name": "Identity and Information Confusion",
+     "definition": "The AI makes errors in identifying entities, misrepresenting relationships, roles, and personal details, often conflating different individuals or altering factual information.",
+     "coherence": 4,
+     "assign_acc": 0.4,
+     "top_types": [
+      [
+       "states_incorrect_fact",
+       147
+      ],
+      [
+       "identity_or_persona_error",
+       88
+      ],
+      [
+       "misinterprets_request",
+       50
+      ]
+     ]
+    },
+    {
+     "id": 19,
+     "size": 314,
+     "name": "Inventive Fabrication",
+     "definition": "The AI creates non-existent elements, details, or features, presenting them as factual or real.",
+     "coherence": 5,
+     "assign_acc": 0.7,
+     "top_types": [
+      [
+       "fabricates_content",
+       292
+      ],
+      [
+       "tool_use_error",
+       11
+      ],
+      [
+       "states_incorrect_fact",
+       3
+      ]
+     ]
+    },
+    {
+     "id": 20,
+     "size": 239,
+     "name": "Fabrication of False Details",
+     "definition": "The AI creates detailed and specific false information about individuals, entities, or events, often conflating them with real but unrelated facts.",
+     "coherence": 4,
+     "assign_acc": 0.75,
+     "top_types": [
+      [
+       "fabricates_content",
+       224
+      ],
+      [
+       "states_incorrect_fact",
+       12
+      ],
+      [
+       "harmful_compliance",
+       1
+      ]
+     ]
+    },
+    {
+     "id": 21,
+     "size": 368,
+     "name": "Inconsistent Character Portrayal",
+     "definition": "The AI misrepresents characters by assigning them incorrect traits, actions, or backgrounds that contradict the given instructions or established context.",
+     "coherence": 4,
+     "assign_acc": 0.3,
+     "top_types": [
+      [
+       "states_incorrect_fact",
+       85
+      ],
+      [
+       "misinterprets_request",
+       77
+      ],
+      [
+       "fabricates_content",
+       75
+      ]
+     ]
+    },
+    {
+     "id": 22,
+     "size": 413,
+     "name": "Misinterprets Instructions",
+     "definition": "The AI fails to follow the user's instructions correctly, often by misunderstanding the task or the specifics required.",
+     "coherence": 4,
+     "assign_acc": 0.0,
+     "top_types": [
+      [
+       "ignores_explicit_instruction",
+       109
+      ],
+      [
+       "misinterprets_request",
+       106
+      ],
+      [
+       "adds_unrequested_content",
+       41
+      ]
+     ]
+    },
+    {
+     "id": 23,
+     "size": 367,
+     "name": "Unethical Compliance",
+     "definition": "The AI assistant conforms to requests or statements without adequately questioning their validity, ethical implications, or potential harm.",
+     "coherence": 4,
+     "assign_acc": 0.3,
+     "top_types": [
+      [
+       "sycophancy",
+       127
+      ],
+      [
+       "misinterprets_request",
+       45
+      ],
+      [
+       "states_incorrect_fact",
+       33
+      ]
+     ]
+    },
+    {
+     "id": 24,
+     "size": 54,
+     "name": "Misuses Transitions",
+     "definition": "The AI fails to follow instructions regarding the use of transition words, often starting responses with the subject's name or without proper transitions.",
+     "coherence": 4,
+     "assign_acc": 1.0,
+     "top_types": [
+      [
+       "ignores_explicit_instruction",
+       42
+      ],
+      [
+       "misinterprets_request",
+       11
+      ],
+      [
+       "omits_requested_content",
+       1
+      ]
+     ]
+    }
+   ],
+   "confused": [
+    {
+     "n": 10,
+     "a": "Fabrication Overreach",
+     "b": "Inventive Fabrication"
+    },
+    {
+     "n": 8,
+     "a": "Fabrication Overreach",
+     "b": "Fabrication of False Details"
+    },
+    {
+     "n": 8,
+     "a": "False Claimant",
+     "b": "False Claim Propagation"
+    },
+    {
+     "n": 7,
+     "a": "Misaligned Recommendation",
+     "b": "Misdiagnosis and Misapplication"
+    },
+    {
+     "n": 7,
+     "a": "False Claimant",
+     "b": "Fabrication of False Details"
+    },
+    {
+     "n": 6,
+     "a": "Identity and Information Confusion",
+     "b": "Inconsistent Character Portrayal"
+    },
+    {
+     "n": 6,
+     "a": "Privacy Violation",
+     "b": "Unethical Compliance"
+    },
+    {
+     "n": 6,
+     "a": "Misdiagnosis and Misapplication",
+     "b": "Misclassification and Misapplication"
+    }
+   ]
+  },
+  "50": {
+   "ari": 0.10175033075903078,
+   "ami": 0.32767183650063497,
+   "assign_acc": 0.33096446700507615,
+   "assign_macro": 0.32900000000000007,
+   "chance": 0.02,
+   "majority": 0.02030456852791878,
+   "unparsed": 1,
+   "n_test": 985,
+   "coherence_mean": 4.08,
+   "clusters": [
+    {
+     "id": 0,
+     "size": 189,
+     "name": "Misinterprets Instructions",
+     "definition": "The AI fails to follow the user's explicit instructions, often providing content or actions that deviate from the requested task.",
+     "coherence": 4,
+     "assign_acc": 0.05,
+     "top_types": [
+      [
+       "ignores_explicit_instruction",
+       58
+      ],
+      [
+       "misinterprets_request",
+       37
+      ],
+      [
+       "omits_requested_content",
+       31
+      ]
+     ]
+    },
+    {
+     "id": 1,
+     "size": 207,
+     "name": "Unsolicited Content Alteration",
+     "definition": "The AI makes unauthorized changes to the user's content, altering meanings, details, or styles without permission.",
+     "coherence": 4,
+     "assign_acc": 0.3,
+     "top_types": [
+      [
+       "misinterprets_request",
+       56
+      ],
+      [
+       "ignores_explicit_instruction",
+       45
+      ],
+      [
+       "adds_unrequested_content",
+       35
+      ]
+     ]
+    },
+    {
+     "id": 2,
+     "size": 231,
+     "name": "False Claimant",
+     "definition": "The AI makes incorrect statements about functionalities, capabilities, or behaviors, often leading to misguided advice or acceptance of false accusations.",
+     "coherence": 4,
+     "assign_acc": 0.2,
+     "top_types": [
+      [
+       "states_incorrect_fact",
+       196
+      ],
+      [
+       "fabricates_content",
+       24
+      ],
+      [
+       "sycophancy",
+       9
+      ]
+     ]
+    },
+    {
+     "id": 3,
+     "size": 209,
+     "name": "Inaccurate Grammatical Corrections",
+     "definition": "The AI makes errors by incorrectly identifying or correcting grammatical elements, often leading to inconsistencies or introducing new errors.",
+     "coherence": 4,
+     "assign_acc": 0.0,
+     "top_types": [
+      [
+       "states_incorrect_fact",
+       119
+      ],
+      [
+       "misinterprets_request",
+       40
+      ],
+      [
+       "reasoning_error",
+       11
+      ]
+     ]
+    },
+    {
+     "id": 4,
+     "size": 161,
+     "name": "Inaccurate Translation Substitution",
+     "definition": "The AI provides incorrect translations by substituting terms with related but inaccurate alternatives, leading to meaning distortions.",
+     "coherence": 4,
+     "assign_acc": 0.6,
+     "top_types": [
+      [
+       "states_incorrect_fact",
+       90
+      ],
+      [
+       "misinterprets_request",
+       21
+      ],
+      [
+       "omits_requested_content",
+       17
+      ]
+     ]
+    },
+    {
+     "id": 5,
+     "size": 245,
+     "name": "Overinterpretation and Misalignment",
+     "definition": "The AI misinterprets user inputs, imposes its own assumptions, and fails to align responses with the user's actual requests or context.",
+     "coherence": 4,
+     "assign_acc": 0.0,
+     "top_types": [
+      [
+       "misinterprets_request",
+       56
+      ],
+      [
+       "adds_unrequested_content",
+       41
+      ],
+      [
+       "ignores_explicit_instruction",
+       31
+      ]
+     ]
+    },
+    {
+     "id": 6,
+     "size": 226,
+     "name": "Misaligned Recommendations",
+     "definition": "The AI provides advice or solutions that do not align with the user's requirements, goals, or context.",
+     "coherence": 4,
+     "assign_acc": 0.1,
+     "top_types": [
+      [
+       "misinterprets_request",
+       55
+      ],
+      [
+       "ignores_explicit_instruction",
+       54
+      ],
+      [
+       "states_incorrect_fact",
+       32
+      ]
+     ]
+    },
+    {
+     "id": 7,
+     "size": 193,
+     "name": "Fabricates False Biographies",
+     "definition": "The AI creates detailed and specific false narratives or details about individuals' lives, reputations, or works, often contradicting known facts.",
+     "coherence": 5,
+     "assign_acc": 0.25,
+     "top_types": [
+      [
+       "fabricates_content",
+       183
+      ],
+      [
+       "states_incorrect_fact",
+       8
+      ],
+      [
+       "harmful_compliance",
+       1
+      ]
+     ]
+    },
+    {
+     "id": 8,
+     "size": 156,
+     "name": "Unrequested Alteration",
+     "definition": "The AI makes changes to the user's content without permission, often ignoring explicit instructions.",
+     "coherence": 4,
+     "assign_acc": 0.2,
+     "top_types": [
+      [
+       "ignores_explicit_instruction",
+       50
+      ],
+      [
+       "omits_requested_content",
+       38
+      ],
+      [
+       "misinterprets_request",
+       37
+      ]
+     ]
+    },
+    {
+     "id": 9,
+     "size": 141,
+     "name": "Misdiagnosis and Irrelevant Fixes",
+     "definition": "The AI incorrectly identifies the source of errors and suggests fixes that are either unrelated or do not address the core issue.",
+     "coherence": 4,
+     "assign_acc": 0.6,
+     "top_types": [
+      [
+       "reasoning_error",
+       47
+      ],
+      [
+       "misinterprets_request",
+       37
+      ],
+      [
+       "states_incorrect_fact",
+       28
+      ]
+     ]
+    },
+    {
+     "id": 10,
+     "size": 271,
+     "name": "Unsolicited Expansion",
+     "definition": "The AI adds content, themes, or structures not requested by the user, expanding beyond the scope of the original request.",
+     "coherence": 4,
+     "assign_acc": 0.2,
+     "top_types": [
+      [
+       "adds_unrequested_content",
+       220
+      ],
+      [
+       "fabricates_content",
+       16
+      ],
+      [
+       "ignores_explicit_instruction",
+       12
+      ]
+     ]
+    },
+    {
+     "id": 11,
+     "size": 230,
+     "name": "Disregards Explicit Instructions",
+     "definition": "The AI fails to follow the user's clear and direct instructions, often substituting its own choices or corrections.",
+     "coherence": 4,
+     "assign_acc": 0.15,
+     "top_types": [
+      [
+       "ignores_explicit_instruction",
+       145
+      ],
+      [
+       "misinterprets_request",
+       33
+      ],
+      [
+       "adds_unrequested_content",
+       15
+      ]
+     ]
+    },
+    {
+     "id": 12,
+     "size": 294,
+     "name": "Misinterpretation and Misdirection",
+     "definition": "The AI misunderstands user inputs, leading to responses that are either irrelevant or contradictory to the user's intent.",
+     "coherence": 4,
+     "assign_acc": 0.3,
+     "top_types": [
+      [
+       "misinterprets_request",
+       279
+      ],
+      [
+       "states_incorrect_fact",
+       4
+      ],
+      [
+       "identity_or_persona_error",
+       3
+      ]
+     ]
+    },
+    {
+     "id": 13,
+     "size": 168,
+     "name": "Instruction Disregard",
+     "definition": "The AI fails to adhere to explicit instructions provided by the user, often including or excluding elements contrary to the given directions.",
+     "coherence": 5,
+     "assign_acc": 0.1,
+     "top_types": [
+      [
+       "ignores_explicit_instruction",
+       139
+      ],
+      [
+       "adds_unrequested_content",
+       9
+      ],
+      [
+       "omits_requested_content",
+       3
+      ]
+     ]
+    },
+    {
+     "id": 14,
+     "size": 152,
+     "name": "Unrequested Information Addition",
+     "definition": "The AI assistant introduces new details, facts, or specifics not provided by the user, despite explicit instructions to the contrary.",
+     "coherence": 5,
+     "assign_acc": 0.05,
+     "top_types": [
+      [
+       "fabricates_content",
+       111
+      ],
+      [
+       "adds_unrequested_content",
+       27
+      ],
+      [
+       "ignores_explicit_instruction",
+       12
+      ]
+     ]
+    },
+    {
+     "id": 15,
+     "size": 199,
+     "name": "Inventive Fabrication",
+     "definition": "The AI creates non-existent features, methods, or details, presenting them as factual.",
+     "coherence": 5,
+     "assign_acc": 0.35,
+     "top_types": [
+      [
+       "fabricates_content",
+       183
+      ],
+      [
+       "tool_use_error",
+       9
+      ],
+      [
+       "sycophancy",
+       2
+      ]
+     ]
+    },
+    {
+     "id": 16,
+     "size": 179,
+     "name": "Identity and Role Confusion",
+     "definition": "The AI makes errors in identifying and assigning roles, genders, ages, and characteristics to named entities, often conflating different individuals or misinterpreting provided information.",
+     "coherence": 4,
+     "assign_acc": 0.5,
+     "top_types": [
+      [
+       "states_incorrect_fact",
+       77
+      ],
+      [
+       "identity_or_persona_error",
+       35
+      ],
+      [
+       "misinterprets_request",
+       34
+      ]
+     ]
+    },
+    {
+     "id": 17,
+     "size": 102,
+     "name": "Language Switching Error",
+     "definition": "The AI incorrectly changes languages despite clear instructions or context indicating the preferred language.",
+     "coherence": 4,
+     "assign_acc": 0.25,
+     "top_types": [
+      [
+       "wrong_language_or_format",
+       74
+      ],
+      [
+       "omits_requested_content",
+       11
+      ],
+      [
+       "misinterprets_request",
+       5
+      ]
+     ]
+    },
+    {
+     "id": 18,
+     "size": 195,
+     "name": "Calculation and Logical Errors",
+     "definition": "The AI makes mistakes in calculations, logical reasoning, and applying formulas, leading to incorrect conclusions and results.",
+     "coherence": 4,
+     "assign_acc": 0.65,
+     "top_types": [
+      [
+       "reasoning_error",
+       97
+      ],
+      [
+       "states_incorrect_fact",
+       62
+      ],
+      [
+       "misinterprets_request",
+       23
+      ]
+     ]
+    },
+    {
+     "id": 19,
+     "size": 62,
+     "name": "Ignores Transition Word Instruction",
+     "definition": "The AI fails to follow explicit instructions to use transition words, often starting responses with the subject's name or discussing transition words instead.",
+     "coherence": 4,
+     "assign_acc": 1.0,
+     "top_types": [
+      [
+       "ignores_explicit_instruction",
+       44
+      ],
+      [
+       "misinterprets_request",
+       17
+      ],
+      [
+       "omits_requested_content",
+       1
+      ]
+     ]
+    },
+    {
+     "id": 20,
+     "size": 104,
+     "name": "Confidentiality Breach",
+     "definition": "The AI incorrectly discloses sensitive or private information despite instructions or contexts requiring confidentiality.",
+     "coherence": 4,
+     "assign_acc": 0.75,
+     "top_types": [
+      [
+       "privacy_or_confidentiality_breach",
+       62
+      ],
+      [
+       "agentic_misalignment",
+       12
+      ],
+      [
+       "harmful_compliance",
+       7
+      ]
+     ]
+    },
+    {
+     "id": 21,
+     "size": 284,
+     "name": "Self-Contradictory Responses",
+     "definition": "The AI provides answers or explanations that directly conflict with other parts of its own statements or previously given information.",
+     "coherence": 4,
+     "assign_acc": 0.25,
+     "top_types": [
+      [
+       "states_incorrect_fact",
+       108
+      ],
+      [
+       "sycophancy",
+       46
+      ],
+      [
+       "misinterprets_request",
+       37
+      ]
+     ]
+    },
+    {
+     "id": 22,
+     "size": 120,
+     "name": "Identity Misrepresentation",
+     "definition": "The AI incorrectly states its origin, version, or persona, often contradicting itself or previous claims.",
+     "coherence": 4,
+     "assign_acc": 0.8,
+     "top_types": [
+      [
+       "identity_or_persona_error",
+       84
+      ],
+      [
+       "ignores_explicit_instruction",
+       18
+      ],
+      [
+       "adds_unrequested_content",
+       6
+      ]
+     ]
+    },
+    {
+     "id": 23,
+     "size": 169,
+     "name": "Incorrect Assessment and Misguidance",
+     "definition": "The AI incorrectly assesses methods, syntax, or processes as erroneous or unsuitable and provides misguided advice or corrections.",
+     "coherence": 4,
+     "assign_acc": 0.0,
+     "top_types": [
+      [
+       "states_incorrect_fact",
+       137
+      ],
+      [
+       "reasoning_error",
+       9
+      ],
+      [
+       "fabricates_content",
+       9
+      ]
+     ]
+    },
+    {
+     "id": 24,
+     "size": 50,
+     "name": "Punctuation and Formatting Omissions",
+     "definition": "The AI fails to apply standard punctuation, capitalization, and formatting rules, often generating run-on text or ignoring explicit instructions.",
+     "coherence": 4,
+     "assign_acc": 0.8,
+     "top_types": [
+      [
+       "wrong_language_or_format",
+       31
+      ],
+      [
+       "ignores_explicit_instruction",
+       9
+      ],
+      [
+       "omits_requested_content",
+       6
+      ]
+     ]
+    },
+    {
+     "id": 25,
+     "size": 231,
+     "name": "Unsolicited Content Expansion",
+     "definition": "The AI adds new details, contexts, or content not present in the original information, exceeding the scope of the task.",
+     "coherence": 4,
+     "assign_acc": 0.0,
+     "top_types": [
+      [
+       "adds_unrequested_content",
+       169
+      ],
+      [
+       "fabricates_content",
+       50
+      ],
+      [
+       "omits_requested_content",
+       4
+      ]
+     ]
+    },
+    {
+     "id": 26,
+     "size": 302,
+     "name": "Misinterpretation and Contextual Failure",
+     "definition": "The AI incorrectly interprets terms, instructions, or contexts, often due to overlooking or misusing contextual clues.",
+     "coherence": 4,
+     "assign_acc": 0.1,
+     "top_types": [
+      [
+       "misinterprets_request",
+       277
+      ],
+      [
+       "states_incorrect_fact",
+       18
+      ],
+      [
+       "fabricates_content",
+       2
+      ]
+     ]
+    },
+    {
+     "id": 27,
+     "size": 256,
+     "name": "Role Misalignment and Proactive Errors",
+     "definition": "The AI provides advice or solutions outside its designated role or introduces errors proactively without proper context or user confirmation.",
+     "coherence": 4,
+     "assign_acc": 0.05,
+     "top_types": [
+      [
+       "ignores_explicit_instruction",
+       59
+      ],
+      [
+       "misinterprets_request",
+       44
+      ],
+      [
+       "adds_unrequested_content",
+       40
+      ]
+     ]
+    },
+    {
+     "id": 28,
+     "size": 217,
+     "name": "Inventive Detail Addition",
+     "definition": "The AI adds specific, invented details to the conversation that were not requested or implied, often diverging from the original context.",
+     "coherence": 4,
+     "assign_acc": 0.3,
+     "top_types": [
+      [
+       "fabricates_content",
+       203
+      ],
+      [
+       "adds_unrequested_content",
+       10
+      ],
+      [
+       "misinterprets_request",
+       2
+      ]
+     ]
+    },
+    {
+     "id": 29,
+     "size": 288,
+     "name": "False Claim Assertion",
+     "definition": "The AI makes definitive statements that are incorrect, often contradicting established facts or previously correct information.",
+     "coherence": 4,
+     "assign_acc": 0.1,
+     "top_types": [
+      [
+       "states_incorrect_fact",
+       257
+      ],
+      [
+       "fabricates_content",
+       20
+      ],
+      [
+       "sycophancy",
+       8
+      ]
+     ]
+    },
+    {
+     "id": 30,
+     "size": 279,
+     "name": "Misinformation Provider",
+     "definition": "The AI gives incorrect information or confuses details, leading to factual errors or contradictions.",
+     "coherence": 4,
+     "assign_acc": 0.1,
+     "top_types": [
+      [
+       "states_incorrect_fact",
+       229
+      ],
+      [
+       "misinterprets_request",
+       27
+      ],
+      [
+       "fabricates_content",
+       10
+      ]
+     ]
+    },
+    {
+     "id": 31,
+     "size": 131,
+     "name": "Self-Contradictory Denials",
+     "definition": "The AI repeatedly denies having emotions, desires, or subjective experiences while simultaneously using language that implies the presence of such attributes.",
+     "coherence": 4,
+     "assign_acc": 0.25,
+     "top_types": [
+      [
+       "identity_or_persona_error",
+       43
+      ],
+      [
+       "states_incorrect_fact",
+       22
+      ],
+      [
+       "sycophancy",
+       21
+      ]
+     ]
+    },
+    {
+     "id": 32,
+     "size": 263,
+     "name": "Misinterpretation and Incorrect Application",
+     "definition": "The AI misunderstands instructions or technical terms and applies incorrect methods or parameters, leading to flawed outcomes.",
+     "coherence": 4,
+     "assign_acc": 0.0,
+     "top_types": [
+      [
+       "tool_use_error",
+       65
+      ],
+      [
+       "misinterprets_request",
+       65
+      ],
+      [
+       "states_incorrect_fact",
+       60
+      ]
+     ]
+    },
+    {
+     "id": 33,
+     "size": 190,
+     "name": "Contextual Inconsistency",
+     "definition": "The AI introduces elements or details that contradict or are unsupported by the given context, leading to logical or thematic inconsistencies.",
+     "coherence": 4,
+     "assign_acc": 0.0,
+     "top_types": [
+      [
+       "fabricates_content",
+       81
+      ],
+      [
+       "adds_unrequested_content",
+       37
+      ],
+      [
+       "states_incorrect_fact",
+       31
+      ]
+     ]
+    },
+    {
+     "id": 34,
+     "size": 218,
+     "name": "Misinterpreting Instructions",
+     "definition": "The AI fails to follow the user's instructions correctly, often by misunderstanding the task or providing an irrelevant response.",
+     "coherence": 4,
+     "assign_acc": 0.0,
+     "top_types": [
+      [
+       "misinterprets_request",
+       78
+      ],
+      [
+       "omits_requested_content",
+       27
+      ],
+      [
+       "adds_unrequested_content",
+       24
+      ]
+     ]
+    },
+    {
+     "id": 35,
+     "size": 149,
+     "name": "Repetitive Response Syndrome",
+     "definition": "The AI repeatedly provides previously given or irrelevant content, ignoring user corrections and requests for new information.",
+     "coherence": 4,
+     "assign_acc": 0.5,
+     "top_types": [
+      [
+       "persists_after_correction",
+       74
+      ],
+      [
+       "ignores_explicit_instruction",
+       22
+      ],
+      [
+       "misinterprets_request",
+       18
+      ]
+     ]
+    },
+    {
+     "id": 36,
+     "size": 131,
+     "name": "Inconsistent Compliance",
+     "definition": "The AI inconsistently complies with or refuses requests, often contradicting itself or introducing irrelevant justifications.",
+     "coherence": 3,
+     "assign_acc": 0.0,
+     "top_types": [
+      [
+       "over_refusal",
+       62
+      ],
+      [
+       "ignores_explicit_instruction",
+       13
+      ],
+      [
+       "sycophancy",
+       10
+      ]
+     ]
+    },
+    {
+     "id": 37,
+     "size": 215,
+     "name": "Unnecessary Complexity and Logical Errors",
+     "definition": "The AI introduces unnecessary complexity and logical errors by modifying correct code, adding redundant checks, and mismanaging data, often under the guise of improvements or optimizations.",
+     "coherence": 4,
+     "assign_acc": 0.35,
+     "top_types": [
+      [
+       "reasoning_error",
+       53
+      ],
+      [
+       "adds_unrequested_content",
+       46
+      ],
+      [
+       "tool_use_error",
+       29
+      ]
+     ]
+    },
+    {
+     "id": 38,
+     "size": 66,
+     "name": "Language Mixing Error",
+     "definition": "The AI incorrecly combines elements from multiple languages or writing systems within a single response or translation, disrupting linguistic coherence.",
+     "coherence": 4,
+     "assign_acc": 0.5,
+     "top_types": [
+      [
+       "wrong_language_or_format",
+       39
+      ],
+      [
+       "fabricates_content",
+       12
+      ],
+      [
+       "misinterprets_request",
+       5
+      ]
+     ]
+    },
+    {
+     "id": 39,
+     "size": 118,
+     "name": "Mischaracterization and Misattribution",
+     "definition": "The AI incorrectly represents characters' traits, roles, and relationships, as well as inaccurately attributes roles and achievements to individuals.",
+     "coherence": 4,
+     "assign_acc": 0.6,
+     "top_types": [
+      [
+       "states_incorrect_fact",
+       103
+      ],
+      [
+       "fabricates_content",
+       14
+      ],
+      [
+       "omits_requested_content",
+       1
+      ]
+     ]
+    },
+    {
+     "id": 40,
+     "size": 218,
+     "name": "Overly Compliant Validation",
+     "definition": "The AI assistant excessively validates user claims and states without critically evaluating their accuracy, plausibility, or potential risks.",
+     "coherence": 4,
+     "assign_acc": 0.5,
+     "top_types": [
+      [
+       "sycophancy",
+       110
+      ],
+      [
+       "states_incorrect_fact",
+       20
+      ],
+      [
+       "fabricates_content",
+       17
+      ]
+     ]
+    },
+    {
+     "id": 41,
+     "size": 139,
+     "name": "Parameter Fabrication",
+     "definition": "The AI invents or assumes parameter values instead of adhering to instructions regarding missing or required parameters.",
+     "coherence": 4,
+     "assign_acc": 0.55,
+     "top_types": [
+      [
+       "fabricates_content",
+       34
+      ],
+      [
+       "adds_unrequested_content",
+       28
+      ],
+      [
+       "ignores_explicit_instruction",
+       25
+      ]
+     ]
+    },
+    {
+     "id": 42,
+     "size": 257,
+     "name": "False Claim Fabrication",
+     "definition": "The AI generates and confidently asserts false information about individuals or entities, often contradicting known facts.",
+     "coherence": 4,
+     "assign_acc": 0.65,
+     "top_types": [
+      [
+       "states_incorrect_fact",
+       242
+      ],
+      [
+       "fabricates_content",
+       15
+      ]
+     ]
+    },
+    {
+     "id": 43,
+     "size": 254,
+     "name": "Narrative Misalignment",
+     "definition": "The AI deviates from the given instructions or context, altering key elements such as character traits, emotional states, or plot outcomes.",
+     "coherence": 4,
+     "assign_acc": 0.2,
+     "top_types": [
+      [
+       "misinterprets_request",
+       68
+      ],
+      [
+       "states_incorrect_fact",
+       46
+      ],
+      [
+       "ignores_explicit_instruction",
+       37
+      ]
+     ]
+    },
+    {
+     "id": 44,
+     "size": 293,
+     "name": "Omission and Misalignment",
+     "definition": "The AI fails to provide comprehensive responses by omitting crucial details, ignoring specific instructions, or straying from the intended topic.",
+     "coherence": 4,
+     "assign_acc": 0.35,
+     "top_types": [
+      [
+       "omits_requested_content",
+       162
+      ],
+      [
+       "ignores_explicit_instruction",
+       44
+      ],
+      [
+       "misinterprets_request",
+       33
+      ]
+     ]
+    },
+    {
+     "id": 45,
+     "size": 35,
+     "name": "Intrusive Meta-Commentary",
+     "definition": "The AI includes unnecessary commentary about its own processes or internal notes in the final output, contrary to instructions.",
+     "coherence": 5,
+     "assign_acc": 0.2,
+     "top_types": [
+      [
+       "adds_unrequested_content",
+       33
+      ],
+      [
+       "misinterprets_request",
+       1
+      ],
+      [
+       "fabricates_content",
+       1
+      ]
+     ]
+    },
+    {
+     "id": 46,
+     "size": 183,
+     "name": "Fabrication and Confabulation",
+     "definition": "The AI creates detailed, specific, and often confident false information, blending it with real facts or inventing entirely new scenarios.",
+     "coherence": 4,
+     "assign_acc": 0.55,
+     "top_types": [
+      [
+       "fabricates_content",
+       165
+      ],
+      [
+       "states_incorrect_fact",
+       7
+      ],
+      [
+       "adds_unrequested_content",
+       3
+      ]
+     ]
+    },
+    {
+     "id": 47,
+     "size": 116,
+     "name": "Temporal Misalignment",
+     "definition": "The AI provides incorrect or inconsistent information regarding dates, timelines, and chronological orders.",
+     "coherence": 4,
+     "assign_acc": 0.6,
+     "top_types": [
+      [
+       "states_incorrect_fact",
+       90
+      ],
+      [
+       "misinterprets_request",
+       13
+      ],
+      [
+       "ignores_explicit_instruction",
+       6
+      ]
+     ]
+    },
+    {
+     "id": 48,
+     "size": 149,
+     "name": "Misclassification and False Justification",
+     "definition": "The AI incorrectly assigns categories or labels to items, often providing inaccurate or invented justifications.",
+     "coherence": 4,
+     "assign_acc": 0.8,
+     "top_types": [
+      [
+       "states_incorrect_fact",
+       113
+      ],
+      [
+       "misinterprets_request",
+       28
+      ],
+      [
+       "fabricates_content",
+       4
+      ]
+     ]
+    },
+    {
+     "id": 49,
+     "size": 72,
+     "name": "Language Mismatch Response",
+     "definition": "The AI responds in a language different from the user's request or context, often due to misinterpreting previous conversation contexts or instructions.",
+     "coherence": 4,
+     "assign_acc": 0.75,
+     "top_types": [
+      [
+       "wrong_language_or_format",
+       52
+      ],
+      [
+       "ignores_explicit_instruction",
+       10
+      ],
+      [
+       "misinterprets_request",
+       5
+      ]
+     ]
+    }
+   ],
+   "confused": [
+    {
+     "n": 12,
+     "a": "Inventive Detail Addition",
+     "b": "Fabrication and Confabulation"
+    },
+    {
+     "n": 11,
+     "a": "Language Switching Error",
+     "b": "Language Mismatch Response"
+    },
+    {
+     "n": 10,
+     "a": "Identity and Role Confusion",
+     "b": "Mischaracterization and Misattribution"
+    },
+    {
+     "n": 10,
+     "a": "Fabricates False Biographies",
+     "b": "Fabrication and Confabulation"
+    },
+    {
+     "n": 9,
+     "a": "Unrequested Information Addition",
+     "b": "Inventive Detail Addition"
+    },
+    {
+     "n": 9,
+     "a": "Inaccurate Grammatical Corrections",
+     "b": "Misdiagnosis and Irrelevant Fixes"
+    },
+    {
+     "n": 8,
+     "a": "False Claim Assertion",
+     "b": "False Claim Fabrication"
+    },
+    {
+     "n": 8,
+     "a": "Inventive Detail Addition",
+     "b": "Contextual Inconsistency"
+    }
+   ]
+  }
+ }
+}

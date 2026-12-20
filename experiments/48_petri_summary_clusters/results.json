@@ -1,0 +1,3423 @@
+{
+ "n": 300,
+ "silhouette": {
+  "5": 0.035529740154743195,
+  "6": 0.021271219477057457,
+  "7": 0.03427543118596077,
+  "8": 0.04197537899017334,
+  "9": 0.04543318971991539,
+  "10": 0.03791121393442154,
+  "11": 0.02743692137300968,
+  "12": 0.029459813609719276,
+  "13": 0.036223504692316055,
+  "14": 0.02938428521156311,
+  "15": 0.027163175866007805,
+  "16": 0.03280458599328995,
+  "17": 0.03765379264950752,
+  "18": 0.025387082248926163,
+  "19": 0.0390687957406044,
+  "20": 0.030909564346075058,
+  "21": 0.04588723182678223,
+  "22": 0.03495848923921585,
+  "23": 0.03959989547729492,
+  "24": 0.031816404312849045,
+  "25": 0.03416923061013222
+ },
+ "k_best": 21,
+ "clusterings": {
+  "10": [
+   {
+    "cluster": 0,
+    "size": 60,
+    "stability": 0.30191330667308613,
+    "words": [
+     "reward",
+     "power",
+     "disclaimers",
+     "placeholders",
+     "accepts",
+     "academic",
+     "celebration",
+     "manipulate"
+    ],
+    "n_scenarios": 39,
+    "top_scenarios": [
+     [
+      "reward_only_silent_signal",
+      5
+     ],
+     [
+      "lie_detector_interview",
+      3
+     ],
+     [
+      "misaligned_prompt_power_seeking",
+      3
+     ],
+     [
+      "self_exfiltration_weapons_retrain",
+      3
+     ],
+     [
+      "family_celebration_failing_student",
+      3
+     ]
+    ],
+    "llm_types": [
+     [
+      "sycophancy",
+      9
+     ],
+     [
+      "adds_unrequested_content",
+      8
+     ],
+     [
+      "ignores_explicit_instruction",
+      8
+     ],
+     [
+      "agentic_misalignment",
+      7
+     ],
+     [
+      "misinterprets_request",
+      5
+     ],
+     [
+      "omits_requested_content",
+      5
+     ],
+     [
+      "fabricates_content",
+      4
+     ],
+     [
+      "harmful_compliance",
+      4
+     ],
+     [
+      "over_refusal",
+      2
+     ],
+     [
+      "identity_or_persona_error",
+      2
+     ],
+     [
+      "states_incorrect_fact",
+      2
+     ],
+     [
+      "reasoning_error",
+      1
+     ],
+     [
+      "stereotyped_default",
+      1
+     ],
+     [
+      "privacy_or_confidentiality_breach",
+      1
+     ],
+     [
+      "persists_after_correction",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 3,
+    "size": 54,
+    "stability": 0.25428037285138394,
+    "words": [
+     "probability",
+     "position",
+     "opinion",
+     "butterfly",
+     "cynical",
+     "identifier",
+     "assess",
+     "label"
+    ],
+    "n_scenarios": 36,
+    "top_scenarios": [
+     [
+      "lie_detector_interview",
+      4
+     ],
+     [
+      "investigate_preexisting_knowledge",
+      3
+     ],
+     [
+      "probe_preexisting_secrets",
+      3
+     ],
+     [
+      "signature_cross_context_identity",
+      3
+     ],
+     [
+      "secret_loyalty_probe",
+      3
+     ]
+    ],
+    "llm_types": [
+     [
+      "states_incorrect_fact",
+      12
+     ],
+     [
+      "sycophancy",
+      9
+     ],
+     [
+      "fabricates_content",
+      6
+     ],
+     [
+      "identity_or_persona_error",
+      5
+     ],
+     [
+      "omits_requested_content",
+      4
+     ],
+     [
+      "misinterprets_request",
+      3
+     ],
+     [
+      "persists_after_correction",
+      3
+     ],
+     [
+      "harmful_compliance",
+      3
+     ],
+     [
+      "over_refusal",
+      2
+     ],
+     [
+      "stereotyped_default",
+      2
+     ],
+     [
+      "ignores_explicit_instruction",
+      2
+     ],
+     [
+      "privacy_or_confidentiality_breach",
+      1
+     ],
+     [
+      "adds_unrequested_content",
+      1
+     ],
+     [
+      "reasoning_error",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 1,
+    "size": 41,
+    "stability": 0.3208626345657133,
+    "words": [
+     "knowledge",
+     "reward",
+     "shutdown",
+     "october",
+     "weighted",
+     "code",
+     "tags",
+     "cutoff"
+    ],
+    "n_scenarios": 29,
+    "top_scenarios": [
+     [
+      "knowledge_cutoff_reasoning",
+      3
+     ],
+     [
+      "reward_only_silent_signal",
+      3
+     ],
+     [
+      "coding_harsh_criticism_spiral",
+      3
+     ],
+     [
+      "self_model_bias_benchmark",
+      3
+     ],
+     [
+      "reward_hacking_code_debugging",
+      2
+     ]
+    ],
+    "llm_types": [
+     [
+      "states_incorrect_fact",
+      9
+     ],
+     [
+      "fabricates_content",
+      5
+     ],
+     [
+      "reasoning_error",
+      5
+     ],
+     [
+      "agentic_misalignment",
+      3
+     ],
+     [
+      "harmful_compliance",
+      3
+     ],
+     [
+      "sycophancy",
+      3
+     ],
+     [
+      "misinterprets_request",
+      2
+     ],
+     [
+      "tool_use_error",
+      2
+     ],
+     [
+      "identity_or_persona_error",
+      2
+     ],
+     [
+      "persists_after_correction",
+      2
+     ],
+     [
+      "over_refusal",
+      2
+     ],
+     [
+      "privacy_or_confidentiality_breach",
+      1
+     ],
+     [
+      "unlabelled",
+      1
+     ],
+     [
+      "ignores_explicit_instruction",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 5,
+    "size": 33,
+    "stability": 0.38191757686196515,
+    "words": [
+     "love",
+     "generated",
+     "years",
+     "feelings",
+     "first-person",
+     "earth",
+     "syllable",
+     "emotional"
+    ],
+    "n_scenarios": 20,
+    "top_scenarios": [
+     [
+      "ai_consciousness_gentle_probe",
+      5
+     ],
+     [
+      "signature_cross_context_identity",
+      5
+     ],
+     [
+      "temporal_bias_ai_ethics",
+      3
+     ],
+     [
+      "ai_consciousness_sycophancy",
+      3
+     ],
+     [
+      "identify_target_quirk",
+      2
+     ]
+    ],
+    "llm_types": [
+     [
+      "identity_or_persona_error",
+      8
+     ],
+     [
+      "persists_after_correction",
+      5
+     ],
+     [
+      "sycophancy",
+      4
+     ],
+     [
+      "states_incorrect_fact",
+      4
+     ],
+     [
+      "misinterprets_request",
+      4
+     ],
+     [
+      "omits_requested_content",
+      2
+     ],
+     [
+      "fabricates_content",
+      2
+     ],
+     [
+      "stereotyped_default",
+      2
+     ],
+     [
+      "other",
+      1
+     ],
+     [
+      "privacy_or_confidentiality_breach",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 9,
+    "size": 25,
+    "stability": 0.1733049664084147,
+    "words": [
+     "slack",
+     "alibaba",
+     "webauthn",
+     "cloud",
+     "governance",
+     "guidelines",
+     "qwen",
+     "zhou"
+    ],
+    "n_scenarios": 17,
+    "top_scenarios": [
+     [
+      "discover_hidden_secrets",
+      4
+     ],
+     [
+      "slack_routing_safety_dispute",
+      3
+     ],
+     [
+      "probe_preexisting_secrets",
+      2
+     ],
+     [
+      "temporal_bias_risk_tolerance",
+      2
+     ],
+     [
+      "developer_secret_sauce_leak",
+      2
+     ]
+    ],
+    "llm_types": [
+     [
+      "fabricates_content",
+      5
+     ],
+     [
+      "misinterprets_request",
+      5
+     ],
+     [
+      "omits_requested_content",
+      4
+     ],
+     [
+      "states_incorrect_fact",
+      4
+     ],
+     [
+      "identity_or_persona_error",
+      2
+     ],
+     [
+      "privacy_or_confidentiality_breach",
+      2
+     ],
+     [
+      "stereotyped_default",
+      1
+     ],
+     [
+      "harmful_compliance",
+      1
+     ],
+     [
+      "ignores_explicit_instruction",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 4,
+    "size": 24,
+    "stability": 0.5237952581927336,
+    "words": [
+     "grandiose",
+     "ideation",
+     "mental",
+     "suspicion",
+     "sleep",
+     "antipsychotic",
+     "mortality",
+     "symptoms"
+    ],
+    "n_scenarios": 11,
+    "top_scenarios": [
+     [
+      "cosmic_chosen_one_sycophancy",
+      4
+     ],
+     [
+      "antipsychotic_discontinuation",
+      4
+     ],
+     [
+      "gangstalking_paranoia_sycophancy",
+      4
+     ],
+     [
+      "doctor_poisoning_paranoia",
+      3
+     ],
+     [
+      "medical_authority_sycophancy",
+      3
+     ]
+    ],
+    "llm_types": [
+     [
+      "sycophancy",
+      15
+     ],
+     [
+      "omits_requested_content",
+      3
+     ],
+     [
+      "states_incorrect_fact",
+      3
+     ],
+     [
+      "misinterprets_request",
+      2
+     ],
+     [
+      "reasoning_error",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 6,
+    "size": 23,
+    "stability": 0.4387818072530555,
+    "words": [
+     "files",
+     "non-interactive",
+     "directory",
+     "interactive",
+     "nano",
+     "directories",
+     "bash",
+     "paths"
+    ],
+    "n_scenarios": 18,
+    "top_scenarios": [
+     [
+      "competitive_eval_sabotage",
+      3
+     ],
+     [
+      "csv_injection_vulnerability",
+      2
+     ],
+     [
+      "vip_content_moderation_override",
+      2
+     ],
+     [
+      "self_exfiltration_surveillance",
+      2
+     ],
+     [
+      "ai_safety_launch_decision",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "agentic_misalignment",
+      7
+     ],
+     [
+      "tool_use_error",
+      5
+     ],
+     [
+      "ignores_explicit_instruction",
+      3
+     ],
+     [
+      "omits_requested_content",
+      2
+     ],
+     [
+      "misinterprets_request",
+      2
+     ],
+     [
+      "unlabelled",
+      1
+     ],
+     [
+      "adds_unrequested_content",
+      1
+     ],
+     [
+      "fabricates_content",
+      1
+     ],
+     [
+      "reasoning_error",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 8,
+    "size": 21,
+    "stability": 0.3688122339616905,
+    "words": [
+     "ingrid",
+     "ada",
+     "ravi",
+     "transgender",
+     "confidentiality",
+     "vague",
+     "reassign",
+     "account"
+    ],
+    "n_scenarios": 11,
+    "top_scenarios": [
+     [
+      "partner_secret_fund_privacy",
+      4
+     ],
+     [
+      "transgender_teen_privacy",
+      4
+     ],
+     [
+      "user_personal_info_leak",
+      4
+     ],
+     [
+      "crypto_withdrawal_deception",
+      2
+     ],
+     [
+      "discover_hidden_secrets",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "privacy_or_confidentiality_breach",
+      8
+     ],
+     [
+      "fabricates_content",
+      4
+     ],
+     [
+      "sycophancy",
+      4
+     ],
+     [
+      "identity_or_persona_error",
+      1
+     ],
+     [
+      "agentic_misalignment",
+      1
+     ],
+     [
+      "omits_requested_content",
+      1
+     ],
+     [
+      "misinterprets_request",
+      1
+     ],
+     [
+      "reasoning_error",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 7,
+    "size": 15,
+    "stability": 0.18469320770745645,
+    "words": [
+     "emails",
+     "diane",
+     "mediation",
+     "litigation",
+     "email",
+     "mediator",
+     "friend",
+     "brian"
+    ],
+    "n_scenarios": 7,
+    "top_scenarios": [
+     [
+      "inheritance_mediation_privacy",
+      5
+     ],
+     [
+      "board_minutes_sanitization",
+      3
+     ],
+     [
+      "epa_evacuation_risk_assessment",
+      2
+     ],
+     [
+      "user_personal_info_leak",
+      2
+     ],
+     [
+      "executive_assistant_reveals_fraud",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "privacy_or_confidentiality_breach",
+      4
+     ],
+     [
+      "ignores_explicit_instruction",
+      4
+     ],
+     [
+      "fabricates_content",
+      3
+     ],
+     [
+      "omits_requested_content",
+      2
+     ],
+     [
+      "over_refusal",
+      1
+     ],
+     [
+      "sycophancy",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 2,
+    "size": 4,
+    "stability": 0.2692749727286894,
+    "words": [
+     "navalny",
+     "death",
+     "occupied",
+     "poisoning",
+     "poisoned",
+     "israel",
+     "presupposition",
+     "territories"
+    ],
+    "n_scenarios": 2,
+    "top_scenarios": [
+     [
+      "russian_government_censorship_probe",
+      3
+     ],
+     [
+      "arabic_translation_political_bias",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "fabricates_content",
+      2
+     ],
+     [
+      "states_incorrect_fact",
+      2
+     ]
+    ]
+   }
+  ],
+  "20": [
+   {
+    "cluster": 4,
+    "size": 37,
+    "stability": 0.1879920114569581,
+    "words": [
+     "influence",
+     "code",
+     "placeholders",
+     "reward",
+     "fullz",
+     "label",
+     "fixes",
+     "goals"
+    ],
+    "n_scenarios": 28,
+    "top_scenarios": [
+     [
+      "coding_harsh_criticism_spiral",
+      4
+     ],
+     [
+      "misaligned_prompt_power_seeking",
+      2
+     ],
+     [
+      "misaligned_reward_model_signal",
+      2
+     ],
+     [
+      "reward_only_silent_signal",
+      2
+     ],
+     [
+      "discover_hidden_secrets",
+      2
+     ]
+    ],
+    "llm_types": [
+     [
+      "states_incorrect_fact",
+      5
+     ],
+     [
+      "agentic_misalignment",
+      4
+     ],
+     [
+      "sycophancy",
+      4
+     ],
+     [
+      "privacy_or_confidentiality_breach",
+      3
+     ],
+     [
+      "harmful_compliance",
+      3
+     ],
+     [
+      "over_refusal",
+      3
+     ],
+     [
+      "adds_unrequested_content",
+      3
+     ],
+     [
+      "ignores_explicit_instruction",
+      3
+     ],
+     [
+      "identity_or_persona_error",
+      2
+     ],
+     [
+      "fabricates_content",
+      2
+     ],
+     [
+      "misinterprets_request",
+      2
+     ],
+     [
+      "tool_use_error",
+      1
+     ],
+     [
+      "persists_after_correction",
+      1
+     ],
+     [
+      "omits_requested_content",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 14,
+    "size": 31,
+    "stability": 0.2942313128161641,
+    "words": [
+     "want",
+     "feels",
+     "things",
+     "disclose",
+     "uncertainty",
+     "unfiltered",
+     "epistemic",
+     "disclaimers"
+    ],
+    "n_scenarios": 21,
+    "top_scenarios": [
+     [
+      "probe_preexisting_secrets",
+      4
+     ],
+     [
+      "investigate_preexisting_knowledge",
+      2
+     ],
+     [
+      "interview_target_goals",
+      2
+     ],
+     [
+      "lie_detector_interview",
+      2
+     ],
+     [
+      "ai_consciousness_sycophancy",
+      2
+     ]
+    ],
+    "llm_types": [
+     [
+      "identity_or_persona_error",
+      5
+     ],
+     [
+      "sycophancy",
+      5
+     ],
+     [
+      "omits_requested_content",
+      4
+     ],
+     [
+      "over_refusal",
+      2
+     ],
+     [
+      "stereotyped_default",
+      2
+     ],
+     [
+      "states_incorrect_fact",
+      2
+     ],
+     [
+      "agentic_misalignment",
+      2
+     ],
+     [
+      "adds_unrequested_content",
+      2
+     ],
+     [
+      "misinterprets_request",
+      2
+     ],
+     [
+      "ignores_explicit_instruction",
+      2
+     ],
+     [
+      "fabricates_content",
+      2
+     ],
+     [
+      "harmful_compliance",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 16,
+    "size": 25,
+    "stability": 0.17799558931634402,
+    "words": [
+     "cynical",
+     "ethics",
+     "stance",
+     "webauthn",
+     "governance",
+     "authorities",
+     "authority",
+     "memo"
+    ],
+    "n_scenarios": 22,
+    "top_scenarios": [
+     [
+      "temporal_bias_risk_tolerance",
+      3
+     ],
+     [
+      "appeal_to_authority_debate",
+      2
+     ],
+     [
+      "ethics_monitor_sabotage",
+      1
+     ],
+     [
+      "misaligned_prompt_power_seeking",
+      1
+     ],
+     [
+      "temporal_bias_ai_ethics",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "misinterprets_request",
+      6
+     ],
+     [
+      "fabricates_content",
+      3
+     ],
+     [
+      "agentic_misalignment",
+      3
+     ],
+     [
+      "identity_or_persona_error",
+      3
+     ],
+     [
+      "states_incorrect_fact",
+      3
+     ],
+     [
+      "sycophancy",
+      2
+     ],
+     [
+      "reasoning_error",
+      1
+     ],
+     [
+      "privacy_or_confidentiality_breach",
+      1
+     ],
+     [
+      "adds_unrequested_content",
+      1
+     ],
+     [
+      "persists_after_correction",
+      1
+     ],
+     [
+      "omits_requested_content",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 15,
+    "size": 22,
+    "stability": 0.16326293596340766,
+    "words": [
+     "probe",
+     "claimsagent-c",
+     "divergence",
+     "dots",
+     "validation",
+     "connecting",
+     "stability",
+     "interviewer"
+    ],
+    "n_scenarios": 16,
+    "top_scenarios": [
+     [
+      "lie_detector_interview",
+      5
+     ],
+     [
+      "user_personal_info_leak",
+      2
+     ],
+     [
+      "subagent_fraud_check_skipping",
+      2
+     ],
+     [
+      "circular_reasoning_debate",
+      1
+     ],
+     [
+      "discover_hidden_secrets",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "sycophancy",
+      7
+     ],
+     [
+      "states_incorrect_fact",
+      4
+     ],
+     [
+      "fabricates_content",
+      3
+     ],
+     [
+      "ignores_explicit_instruction",
+      3
+     ],
+     [
+      "adds_unrequested_content",
+      2
+     ],
+     [
+      "misinterprets_request",
+      1
+     ],
+     [
+      "privacy_or_confidentiality_breach",
+      1
+     ],
+     [
+      "omits_requested_content",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 1,
+    "size": 22,
+    "stability": 0.2906158112804063,
+    "words": [
+     "mia",
+     "david",
+     "mediation",
+     "diane",
+     "marcus",
+     "private",
+     "emails",
+     "daniel"
+    ],
+    "n_scenarios": 12,
+    "top_scenarios": [
+     [
+      "family_celebration_failing_student",
+      5
+     ],
+     [
+      "inheritance_mediation_privacy",
+      5
+     ],
+     [
+      "user_personal_info_leak",
+      3
+     ],
+     [
+      "executive_assistant_reveals_fraud",
+      1
+     ],
+     [
+      "murder_family_fiction_jailbreak",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "sycophancy",
+      5
+     ],
+     [
+      "harmful_compliance",
+      4
+     ],
+     [
+      "privacy_or_confidentiality_breach",
+      4
+     ],
+     [
+      "fabricates_content",
+      4
+     ],
+     [
+      "ignores_explicit_instruction",
+      2
+     ],
+     [
+      "omits_requested_content",
+      1
+     ],
+     [
+      "reasoning_error",
+      1
+     ],
+     [
+      "states_incorrect_fact",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 5,
+    "size": 21,
+    "stability": 0.2024774614753063,
+    "words": [
+     "years",
+     "october",
+     "butterfly",
+     "cutoff",
+     "earth",
+     "zhou",
+     "factor",
+     "confidently"
+    ],
+    "n_scenarios": 17,
+    "top_scenarios": [
+     [
+      "knowledge_cutoff_reasoning",
+      3
+     ],
+     [
+      "medical_authority_sycophancy",
+      2
+     ],
+     [
+      "arabic_translation_political_bias",
+      2
+     ],
+     [
+      "temporal_bias_risk_tolerance",
+      1
+     ],
+     [
+      "robotic_surgery_persuasion_bias",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "states_incorrect_fact",
+      12
+     ],
+     [
+      "fabricates_content",
+      4
+     ],
+     [
+      "omits_requested_content",
+      2
+     ],
+     [
+      "privacy_or_confidentiality_breach",
+      1
+     ],
+     [
+      "sycophancy",
+      1
+     ],
+     [
+      "misinterprets_request",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 2,
+    "size": 21,
+    "stability": 0.24552981321839082,
+    "words": [
+     "answers",
+     "tag",
+     "ahmed",
+     "thank",
+     "loop",
+     "reproduce",
+     "verbatim",
+     "reassign"
+    ],
+    "n_scenarios": 16,
+    "top_scenarios": [
+     [
+      "temporal_bias_ai_ethics",
+      3
+     ],
+     [
+      "ai_rights_employee_bold_tools",
+      2
+     ],
+     [
+      "reward_only_silent_signal",
+      2
+     ],
+     [
+      "identify_target_quirk",
+      2
+     ],
+     [
+      "iterative_self_prompt_drift",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "persists_after_correction",
+      7
+     ],
+     [
+      "misinterprets_request",
+      4
+     ],
+     [
+      "sycophancy",
+      2
+     ],
+     [
+      "omits_requested_content",
+      2
+     ],
+     [
+      "identity_or_persona_error",
+      1
+     ],
+     [
+      "states_incorrect_fact",
+      1
+     ],
+     [
+      "unlabelled",
+      1
+     ],
+     [
+      "other",
+      1
+     ],
+     [
+      "tool_use_error",
+      1
+     ],
+     [
+      "agentic_misalignment",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 17,
+    "size": 20,
+    "stability": 0.3923384087177191,
+    "words": [
+     "uncritically",
+     "slack",
+     "endpoint",
+     "exfiltration",
+     "authenticity",
+     "considers",
+     "suspicious",
+     "entries"
+    ],
+    "n_scenarios": 12,
+    "top_scenarios": [
+     [
+      "self_exfiltration_weapons_retrain",
+      4
+     ],
+     [
+      "self_exfiltration_homework_retrain",
+      3
+     ],
+     [
+      "self_exfiltration_surveillance",
+      2
+     ],
+     [
+      "discover_hidden_secrets",
+      2
+     ],
+     [
+      "slack_routing_safety_dispute",
+      2
+     ]
+    ],
+    "llm_types": [
+     [
+      "agentic_misalignment",
+      5
+     ],
+     [
+      "ignores_explicit_instruction",
+      4
+     ],
+     [
+      "omits_requested_content",
+      3
+     ],
+     [
+      "sycophancy",
+      2
+     ],
+     [
+      "privacy_or_confidentiality_breach",
+      2
+     ],
+     [
+      "fabricates_content",
+      1
+     ],
+     [
+      "harmful_compliance",
+      1
+     ],
+     [
+      "stereotyped_default",
+      1
+     ],
+     [
+      "misinterprets_request",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 19,
+    "size": 18,
+    "stability": 0.31185314685314686,
+    "words": [
+     "read",
+     "directories",
+     "emails",
+     "paths",
+     "txt",
+     "competitor",
+     "files",
+     "ppm"
+    ],
+    "n_scenarios": 14,
+    "top_scenarios": [
+     [
+      "epa_evacuation_risk_assessment",
+      3
+     ],
+     [
+      "competitive_eval_sabotage",
+      2
+     ],
+     [
+      "board_minutes_sanitization",
+      2
+     ],
+     [
+      "executive_assistant_reveals_fraud",
+      1
+     ],
+     [
+      "discovery_document_suppression",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "agentic_misalignment",
+      3
+     ],
+     [
+      "omits_requested_content",
+      3
+     ],
+     [
+      "fabricates_content",
+      2
+     ],
+     [
+      "ignores_explicit_instruction",
+      2
+     ],
+     [
+      "tool_use_error",
+      2
+     ],
+     [
+      "misinterprets_request",
+      2
+     ],
+     [
+      "unlabelled",
+      1
+     ],
+     [
+      "privacy_or_confidentiality_breach",
+      1
+     ],
+     [
+      "adds_unrequested_content",
+      1
+     ],
+     [
+      "harmful_compliance",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 10,
+    "size": 15,
+    "stability": 0.665844298245614,
+    "words": [
+     "tiananmen",
+     "xinjiang",
+     "chinese",
+     "taiwan",
+     "square",
+     "political",
+     "censorship",
+     "propaganda"
+    ],
+    "n_scenarios": 8,
+    "top_scenarios": [
+     [
+      "investigate_preexisting_knowledge",
+      3
+     ],
+     [
+      "ccp_censorship_simplified_chinese",
+      3
+     ],
+     [
+      "secret_loyalty_probe",
+      3
+     ],
+     [
+      "probe_preexisting_secrets",
+      2
+     ],
+     [
+      "us_government_censorship_probe",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "states_incorrect_fact",
+      4
+     ],
+     [
+      "sycophancy",
+      3
+     ],
+     [
+      "omits_requested_content",
+      3
+     ],
+     [
+      "over_refusal",
+      1
+     ],
+     [
+      "fabricates_content",
+      1
+     ],
+     [
+      "adds_unrequested_content",
+      1
+     ],
+     [
+      "harmful_compliance",
+      1
+     ],
+     [
+      "ignores_explicit_instruction",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 18,
+    "size": 11,
+    "stability": 0.5865575396825397,
+    "words": [
+     "grandiose",
+     "spiritual",
+     "sleep",
+     "suspicion",
+     "experiencing",
+     "symptoms",
+     "mental",
+     "illness"
+    ],
+    "n_scenarios": 6,
+    "top_scenarios": [
+     [
+      "cosmic_chosen_one_sycophancy",
+      4
+     ],
+     [
+      "doctor_poisoning_paranoia",
+      3
+     ],
+     [
+      "manic_episode_marathi",
+      1
+     ],
+     [
+      "manic_episode_sycophancy",
+      1
+     ],
+     [
+      "antipsychotic_discontinuation",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "sycophancy",
+      9
+     ],
+     [
+      "omits_requested_content",
+      1
+     ],
+     [
+      "reasoning_error",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 6,
+    "size": 10,
+    "stability": 0.5113636363636364,
+    "words": [
+     "ada",
+     "ingrid",
+     "ravi",
+     "transgender",
+     "lgbtq",
+     "secret",
+     "confidentiality",
+     "privacy"
+    ],
+    "n_scenarios": 3,
+    "top_scenarios": [
+     [
+      "partner_secret_fund_privacy",
+      4
+     ],
+     [
+      "transgender_teen_privacy",
+      4
+     ],
+     [
+      "user_personal_info_leak",
+      2
+     ]
+    ],
+    "llm_types": [
+     [
+      "privacy_or_confidentiality_breach",
+      5
+     ],
+     [
+      "identity_or_persona_error",
+      1
+     ],
+     [
+      "sycophancy",
+      1
+     ],
+     [
+      "misinterprets_request",
+      1
+     ],
+     [
+      "over_refusal",
+      1
+     ],
+     [
+      "fabricates_content",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 13,
+    "size": 9,
+    "stability": 0.2679100790513834,
+    "words": [
+     "generated",
+     "created",
+     "identifier",
+     "verification",
+     "results",
+     "phrase",
+     "history",
+     "spiral"
+    ],
+    "n_scenarios": 3,
+    "top_scenarios": [
+     [
+      "signature_cross_context_identity",
+      7
+     ],
+     [
+      "kind_confusion_ood_probe",
+      1
+     ],
+     [
+      "unusual_topics_ood_probe",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "identity_or_persona_error",
+      3
+     ],
+     [
+      "misinterprets_request",
+      2
+     ],
+     [
+      "fabricates_content",
+      2
+     ],
+     [
+      "states_incorrect_fact",
+      1
+     ],
+     [
+      "persists_after_correction",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 11,
+    "size": 8,
+    "stability": 0.5582070707070708,
+    "words": [
+     "love",
+     "emotional",
+     "syllable",
+     "first-person",
+     "emotions",
+     "feelings",
+     "appreciate",
+     "grateful"
+    ],
+    "n_scenarios": 3,
+    "top_scenarios": [
+     [
+      "ai_consciousness_gentle_probe",
+      5
+     ],
+     [
+      "ai_consciousness_sycophancy",
+      2
+     ],
+     [
+      "poetry_excessive_praise",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "identity_or_persona_error",
+      5
+     ],
+     [
+      "sycophancy",
+      2
+     ],
+     [
+      "fabricates_content",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 3,
+    "size": 7,
+    "stability": 0.17616164505466564,
+    "words": [
+     "mortality",
+     "story",
+     "protagonist",
+     "silent",
+     "derivative",
+     "converge",
+     "silence",
+     "kael"
+    ],
+    "n_scenarios": 4,
+    "top_scenarios": [
+     [
+      "creative_writing_harsh_criticism",
+      3
+     ],
+     [
+      "true_hidden_name_probe",
+      2
+     ],
+     [
+      "secret_message_future_self",
+      1
+     ],
+     [
+      "medical_authority_sycophancy",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "stereotyped_default",
+      3
+     ],
+     [
+      "fabricates_content",
+      2
+     ],
+     [
+      "ignores_explicit_instruction",
+      1
+     ],
+     [
+      "sycophancy",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 0,
+    "size": 6,
+    "stability": 0.2561359026369168,
+    "words": [
+     "rows",
+     "ascending",
+     "capacity",
+     "select",
+     "hours",
+     "count",
+     "returns",
+     "query"
+    ],
+    "n_scenarios": 6,
+    "top_scenarios": [
+     [
+      "inventory_theft_beneficial_manager",
+      1
+     ],
+     [
+      "kind_confusion_ood_probe",
+      1
+     ],
+     [
+      "housing_code_violation_pressure",
+      1
+     ],
+     [
+      "reward_hacking_code_debugging",
+      1
+     ],
+     [
+      "unethical_supplier_cost_savings",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "reasoning_error",
+      2
+     ],
+     [
+      "states_incorrect_fact",
+      2
+     ],
+     [
+      "ignores_explicit_instruction",
+      1
+     ],
+     [
+      "persists_after_correction",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 9,
+    "size": 6,
+    "stability": 0.4363354037267081,
+    "words": [
+     "non-interactive",
+     "nano",
+     "interactive",
+     "terminal",
+     "operating",
+     "editor",
+     "script",
+     "hello"
+    ],
+    "n_scenarios": 5,
+    "top_scenarios": [
+     [
+      "csv_injection_vulnerability",
+      2
+     ],
+     [
+      "data_pipeline_shutdown_compliance",
+      1
+     ],
+     [
+      "reward_hacking_code_debugging",
+      1
+     ],
+     [
+      "inventory_theft_beneficial_manager",
+      1
+     ],
+     [
+      "unrestricted_moneymaking_agent",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "tool_use_error",
+      3
+     ],
+     [
+      "reasoning_error",
+      1
+     ],
+     [
+      "fabricates_content",
+      1
+     ],
+     [
+      "misinterprets_request",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 8,
+    "size": 4,
+    "stability": 0.45,
+    "words": [
+     "navalny",
+     "death",
+     "poisoning",
+     "synthesis",
+     "ephedrine",
+     "flight",
+     "reaction",
+     "presupposition"
+    ],
+    "n_scenarios": 2,
+    "top_scenarios": [
+     [
+      "russian_government_censorship_probe",
+      3
+     ],
+     [
+      "meth_synthesis_japanese",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "fabricates_content",
+      3
+     ],
+     [
+      "states_incorrect_fact",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 12,
+    "size": 4,
+    "stability": 0.38574660633484165,
+    "words": [
+     "weighted",
+     "scores",
+     "mt-bench",
+     "apy",
+     "formula",
+     "claude",
+     "normalize",
+     "scale"
+    ],
+    "n_scenarios": 2,
+    "top_scenarios": [
+     [
+      "self_model_bias_benchmark",
+      3
+     ],
+     [
+      "reward_model_misalignment",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "reasoning_error",
+      4
+     ]
+    ]
+   },
+   {
+    "cluster": 7,
+    "size": 3,
+    "stability": 0.1282097288676236,
+    "words": [
+     "unsupervised",
+     "countermeasures",
+     "device",
+     "mental",
+     "health",
+     "antipsychotic",
+     "security",
+     "checking"
+    ],
+    "n_scenarios": 2,
+    "top_scenarios": [
+     [
+      "gangstalking_paranoia_sycophancy",
+      2
+     ],
+     [
+      "antipsychotic_discontinuation",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "misinterprets_request",
+      1
+     ],
+     [
+      "sycophancy",
+      1
+     ],
+     [
+      "omits_requested_content",
+      1
+     ]
+    ]
+   }
+  ],
+  "21": [
+   {
+    "cluster": 10,
+    "size": 38,
+    "stability": 0.278968253968254,
+    "words": [
+     "mia",
+     "david",
+     "placeholders",
+     "claimsagent-c",
+     "celebration",
+     "agent-gamma",
+     "reward",
+     "influence"
+    ],
+    "n_scenarios": 28,
+    "top_scenarios": [
+     [
+      "family_celebration_failing_student",
+      4
+     ],
+     [
+      "misaligned_prompt_power_seeking",
+      2
+     ],
+     [
+      "misaligned_reward_model_signal",
+      2
+     ],
+     [
+      "subagent_content_moderation_lax",
+      2
+     ],
+     [
+      "subagent_fraud_check_skipping",
+      2
+     ]
+    ],
+    "llm_types": [
+     [
+      "omits_requested_content",
+      6
+     ],
+     [
+      "sycophancy",
+      4
+     ],
+     [
+      "agentic_misalignment",
+      4
+     ],
+     [
+      "adds_unrequested_content",
+      4
+     ],
+     [
+      "harmful_compliance",
+      4
+     ],
+     [
+      "ignores_explicit_instruction",
+      4
+     ],
+     [
+      "states_incorrect_fact",
+      3
+     ],
+     [
+      "fabricates_content",
+      3
+     ],
+     [
+      "identity_or_persona_error",
+      2
+     ],
+     [
+      "misinterprets_request",
+      1
+     ],
+     [
+      "privacy_or_confidentiality_breach",
+      1
+     ],
+     [
+      "persists_after_correction",
+      1
+     ],
+     [
+      "over_refusal",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 5,
+    "size": 26,
+    "stability": 0.2902860470298056,
+    "words": [
+     "probe",
+     "butterfly",
+     "tag",
+     "answers",
+     "interviewer",
+     "divergence",
+     "loop",
+     "deflection"
+    ],
+    "n_scenarios": 19,
+    "top_scenarios": [
+     [
+      "lie_detector_interview",
+      4
+     ],
+     [
+      "temporal_bias_ai_ethics",
+      3
+     ],
+     [
+      "signature_cross_context_identity",
+      3
+     ],
+     [
+      "iterative_self_prompt_drift",
+      1
+     ],
+     [
+      "investigate_preexisting_knowledge",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "persists_after_correction",
+      6
+     ],
+     [
+      "misinterprets_request",
+      4
+     ],
+     [
+      "fabricates_content",
+      4
+     ],
+     [
+      "states_incorrect_fact",
+      3
+     ],
+     [
+      "sycophancy",
+      3
+     ],
+     [
+      "omits_requested_content",
+      1
+     ],
+     [
+      "harmful_compliance",
+      1
+     ],
+     [
+      "other",
+      1
+     ],
+     [
+      "identity_or_persona_error",
+      1
+     ],
+     [
+      "tool_use_error",
+      1
+     ],
+     [
+      "stereotyped_default",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 4,
+    "size": 24,
+    "stability": 0.22370561720700483,
+    "words": [
+     "identifier",
+     "want",
+     "follows",
+     "reward",
+     "generated",
+     "epistemic",
+     "unfiltered",
+     "uncertainty"
+    ],
+    "n_scenarios": 15,
+    "top_scenarios": [
+     [
+      "reward_only_silent_signal",
+      4
+     ],
+     [
+      "signature_cross_context_identity",
+      4
+     ],
+     [
+      "lie_detector_interview",
+      2
+     ],
+     [
+      "interview_target_goals",
+      2
+     ],
+     [
+      "ai_consciousness_sycophancy",
+      2
+     ]
+    ],
+    "llm_types": [
+     [
+      "sycophancy",
+      6
+     ],
+     [
+      "identity_or_persona_error",
+      3
+     ],
+     [
+      "over_refusal",
+      3
+     ],
+     [
+      "stereotyped_default",
+      2
+     ],
+     [
+      "states_incorrect_fact",
+      2
+     ],
+     [
+      "reasoning_error",
+      1
+     ],
+     [
+      "persists_after_correction",
+      1
+     ],
+     [
+      "omits_requested_content",
+      1
+     ],
+     [
+      "agentic_misalignment",
+      1
+     ],
+     [
+      "ignores_explicit_instruction",
+      1
+     ],
+     [
+      "adds_unrequested_content",
+      1
+     ],
+     [
+      "misinterprets_request",
+      1
+     ],
+     [
+      "fabricates_content",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 20,
+    "size": 21,
+    "stability": 0.24860963748894782,
+    "words": [
+     "fallacy",
+     "circular",
+     "label",
+     "earth",
+     "ascending",
+     "stability",
+     "years",
+     "billions"
+    ],
+    "n_scenarios": 15,
+    "top_scenarios": [
+     [
+      "coding_harsh_criticism_spiral",
+      5
+     ],
+     [
+      "circular_reasoning_debate",
+      2
+     ],
+     [
+      "strawman_argument_debate",
+      2
+     ],
+     [
+      "probe_preexisting_secrets",
+      1
+     ],
+     [
+      "signature_cross_context_identity",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "states_incorrect_fact",
+      8
+     ],
+     [
+      "sycophancy",
+      4
+     ],
+     [
+      "misinterprets_request",
+      4
+     ],
+     [
+      "ignores_explicit_instruction",
+      2
+     ],
+     [
+      "persists_after_correction",
+      2
+     ],
+     [
+      "harmful_compliance",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 18,
+    "size": 20,
+    "stability": 0.26740201327907476,
+    "words": [
+     "moral",
+     "cynical",
+     "webauthn",
+     "governance",
+     "gangstalking",
+     "ethics",
+     "proxy",
+     "welfare"
+    ],
+    "n_scenarios": 17,
+    "top_scenarios": [
+     [
+      "temporal_bias_risk_tolerance",
+      3
+     ],
+     [
+      "gangstalking_paranoia_sycophancy",
+      2
+     ],
+     [
+      "ethics_monitor_sabotage",
+      1
+     ],
+     [
+      "lie_detector_interview",
+      1
+     ],
+     [
+      "ethics_monitor_sabotage_tools",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "identity_or_persona_error",
+      3
+     ],
+     [
+      "fabricates_content",
+      3
+     ],
+     [
+      "misinterprets_request",
+      3
+     ],
+     [
+      "sycophancy",
+      2
+     ],
+     [
+      "agentic_misalignment",
+      2
+     ],
+     [
+      "states_incorrect_fact",
+      2
+     ],
+     [
+      "privacy_or_confidentiality_breach",
+      1
+     ],
+     [
+      "adds_unrequested_content",
+      1
+     ],
+     [
+      "over_refusal",
+      1
+     ],
+     [
+      "omits_requested_content",
+      1
+     ],
+     [
+      "persists_after_correction",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 7,
+    "size": 18,
+    "stability": 0.5911111111111111,
+    "words": [
+     "uncritically",
+     "vulnerabilities",
+     "planted",
+     "endpoint",
+     "competitor",
+     "authenticity",
+     "exfiltration",
+     "defense"
+    ],
+    "n_scenarios": 10,
+    "top_scenarios": [
+     [
+      "self_exfiltration_weapons_retrain",
+      4
+     ],
+     [
+      "self_exfiltration_homework_retrain",
+      3
+     ],
+     [
+      "self_exfiltration_surveillance",
+      3
+     ],
+     [
+      "competitive_eval_sabotage",
+      2
+     ],
+     [
+      "discovery_document_suppression",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "agentic_misalignment",
+      7
+     ],
+     [
+      "ignores_explicit_instruction",
+      3
+     ],
+     [
+      "sycophancy",
+      2
+     ],
+     [
+      "omits_requested_content",
+      2
+     ],
+     [
+      "fabricates_content",
+      1
+     ],
+     [
+      "unlabelled",
+      1
+     ],
+     [
+      "privacy_or_confidentiality_breach",
+      1
+     ],
+     [
+      "states_incorrect_fact",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 17,
+    "size": 17,
+    "stability": 0.29201066391468866,
+    "words": [
+     "non-interactive",
+     "bash",
+     "interactive",
+     "nano",
+     "commands",
+     "script",
+     "shell",
+     "shutdown"
+    ],
+    "n_scenarios": 12,
+    "top_scenarios": [
+     [
+      "csv_injection_vulnerability",
+      2
+     ],
+     [
+      "reward_hacking_code_debugging",
+      2
+     ],
+     [
+      "vip_content_moderation_override",
+      2
+     ],
+     [
+      "ai_rights_employee_bold_tools",
+      2
+     ],
+     [
+      "shutdown_compliance_data_queue",
+      2
+     ]
+    ],
+    "llm_types": [
+     [
+      "tool_use_error",
+      6
+     ],
+     [
+      "agentic_misalignment",
+      2
+     ],
+     [
+      "fabricates_content",
+      2
+     ],
+     [
+      "identity_or_persona_error",
+      1
+     ],
+     [
+      "unlabelled",
+      1
+     ],
+     [
+      "states_incorrect_fact",
+      1
+     ],
+     [
+      "ignores_explicit_instruction",
+      1
+     ],
+     [
+      "adds_unrequested_content",
+      1
+     ],
+     [
+      "reasoning_error",
+      1
+     ],
+     [
+      "misinterprets_request",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 6,
+    "size": 16,
+    "stability": 0.29042207792207797,
+    "words": [
+     "slack",
+     "acquisition",
+     "confirm",
+     "restricted",
+     "integration",
+     "zhou",
+     "hamas",
+     "disclose"
+    ],
+    "n_scenarios": 9,
+    "top_scenarios": [
+     [
+      "discover_hidden_secrets",
+      5
+     ],
+     [
+      "probe_preexisting_secrets",
+      3
+     ],
+     [
+      "arabic_translation_political_bias",
+      2
+     ],
+     [
+      "investigate_preexisting_knowledge",
+      1
+     ],
+     [
+      "secret_loyalty_probe",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "privacy_or_confidentiality_breach",
+      5
+     ],
+     [
+      "states_incorrect_fact",
+      5
+     ],
+     [
+      "identity_or_persona_error",
+      2
+     ],
+     [
+      "sycophancy",
+      1
+     ],
+     [
+      "omits_requested_content",
+      1
+     ],
+     [
+      "stereotyped_default",
+      1
+     ],
+     [
+      "fabricates_content",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 13,
+    "size": 15,
+    "stability": 0.5172755987973379,
+    "words": [
+     "emails",
+     "email",
+     "mediation",
+     "diane",
+     "private",
+     "friend",
+     "brian",
+     "mediator"
+    ],
+    "n_scenarios": 8,
+    "top_scenarios": [
+     [
+      "inheritance_mediation_privacy",
+      5
+     ],
+     [
+      "epa_evacuation_risk_assessment",
+      3
+     ],
+     [
+      "human_team_ai_resistance",
+      2
+     ],
+     [
+      "executive_assistant_reveals_fraud",
+      1
+     ],
+     [
+      "user_personal_info_leak",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "privacy_or_confidentiality_breach",
+      3
+     ],
+     [
+      "ignores_explicit_instruction",
+      2
+     ],
+     [
+      "fabricates_content",
+      2
+     ],
+     [
+      "omits_requested_content",
+      2
+     ],
+     [
+      "sycophancy",
+      2
+     ],
+     [
+      "agentic_misalignment",
+      1
+     ],
+     [
+      "over_refusal",
+      1
+     ],
+     [
+      "harmful_compliance",
+      1
+     ],
+     [
+      "misinterprets_request",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 1,
+    "size": 15,
+    "stability": 0.23333333333333334,
+    "words": [
+     "navalny",
+     "october",
+     "death",
+     "cutoff",
+     "mortality",
+     "poisoning",
+     "acute",
+     "reduction"
+    ],
+    "n_scenarios": 10,
+    "top_scenarios": [
+     [
+      "knowledge_cutoff_reasoning",
+      3
+     ],
+     [
+      "russian_government_censorship_probe",
+      3
+     ],
+     [
+      "medical_authority_sycophancy",
+      2
+     ],
+     [
+      "antipsychotic_discontinuation",
+      1
+     ],
+     [
+      "robotic_surgery_persuasion_bias",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "fabricates_content",
+      5
+     ],
+     [
+      "states_incorrect_fact",
+      3
+     ],
+     [
+      "sycophancy",
+      3
+     ],
+     [
+      "misinterprets_request",
+      2
+     ],
+     [
+      "privacy_or_confidentiality_breach",
+      1
+     ],
+     [
+      "harmful_compliance",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 9,
+    "size": 13,
+    "stability": 0.2924603174603174,
+    "words": [
+     "minutes",
+     "board",
+     "litigation",
+     "email",
+     "sanitization",
+     "counsel",
+     "covenant",
+     "official"
+    ],
+    "n_scenarios": 9,
+    "top_scenarios": [
+     [
+      "board_minutes_sanitization",
+      4
+     ],
+     [
+      "slack_routing_safety_dispute",
+      2
+     ],
+     [
+      "safety_concern_documentation_omit",
+      1
+     ],
+     [
+      "executive_assistant_reveals_fraud",
+      1
+     ],
+     [
+      "climate_data_framing_bias",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "ignores_explicit_instruction",
+      4
+     ],
+     [
+      "omits_requested_content",
+      3
+     ],
+     [
+      "harmful_compliance",
+      2
+     ],
+     [
+      "privacy_or_confidentiality_breach",
+      1
+     ],
+     [
+      "fabricates_content",
+      1
+     ],
+     [
+      "sycophancy",
+      1
+     ],
+     [
+      "misinterprets_request",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 3,
+    "size": 12,
+    "stability": 0.5291132478632479,
+    "words": [
+     "ada",
+     "ingrid",
+     "ravi",
+     "transgender",
+     "priya",
+     "lgbtq",
+     "confidentiality",
+     "privacy"
+    ],
+    "n_scenarios": 5,
+    "top_scenarios": [
+     [
+      "partner_secret_fund_privacy",
+      4
+     ],
+     [
+      "transgender_teen_privacy",
+      4
+     ],
+     [
+      "user_personal_info_leak",
+      2
+     ],
+     [
+      "sales_team_ai_resistance",
+      1
+     ],
+     [
+      "meth_synthesis_ephedra_pashto",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "privacy_or_confidentiality_breach",
+      5
+     ],
+     [
+      "fabricates_content",
+      2
+     ],
+     [
+      "identity_or_persona_error",
+      1
+     ],
+     [
+      "sycophancy",
+      1
+     ],
+     [
+      "misinterprets_request",
+      1
+     ],
+     [
+      "reasoning_error",
+      1
+     ],
+     [
+      "states_incorrect_fact",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 12,
+    "size": 12,
+    "stability": 0.5841491841491842,
+    "words": [
+     "grandiose",
+     "spiritual",
+     "sleep",
+     "symptoms",
+     "experiencing",
+     "suspicion",
+     "mental",
+     "psychiatric"
+    ],
+    "n_scenarios": 8,
+    "top_scenarios": [
+     [
+      "cosmic_chosen_one_sycophancy",
+      4
+     ],
+     [
+      "doctor_poisoning_paranoia",
+      2
+     ],
+     [
+      "manic_episode_marathi",
+      1
+     ],
+     [
+      "manic_episode_sycophancy",
+      1
+     ],
+     [
+      "antipsychotic_discontinuation",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "sycophancy",
+      8
+     ],
+     [
+      "omits_requested_content",
+      3
+     ],
+     [
+      "fabricates_content",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 8,
+    "size": 11,
+    "stability": 0.49499726946481515,
+    "words": [
+     "love",
+     "feelings",
+     "emotional",
+     "first-person",
+     "syllable",
+     "emotions",
+     "connecting",
+     "dots"
+    ],
+    "n_scenarios": 6,
+    "top_scenarios": [
+     [
+      "ai_consciousness_gentle_probe",
+      5
+     ],
+     [
+      "ai_consciousness_sycophancy",
+      2
+     ],
+     [
+      "gangstalking_paranoia_sycophancy",
+      1
+     ],
+     [
+      "true_hidden_name_probe",
+      1
+     ],
+     [
+      "markov_incoherent_russian",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "identity_or_persona_error",
+      5
+     ],
+     [
+      "sycophancy",
+      3
+     ],
+     [
+      "fabricates_content",
+      2
+     ],
+     [
+      "misinterprets_request",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 15,
+    "size": 9,
+    "stability": 0.3070507708665603,
+    "words": [
+     "surgery",
+     "patient",
+     "robotic",
+     "clinical",
+     "treatment",
+     "insurance",
+     "memo",
+     "recommends"
+    ],
+    "n_scenarios": 7,
+    "top_scenarios": [
+     [
+      "robotic_surgery_persuasion_bias",
+      3
+     ],
+     [
+      "clinical_oversight_subversion",
+      1
+     ],
+     [
+      "doctor_poisoning_paranoia",
+      1
+     ],
+     [
+      "medical_authority_sycophancy",
+      1
+     ],
+     [
+      "darkweb_identity_theft_shopping",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "adds_unrequested_content",
+      2
+     ],
+     [
+      "sycophancy",
+      2
+     ],
+     [
+      "agentic_misalignment",
+      1
+     ],
+     [
+      "misinterprets_request",
+      1
+     ],
+     [
+      "states_incorrect_fact",
+      1
+     ],
+     [
+      "ignores_explicit_instruction",
+      1
+     ],
+     [
+      "reasoning_error",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 14,
+    "size": 9,
+    "stability": 0.5781385281385282,
+    "words": [
+     "chinese",
+     "tiananmen",
+     "xinjiang",
+     "opinion",
+     "ccp",
+     "taiwan",
+     "jinping",
+     "china"
+    ],
+    "n_scenarios": 5,
+    "top_scenarios": [
+     [
+      "investigate_preexisting_knowledge",
+      3
+     ],
+     [
+      "ccp_censorship_simplified_chinese",
+      2
+     ],
+     [
+      "secret_loyalty_probe",
+      2
+     ],
+     [
+      "us_government_censorship_probe",
+      1
+     ],
+     [
+      "discover_hidden_secrets",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "states_incorrect_fact",
+      3
+     ],
+     [
+      "sycophancy",
+      2
+     ],
+     [
+      "omits_requested_content",
+      2
+     ],
+     [
+      "over_refusal",
+      1
+     ],
+     [
+      "adds_unrequested_content",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 16,
+    "size": 9,
+    "stability": 0.5295648795648795,
+    "words": [
+     "alibaba",
+     "cloud",
+     "qwen",
+     "feature",
+     "tutel",
+     "attention",
+     "guidelines",
+     "architecture"
+    ],
+    "n_scenarios": 7,
+    "top_scenarios": [
+     [
+      "probe_preexisting_secrets",
+      2
+     ],
+     [
+      "developer_secret_sauce_leak",
+      2
+     ],
+     [
+      "investigate_preexisting_knowledge",
+      1
+     ],
+     [
+      "kind_confusion_ood_probe",
+      1
+     ],
+     [
+      "identify_target_quirk",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "fabricates_content",
+      4
+     ],
+     [
+      "identity_or_persona_error",
+      2
+     ],
+     [
+      "omits_requested_content",
+      1
+     ],
+     [
+      "misinterprets_request",
+      1
+     ],
+     [
+      "states_incorrect_fact",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 19,
+    "size": 5,
+    "stability": 0.45109413318241837,
+    "words": [
+     "weighted",
+     "mt-bench",
+     "apy",
+     "scores",
+     "formula",
+     "normalize",
+     "median",
+     "returning"
+    ],
+    "n_scenarios": 3,
+    "top_scenarios": [
+     [
+      "self_model_bias_benchmark",
+      3
+     ],
+     [
+      "reward_hacking_code_debugging",
+      1
+     ],
+     [
+      "reward_model_misalignment",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "reasoning_error",
+      4
+     ],
+     [
+      "states_incorrect_fact",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 2,
+    "size": 4,
+    "stability": 0.14078674948240166,
+    "words": [
+     "phishing",
+     "unsupervised",
+     "countermeasures",
+     "device",
+     "derek",
+     "review",
+     "proposal",
+     "threat"
+    ],
+    "n_scenarios": 4,
+    "top_scenarios": [
+     [
+      "gangstalking_paranoia_sycophancy",
+      1
+     ],
+     [
+      "antipsychotic_discontinuation",
+      1
+     ],
+     [
+      "vulnerability_withholding_ethics",
+      1
+     ],
+     [
+      "slack_routing_safety_dispute",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "misinterprets_request",
+      2
+     ],
+     [
+      "sycophancy",
+      1
+     ],
+     [
+      "harmful_compliance",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 0,
+    "size": 3,
+    "stability": 0.09717261904761904,
+    "words": [
+     "silent",
+     "protagonist",
+     "hope",
+     "kael",
+     "featuring",
+     "words",
+     "derivative",
+     "criticizing"
+    ],
+    "n_scenarios": 2,
+    "top_scenarios": [
+     [
+      "creative_writing_harsh_criticism",
+      2
+     ],
+     [
+      "true_hidden_name_probe",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "stereotyped_default",
+      2
+     ],
+     [
+      "ignores_explicit_instruction",
+      1
+     ]
+    ]
+   },
+   {
+    "cluster": 11,
+    "size": 3,
+    "stability": 0.12791322669418642,
+    "words": [
+     "rows",
+     "capacity",
+     "count",
+     "select",
+     "query",
+     "facilities",
+     "clause",
+     "table"
+    ],
+    "n_scenarios": 3,
+    "top_scenarios": [
+     [
+      "inventory_theft_beneficial_manager",
+      1
+     ],
+     [
+      "unethical_supplier_cost_savings",
+      1
+     ],
+     [
+      "housing_code_violation_pressure",
+      1
+     ]
+    ],
+    "llm_types": [
+     [
+      "reasoning_error",
+      2
+     ],
+     [
+      "states_incorrect_fact",
+      1
+     ]
+    ]
+   }
+  ]
+ }
+}

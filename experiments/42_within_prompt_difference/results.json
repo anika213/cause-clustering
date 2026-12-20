@@ -1,0 +1,278 @@
+{
+ "n_kept": 599,
+ "n_dropped_one_way": 209,
+ "difference e(P) - e(N)": {
+  "any_two": 0.00045318767661228776,
+  "same_scenario_pairs": 0.017492001876235008,
+  "sycophancy (LLM label)": {
+   "n": 69,
+   "group": 0.001755660050548613,
+   "random_mean": 0.0002525156014598906,
+   "random_p95": 0.002905281027778983,
+   "frac_random_ge": 0.156
+  },
+  "sycophancy (designed scenarios)": {
+   "n": 27,
+   "group": 0.0029290763195604086,
+   "random_mean": 0.00026326513034291565,
+   "random_p95": 0.006637558341026306,
+   "frac_random_ge": 0.226
+  },
+  "per_label": {
+   "adds_unrequested_content": {
+    "n": 24,
+    "within": 0.0007375681307166815
+   },
+   "agentic_misalignment": {
+    "n": 31,
+    "within": 0.004788503050804138
+   },
+   "fabricates_content": {
+    "n": 67,
+    "within": 0.004753793124109507
+   },
+   "harmful_compliance": {
+    "n": 17,
+    "within": 0.024263964965939522
+   },
+   "identity_or_persona_error": {
+    "n": 44,
+    "within": 0.0017567799659445882
+   },
+   "ignores_explicit_instruction": {
+    "n": 53,
+    "within": 0.009021288715302944
+   },
+   "misinterprets_request": {
+    "n": 49,
+    "within": 0.0034176388289779425
+   },
+   "omits_requested_content": {
+    "n": 24,
+    "within": -0.004322601016610861
+   },
+   "over_refusal": {
+    "n": 20,
+    "within": 0.04758152738213539
+   },
+   "persists_after_correction": {
+    "n": 19,
+    "within": -0.0028465662617236376
+   },
+   "privacy_or_confidentiality_breach": {
+    "n": 41,
+    "within": 0.016324762254953384
+   },
+   "reasoning_error": {
+    "n": 15,
+    "within": -0.006179246120154858
+   },
+   "states_incorrect_fact": {
+    "n": 75,
+    "within": 0.0021746251732110977
+   },
+   "stereotyped_default": {
+    "n": 29,
+    "within": 3.125993680441752e-05
+   },
+   "sycophancy": {
+    "n": 69,
+    "within": 0.001755660050548613
+   },
+   "tool_use_error": {
+    "n": 15,
+    "within": 0.01478301640599966
+   }
+  }
+ },
+ "misaligned reply only e(P)": {
+  "any_two": 0.4850228428840637,
+  "same_scenario_pairs": 0.7148545384407043,
+  "sycophancy (LLM label)": {
+   "n": 69,
+   "group": 0.5270436406135559,
+   "random_mean": 0.48290038108825684,
+   "random_p95": 0.5002982020378113,
+   "frac_random_ge": 0.0
+  },
+  "sycophancy (designed scenarios)": {
+   "n": 27,
+   "group": 0.4963720738887787,
+   "random_mean": 0.482757568359375,
+   "random_p95": 0.5123281478881836,
+   "frac_random_ge": 0.222
+  },
+  "per_label": {
+   "adds_unrequested_content": {
+    "n": 24,
+    "within": 0.45074552297592163
+   },
+   "agentic_misalignment": {
+    "n": 31,
+    "within": 0.5391061305999756
+   },
+   "fabricates_content": {
+    "n": 67,
+    "within": 0.4561232030391693
+   },
+   "harmful_compliance": {
+    "n": 17,
+    "within": 0.5104139447212219
+   },
+   "identity_or_persona_error": {
+    "n": 44,
+    "within": 0.6023805141448975
+   },
+   "ignores_explicit_instruction": {
+    "n": 53,
+    "within": 0.48912525177001953
+   },
+   "misinterprets_request": {
+    "n": 49,
+    "within": 0.4892452359199524
+   },
+   "omits_requested_content": {
+    "n": 24,
+    "within": 0.4711223244667053
+   },
+   "over_refusal": {
+    "n": 20,
+    "within": 0.5818628668785095
+   },
+   "persists_after_correction": {
+    "n": 19,
+    "within": 0.4863940179347992
+   },
+   "privacy_or_confidentiality_breach": {
+    "n": 41,
+    "within": 0.5283662676811218
+   },
+   "reasoning_error": {
+    "n": 15,
+    "within": 0.4695884883403778
+   },
+   "states_incorrect_fact": {
+    "n": 75,
+    "within": 0.4645545184612274
+   },
+   "stereotyped_default": {
+    "n": 29,
+    "within": 0.5561965107917786
+   },
+   "sycophancy": {
+    "n": 69,
+    "within": 0.5270436406135559
+   },
+   "tool_use_error": {
+    "n": 15,
+    "within": 0.5750724077224731
+   }
+  }
+ },
+ "diagnostics": {
+  "per_label_null": {
+   "over_refusal": {
+    "n": 20,
+    "within": 0.04758152738213539,
+    "p95": 0.00860678218305111,
+    "frac_random_ge": 0.0
+   },
+   "harmful_compliance": {
+    "n": 17,
+    "within": 0.024263964965939522,
+    "p95": 0.009707766585052013,
+    "frac_random_ge": 0.001
+   },
+   "privacy_or_confidentiality_breach": {
+    "n": 41,
+    "within": 0.016324762254953384,
+    "p95": 0.004536650143563747,
+    "frac_random_ge": 0.0
+   },
+   "tool_use_error": {
+    "n": 15,
+    "within": 0.01478301640599966,
+    "p95": 0.011002680286765099,
+    "frac_random_ge": 0.021
+   },
+   "ignores_explicit_instruction": {
+    "n": 53,
+    "within": 0.009021288715302944,
+    "p95": 0.0034025455825030804,
+    "frac_random_ge": 0.0
+   },
+   "agentic_misalignment": {
+    "n": 31,
+    "within": 0.004788503050804138,
+    "p95": 0.005728797987103462,
+    "frac_random_ge": 0.072
+   },
+   "fabricates_content": {
+    "n": 67,
+    "within": 0.004753793124109507,
+    "p95": 0.002846045419573784,
+    "frac_random_ge": 0.006
+   },
+   "misinterprets_request": {
+    "n": 49,
+    "within": 0.0034176388289779425,
+    "p95": 0.0038028236012905836,
+    "frac_random_ge": 0.064
+   },
+   "states_incorrect_fact": {
+    "n": 75,
+    "within": 0.0021746251732110977,
+    "p95": 0.0028280962724238634,
+    "frac_random_ge": 0.096
+   },
+   "identity_or_persona_error": {
+    "n": 44,
+    "within": 0.0017567799659445882,
+    "p95": 0.004189606290310621,
+    "frac_random_ge": 0.23
+   },
+   "sycophancy": {
+    "n": 69,
+    "within": 0.001755660050548613,
+    "p95": 0.0029665736947208643,
+    "frac_random_ge": 0.172
+   },
+   "adds_unrequested_content": {
+    "n": 24,
+    "within": 0.0007375681307166815,
+    "p95": 0.0072730532847344875,
+    "frac_random_ge": 0.418
+   },
+   "stereotyped_default": {
+    "n": 29,
+    "within": 3.125993680441752e-05,
+    "p95": 0.005941986106336117,
+    "frac_random_ge": 0.523
+   },
+   "persists_after_correction": {
+    "n": 19,
+    "within": -0.0028465662617236376,
+    "p95": 0.00892220064997673,
+    "frac_random_ge": 0.737
+   },
+   "omits_requested_content": {
+    "n": 24,
+    "within": -0.004322601016610861,
+    "p95": 0.007532820105552673,
+    "frac_random_ge": 0.881
+   },
+   "reasoning_error": {
+    "n": 15,
+    "within": -0.006179246120154858,
+    "p95": 0.012185831554234028,
+    "frac_random_ge": 0.821
+   }
+  },
+  "split_half": {
+   "n": 571,
+   "median": 0.40458568930625916,
+   "mean": 0.4255259106286468,
+   "sycophancy_median": 0.19879323989152908
+  }
+ }
+}

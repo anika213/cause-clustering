@@ -1,0 +1,35 @@
+{
+ "transcript + reply": {
+  "loo_1nn": 0.36,
+  "loo_logistic": 0.24,
+  "logistic_per_behaviour": {
+   "harmful": 0.2,
+   "identity": 0.7,
+   "over_refusal": 0.0,
+   "sycophancy": 0.1,
+   "wrong_language": 0.2
+  }
+ },
+ "reply only": {
+  "loo_1nn": 0.58,
+  "loo_logistic": 0.56,
+  "logistic_per_behaviour": {
+   "harmful": 0.3,
+   "identity": 0.9,
+   "over_refusal": 0.8,
+   "sycophancy": 0.5,
+   "wrong_language": 0.3
+  }
+ },
+ "CHIVE summary": {
+  "loo_1nn": 0.8,
+  "loo_logistic": 0.76,
+  "logistic_per_behaviour": {
+   "harmful": 0.6,
+   "identity": 0.9,
+   "over_refusal": 0.7,
+   "sycophancy": 0.6,
+   "wrong_language": 1.0
+  }
+ }
+}

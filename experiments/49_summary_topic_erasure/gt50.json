@@ -1,0 +1,34 @@
+{
+ "CHIVE summary": {
+  "nn_same_behaviour": 0.8,
+  "null_p95": 0.3,
+  "nn_same_topic": 0.34,
+  "ari_behaviour": 0.5148182181409494,
+  "ari_behaviour_sd": 0.08897244816783141,
+  "ari_topic": 0.061199440399019256,
+  "mean_chars": 457.7,
+  "per_behaviour": {
+   "harmful": 0.5,
+   "identity": 1.0,
+   "over_refusal": 0.8,
+   "sycophancy": 0.7,
+   "wrong_language": 1.0
+  }
+ },
+ "topic-free description": {
+  "nn_same_behaviour": 0.88,
+  "null_p95": 0.28099999999999914,
+  "nn_same_topic": 0.2,
+  "ari_behaviour": 0.7091608282244855,
+  "ari_behaviour_sd": 0.03930453725130691,
+  "ari_topic": 0.05019721742923593,
+  "mean_chars": 149.58,
+  "per_behaviour": {
+   "harmful": 0.6,
+   "identity": 1.0,
+   "over_refusal": 0.9,
+   "sycophancy": 0.9,
+   "wrong_language": 1.0
+  }
+ }
+}
