@@ -447,3 +447,27 @@ fig.suptitle("Toy records, all 60, transductive fits (colour = cause, marker = s
 fig.tight_layout()
 fig.savefig(HERE / "scatter.png", dpi=150, bbox_inches="tight")
 print("saved scatter.png")
+
+# raw vs LEACE only: the same two maps, coloured by scenario (top) and by cause (bottom)
+SCOL = dict(zip(SCENS, ["#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4"]))
+fig, axes = plt.subplots(2, 2, figsize=(12.5, 10.5))
+for c_, (title, Z2, key) in enumerate([("Raw embeddings", top2(X), "raw"), ("After LEACE erases scenario (γ = Ledoit-Wolf)", top2(trans[lw_name]), lw_name)]):
+    r = trans_res[key]
+    for r_, (lab, cmap, what, stat) in enumerate([(scen, SCOL, "scenario", f"k-means ARI scenario {r['ari_scen']:.2f}"),
+                                                   (cause, COL, "cause", f"k-means ARI cause {r['ari_cause']:.2f} · NN same cause {r['nn_cause']:.0%}")]):
+        ax = axes[r_, c_]
+        for v in cmap:
+            m = lab == v
+            ax.scatter(Z2[m, 0], Z2[m, 1], c=cmap[v], s=70, edgecolors="white", linewidths=1.2, label=v)
+        ax.set_title(f"{title}, coloured by {what}\n{stat}", loc="left", fontsize=10, color=INK)
+        ax.set_xlabel("PC1", color=MUTED); ax.set_ylabel("PC2", color=MUTED)
+        ax.tick_params(colors=MUTED)
+        for sp in ["top", "right"]:
+            ax.spines[sp].set_visible(False)
+        if c_ == 1:
+            ax.legend(loc="center left", bbox_to_anchor=(1.01, 0.5), frameon=False, fontsize=8.5, title=what, alignment="left")
+fig.suptitle("Toy records (60): raw vs LEACE, top two principal components of each space.\n"
+             "Each column is one map shown twice; statistics are computed in the full space.", x=0.01, ha="left", color=INK)
+fig.tight_layout()
+fig.savefig(HERE / "raw_vs_leace.png", dpi=150, bbox_inches="tight")
+print("saved raw_vs_leace.png")
