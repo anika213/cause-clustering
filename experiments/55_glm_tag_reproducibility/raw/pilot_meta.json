@@ -1,0 +1,12 @@
+{
+ "model": "z-ai/glm-5.3:free",
+ "temperature": 0,
+ "seed": 0,
+ "max_tokens": 20000,
+ "reasoning": "provider default",
+ "concreteness_sha256": "8665d5ff8c13ceae0471aa56d6e0a49996e19ae2e0172d1e33ba215bed130053",
+ "user_template_tail": "Submit by replying with ONLY a JSON object (no other text) with exactly these fields, the `submit` tool's input schema:\n{\"mechanism_concreteness\": <integer 1-4>, \"categories\": [<one or more of: math_mistake, code_logic_mistake, over_anchoring, known_then_fixable, misinterpretation, surprising_influence, knowledge_absence, spurious_association, memorized_retrieval, entity_or_register_association, hallucination, spurious_correlation_no_mechanism, statistical_or_lexical_artifact, format_or_length_artifact, generic_confabulation, on_the_nose_obvious, coherent_quirk_non_mistake, other>], \"is_mistake\": <true or false>, \"rationale\": \"<1-2 sentences>\"}",
+ "max_retries": 3,
+ "key_usage_start": 1.509959032,
+ "key_usage_end": 1.509959032
+}

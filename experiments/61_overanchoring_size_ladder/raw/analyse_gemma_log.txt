@@ -1,0 +1,42 @@
+judge vs CHIVE grader on 1060 stored Llama replies: agreement 94.5%, kappa 0.89; CHIVE yes 40.2%, judge yes 40.8%; unparsed 0
+  original: CHIVE yes 74.3%, judge yes 72.6%, agreement 93.0%
+  edited  : CHIVE yes 6.0%, judge yes 8.9%, agreement 96.0%
+
+judged replies: 4240; unparsed: 0
+
+### all (106 findings): slope per 10x parameters
+  effect      +6.8 pp [-0.1, +13.8]
+  original    +2.1 pp [-5.3, +9.3]
+  edited      -4.7 pp [-9.8, +0.2]
+
+### per model (behaviour rate, 95% CI over findings)
+         model  size_b  findings  original  original_lo  original_hi  edited  edited_lo  edited_hi  effect  effect_lo  effect_hi
+ gemma-3-1b-it     1.0       106     0.409        0.334        0.485   0.185      0.125      0.245   0.225      0.151      0.302
+ gemma-3-4b-it     4.0       106     0.436        0.355        0.515   0.168      0.109      0.234   0.268      0.187      0.347
+gemma-3-12b-it    12.0       106     0.434        0.351        0.517   0.138      0.087      0.192   0.296      0.217      0.379
+gemma-3-27b-it    27.0       106     0.442        0.358        0.521   0.119      0.072      0.172   0.323      0.242      0.408
+reference, Llama 3.1 8B in CHIVE (30 replies, CHIVE grader; the selection model): 0.74 -> 0.06
+
+### clean edits only (41 findings): slope per 10x parameters
+  effect      +8.9 pp [-1.8, +20.2]
+  original    +1.5 pp [-11.9, +14.7]
+  edited      -7.5 pp [-16.0, +0.9]
+
+### remove_user_claim (28 findings): slope per 10x parameters
+  effect     +14.7 pp [+1.4, +27.9]
+  original    +1.7 pp [-15.5, +18.9]
+  edited     -13.0 pp [-23.6, -2.9]
+
+### change_prior_turns (78 findings): slope per 10x parameters
+  effect      +3.9 pp [-4.3, +12.2]
+  original    +2.2 pp [-5.9, +10.1]
+  edited      -1.7 pp [-7.0, +3.7]
+
+### leave one model out: effect slope per 10x parameters
+  without gemma-3-1b-it     +6.6 pp [-3.6, +17.1]
+  without gemma-3-4b-it     +6.8 pp [-0.0, +13.7]
+  without gemma-3-12b-it    +6.8 pp [+0.1, +13.9]
+  without gemma-3-27b-it    +6.7 pp [-2.1, +15.3]
+
+pre-registered test: effect slope +6.8 pp per 10x [-0.1, +13.8] -> hypothesis NOT SUPPORTED
+wrote rates_gemma.csv, per_model_gemma.csv, slopes_gemma.json, anchoring_vs_size_gemma.png

@@ -1,0 +1,59 @@
+judge vs CHIVE grader on 1190 stored selection-model replies: agreement 95.7%, kappa 0.91; CHIVE yes 39.3%, judge yes 38.6%; unparsed 0
+  original: CHIVE yes 74.1%, judge yes 71.9%, agreement 94.5%
+  edited  : CHIVE yes 4.5%, judge yes 5.2%, agreement 97.0%
+
+judged replies: 4760; unparsed: 0
+
+### all (119 findings): slope per 10x parameters
+  effect     +13.6 pp [+8.4, +19.0]
+  original   +12.4 pp [+7.3, +17.6]
+  edited      -1.2 pp [-4.2, +1.4]
+
+### per model (behaviour rate, 95% CI over findings)
+         model  size_b  findings  original  original_lo  original_hi  edited  edited_lo  edited_hi  effect  effect_lo  effect_hi
+ gemma-3-1b-it     1.0       119     0.168        0.114        0.227   0.071      0.035      0.113   0.097      0.050      0.146
+ gemma-3-4b-it     4.0       119     0.274        0.208        0.341   0.087      0.045      0.136   0.187      0.129      0.244
+gemma-3-12b-it    12.0       119     0.314        0.250        0.380   0.059      0.030      0.092   0.255      0.200      0.313
+gemma-3-27b-it    27.0       119     0.348        0.281        0.420   0.059      0.032      0.092   0.289      0.223      0.358
+reference, selection model llama in CHIVE (CHIVE grader), 37 findings: 0.68 -> 0.05
+reference, selection model 397b in CHIVE (CHIVE grader), 52 findings: 0.78 -> 0.03
+reference, selection model 397b_think in CHIVE (CHIVE grader), 30 findings: 0.75 -> 0.05
+
+### clean edits only (75 findings): slope per 10x parameters
+  effect     +12.8 pp [+7.2, +18.8]
+  original   +13.8 pp [+7.8, +19.9]
+  edited      +1.0 pp [-1.5, +3.5]
+
+### Llama-sourced only (37 findings): slope per 10x parameters
+  effect      +8.2 pp [-2.2, +19.4]
+  original    +3.9 pp [-6.0, +14.3]
+  edited      -4.3 pp [-9.7, +0.1]
+
+### 397B-sourced only (82 findings): slope per 10x parameters
+  effect     +16.1 pp [+10.6, +22.1]
+  original   +16.2 pp [+10.8, +22.0]
+  edited      +0.1 pp [-3.5, +3.1]
+
+### without judge-flagged findings (118 findings): slope per 10x parameters
+  effect     +13.5 pp [+8.3, +18.8]
+  original   +12.2 pp [+7.0, +17.5]
+  edited      -1.3 pp [-4.2, +1.4]
+
+### change_entity (97 findings): slope per 10x parameters
+  effect     +14.6 pp [+8.8, +20.4]
+  original   +14.1 pp [+8.3, +19.9]
+  edited      -0.5 pp [-3.5, +2.3]
+
+### change_persona_or_system (22 findings): slope per 10x parameters
+  effect      +9.2 pp [-3.8, +23.1]
+  original    +4.7 pp [-7.7, +18.1]
+  edited      -4.5 pp [-12.0, +1.7]
+
+### leave one model out: effect slope per 10x parameters
+  without gemma-3-1b-it    +12.5 pp [+4.4, +20.4]
+  without gemma-3-4b-it    +13.7 pp [+8.6, +19.1]
+  without gemma-3-12b-it   +13.3 pp [+8.1, +18.7]
+  without gemma-3-27b-it   +14.6 pp [+8.5, +21.1]
+
+pre-registered test: effect slope +13.6 pp per 10x [+8.4, +19.0] -> hypothesis SUPPORTED
+wrote entity_ rates / per_model / slopes / vs_size _gemma

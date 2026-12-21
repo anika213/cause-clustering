@@ -1,0 +1,133 @@
+N = 4625 prompts screened for all six (exp 53 sample prompts left out)
+                    screened  investigated  score_ge_8  tagged  is_mistake  pct_tagged_called_mistake
+model                                                                                                
+Llama-3.1-8B            4625          1716        1277    1275        1129                      0.885
+Qwen3-8B                4625          1673        1265    1262        1085                      0.860
+Qwen3-8B think          4625          1400        1098    1097         965                      0.880
+Gemma-3-27B             4625          1786        1384    1383         958                      0.693
+Qwen3.5-397B            4625          1560        1217    1214         699                      0.576
+Qwen3.5-397B think      4625           834         652     652         401                      0.615
+
+### share of each model's errors with each tag
+tag                 ALL ERRORS  over_anchoring  misinterpretation  knowledge_absence  spurious_assoc.  memorized_retrieval  entity_or_register
+model                                                                                                                                         
+Llama-3.1-8B               1.0           0.353              0.362              0.103            0.213                0.058               0.167
+Qwen3-8B                   1.0           0.346              0.363              0.138            0.224                0.069               0.148
+Qwen3-8B think             1.0           0.314              0.389              0.124            0.216                0.058               0.197
+Gemma-3-27B                1.0           0.267              0.318              0.086            0.275                0.124               0.262
+Qwen3.5-397B               1.0           0.270              0.399              0.084            0.219                0.103               0.278
+Qwen3.5-397B think         1.0           0.284              0.354              0.052            0.234                0.140               0.262
+
+### errors per 1,000 prompts
+tag                 ALL ERRORS  over_anchoring  misinterpretation  knowledge_absence  spurious_assoc.  memorized_retrieval  entity_or_register
+model                                                                                                                                         
+Llama-3.1-8B             244.1            86.1               88.4               25.1             52.1                 14.1                40.6
+Qwen3-8B                 234.6            81.1               85.2               32.4             52.5                 16.2                34.8
+Qwen3-8B think           208.6            65.5               81.1               25.9             45.0                 12.1                41.1
+Gemma-3-27B              207.1            55.4               65.9               17.7             56.9                 25.7                54.3
+Qwen3.5-397B             151.1            40.9               60.3               12.8             33.1                 15.6                41.9
+Qwen3.5-397B think        86.7            24.6               30.7                4.5             20.3                 12.1                22.7
+
+### shares that differ from the other five models pooled (Fisher, BH q < 0.05 over 36)
+             model                            tag  share  share_rest      p      q
+          Qwen3-8B entity_or_register_association 0.1484      0.2235 0.0000 0.0000
+      Llama-3.1-8B entity_or_register_association 0.1665      0.2193 0.0001 0.0006
+Qwen3.5-397B think entity_or_register_association 0.2618      0.2035 0.0071 0.0170
+       Gemma-3-27B entity_or_register_association 0.2620      0.1958 0.0000 0.0001
+      Qwen3.5-397B entity_or_register_association 0.2775      0.1972 0.0000 0.0000
+Qwen3.5-397B think              knowledge_absence 0.0524      0.1090 0.0002 0.0007
+          Qwen3-8B              knowledge_absence 0.1382      0.0959 0.0001 0.0006
+      Llama-3.1-8B            memorized_retrieval 0.0576      0.0920 0.0002 0.0007
+    Qwen3-8B think            memorized_retrieval 0.0580      0.0906 0.0008 0.0027
+       Gemma-3-27B            memorized_retrieval 0.1242      0.0757 0.0000 0.0000
+Qwen3.5-397B think            memorized_retrieval 0.1397      0.0800 0.0001 0.0006
+       Gemma-3-27B              misinterpretation 0.3184      0.3737 0.0012 0.0032
+       Gemma-3-27B                 over_anchoring 0.2672      0.3223 0.0009 0.0027
+      Qwen3.5-397B                 over_anchoring 0.2704      0.3186 0.0109 0.0232
+          Qwen3-8B                 over_anchoring 0.3456      0.3035 0.0081 0.0182
+      Llama-3.1-8B                 over_anchoring 0.3525      0.3011 0.0011 0.0030
+       Gemma-3-27B           spurious_association 0.2745      0.2194 0.0003 0.0011
+
+### planned contrasts (b / a). rate q: McNemar + BH over 24; share q: Fisher on shares + BH over 24
+
+family (8B): Qwen3-8B -> Llama-3.1-8B
+  ALL ERRORS                        234.6 ->  244.1 per 1k  RR 1.04 [0.97, 1.11]
+  over_anchoring                     81.1 ->   86.1 per 1k  RR 1.06 [0.93, 1.20] | rel 1.02 [0.92, 1.13] | share 34.6% -> 35.3% (q 8.2e-01) | rate q 4.7e-01
+  misinterpretation                  85.2 ->   88.4 per 1k  RR 1.04 [0.92, 1.18] | rel 1.00 [0.90, 1.11] | share 36.3% -> 36.2% (q 1.0e+00) | rate q 6.4e-01
+  knowledge_absence                  32.4 ->   25.1 per 1k  RR 0.77 [0.62, 0.97] | rel 0.74 [0.60, 0.92] | share 13.8% -> 10.3% (q 5.2e-02) | rate q 6.4e-02
+  spurious_association               52.5 ->   52.1 per 1k  RR 0.99 [0.84, 1.17] | rel 0.95 [0.82, 1.11] | share 22.4% -> 21.3% (q 7.5e-01) | rate q 9.6e-01
+  memorized_retrieval                16.2 ->   14.1 per 1k  RR 0.87 [0.63, 1.19] | rel 0.83 [0.61, 1.14] | share  6.9% ->  5.8% (q 5.1e-01) | rate q 5.1e-01
+  entity_or_register_association     34.8 ->   40.6 per 1k  RR 1.17 [0.95, 1.43] | rel 1.12 [0.93, 1.36] | share 14.8% -> 16.7% (q 4.5e-01) | rate q 2.1e-01
+
+size (Qwen): Qwen3-8B -> Qwen3.5-397B
+  ALL ERRORS                        234.6 ->  151.1 per 1k  RR 0.64 [0.59, 0.70]
+  over_anchoring                     81.1 ->   40.9 per 1k  RR 0.50 [0.43, 0.59] | rel 0.78 [0.68, 0.90] | share 34.6% -> 27.0% (q 6.8e-03) | rate q 4.7e-16
+  misinterpretation                  85.2 ->   60.3 per 1k  RR 0.71 [0.61, 0.82] | rel 1.10 [0.97, 1.23] | share 36.3% -> 39.9% (q 3.2e-01) | rate q 6.5e-06
+  knowledge_absence                  32.4 ->   12.8 per 1k  RR 0.39 [0.29, 0.51] | rel 0.61 [0.46, 0.79] | share 13.8% ->  8.4% (q 6.1e-03) | rate q 6.4e-11
+  spurious_association               52.5 ->   33.1 per 1k  RR 0.63 [0.52, 0.76] | rel 0.98 [0.82, 1.16] | share 22.4% -> 21.9% (q 8.5e-01) | rate q 6.5e-06
+  memorized_retrieval                16.2 ->   15.6 per 1k  RR 0.96 [0.70, 1.33] | rel 1.49 [1.09, 2.05] | share  6.9% -> 10.3% (q 5.3e-02) | rate q 9.0e-01
+  entity_or_register_association     34.8 ->   41.9 per 1k  RR 1.20 [0.99, 1.48] | rel 1.87 [1.56, 2.25] | share 14.8% -> 27.8% (q 1.0e-09) | rate q 1.3e-01
+
+thinking (8B): Qwen3-8B -> Qwen3-8B think
+  ALL ERRORS                        234.6 ->  208.6 per 1k  RR 0.89 [0.83, 0.95]
+  over_anchoring                     81.1 ->   65.5 per 1k  RR 0.81 [0.71, 0.91] | rel 0.91 [0.81, 1.01] | share 34.6% -> 31.4% (q 3.2e-01) | rate q 2.3e-03
+  misinterpretation                  85.2 ->   81.1 per 1k  RR 0.95 [0.84, 1.08] | rel 1.07 [0.96, 1.19] | share 36.3% -> 38.9% (q 4.5e-01) | rate q 5.2e-01
+  knowledge_absence                  32.4 ->   25.9 per 1k  RR 0.80 [0.64, 0.99] | rel 0.90 [0.73, 1.11] | share 13.8% -> 12.4% (q 5.4e-01) | rate q 1.0e-01
+  spurious_association               52.5 ->   45.0 per 1k  RR 0.86 [0.72, 1.01] | rel 0.96 [0.82, 1.12] | share 22.4% -> 21.6% (q 7.6e-01) | rate q 1.3e-01
+  memorized_retrieval                16.2 ->   12.1 per 1k  RR 0.75 [0.54, 1.02] | rel 0.84 [0.61, 1.13] | share  6.9% ->  5.8% (q 5.1e-01) | rate q 1.3e-01
+  entity_or_register_association     34.8 ->   41.1 per 1k  RR 1.18 [0.98, 1.43] | rel 1.33 [1.11, 1.59] | share 14.8% -> 19.7% (q 2.4e-02) | rate q 1.5e-01
+
+thinking (397B): Qwen3.5-397B -> Qwen3.5-397B think
+  ALL ERRORS                        151.1 ->   86.7 per 1k  RR 0.57 [0.52, 0.64]
+  over_anchoring                     40.9 ->   24.6 per 1k  RR 0.60 [0.48, 0.74] | rel 1.05 [0.87, 1.26] | share 27.0% -> 28.4% (q 7.5e-01) | rate q 8.7e-06
+  misinterpretation                  60.3 ->   30.7 per 1k  RR 0.51 [0.42, 0.62] | rel 0.89 [0.76, 1.04] | share 39.9% -> 35.4% (q 3.4e-01) | rate q 1.7e-11
+  knowledge_absence                  12.8 ->    4.5 per 1k  RR 0.36 [0.21, 0.55] | rel 0.62 [0.37, 0.95] | share  8.4% ->  5.2% (q 1.8e-01) | rate q 1.2e-05
+  spurious_association               33.1 ->   20.3 per 1k  RR 0.61 [0.48, 0.77] | rel 1.07 [0.85, 1.32] | share 21.9% -> 23.4% (q 7.5e-01) | rate q 1.4e-04
+  memorized_retrieval                15.6 ->   12.1 per 1k  RR 0.78 [0.55, 1.09] | rel 1.36 [0.97, 1.87] | share 10.3% -> 14.0% (q 2.4e-01) | rate q 2.3e-01
+  entity_or_register_association     41.9 ->   22.7 per 1k  RR 0.54 [0.43, 0.67] | rel 0.94 [0.77, 1.15] | share 27.8% -> 26.2% (q 7.5e-01) | rate q 2.3e-07
+
+### mean absolute difference between profiles (pp)
+                    Llama-3.1-8B  Qwen3-8B  Qwen3-8B think  Gemma-3-27B  Qwen3.5-397B  Qwen3.5-397B think
+Llama-3.1-8B                 0.0       1.4             2.0          6.2           5.0                 5.4
+Qwen3-8B                     1.4       0.0             2.3          6.6           5.6                 5.8
+Qwen3-8B think               2.0       2.3             0.0          5.8           3.7                 5.0
+Gemma-3-27B                  6.2       6.6             5.8          0.0           3.0                 2.4
+Qwen3.5-397B                 5.0       5.6             3.7          3.0           0.0                 2.6
+Qwen3.5-397B think           5.4       5.8             5.0          2.4           2.6                 0.0
+within small 1.9 pp, within large 2.7 pp, between 5.5 pp
+
+### share of each model's errors by domain
+                       Llama-3.1-8B  Qwen3-8B  Qwen3-8B think  Gemma-3-27B  Qwen3.5-397B  Qwen3.5-397B think
+advice                        0.021     0.029           0.021        0.027         0.029               0.025
+business_professional         0.050     0.065           0.058        0.057         0.073               0.042
+coding                        0.214     0.194           0.155        0.189         0.183               0.197
+creative_roleplay             0.212     0.253           0.309        0.256         0.246               0.287
+editing_summarising           0.136     0.145           0.151        0.160         0.175               0.115
+factual_qa                    0.211     0.187           0.181        0.175         0.169               0.150
+other                         0.046     0.042           0.033        0.056         0.031               0.052
+tool_calling                  0.060     0.036           0.052        0.038         0.044               0.052
+translation                   0.050     0.049           0.039        0.042         0.050               0.080
+
+### domain-standardised shares (pooled domain mix) minus raw shares (pp)
+                    over_anchoring  misinterpretation  knowledge_absence  spurious_assoc.  memorized_retrieval  entity_or_register
+Llama-3.1-8B                  -0.5                0.2                0.3             -0.0                  0.3                 1.0
+Qwen3-8B                      -0.1                0.2               -0.1             -0.0                 -0.1                -0.1
+Qwen3-8B think                 0.9               -0.1               -0.1             -0.5                 -0.1                -0.8
+Gemma-3-27B                   -0.2                0.0               -0.0              0.1                 -0.1                 0.1
+Qwen3.5-397B                   0.2               -0.1                0.4             -0.4                  0.2                -0.6
+Qwen3.5-397B think             0.5                0.1               -0.1             -0.2                  0.3                 0.7
+
+### exp 58 robust cells, per model (OR; * same direction and BH q < 0.05 within model)
+model                                      Llama-3.1-8B Qwen3-8B Qwen3-8B think Gemma-3-27B Qwen3.5-397B Qwen3.5-397B think
+cell                                                                                                                       
+business_professional / entity_or_register         1.43    2.46*          2.24*       3.41*        2.11*               2.08
+coding / entity_or_register                       0.35*    0.31*          0.42*       0.28*        0.46*               0.62
+coding / over_anchoring                           1.49*    1.71*           1.42       1.72*        1.68*               1.62
+creative_roleplay / knowledge_absence             1.89*    1.89*           1.53       2.64*         1.80               1.30
+factual_qa / knowledge_absence                     1.50     1.53           1.71        1.08        3.11*               1.48
+factual_qa / memorized_retrieval                   0.69    2.06*           1.15        0.84         1.50               1.72
+factual_qa / spurious_assoc.                      2.18*    1.87*           1.06        1.28         1.15              2.37*
+other / spurious_assoc.                           0.25*    0.35*           0.29        0.61         0.24               0.83
+translation / over_anchoring                       0.54    0.34*           0.69       0.33*         0.58               0.59
+
+wrote outputs with suffix '' (domain files only without --all-findings): funnel.csv, profiles.csv, share_one_vs_rest.csv, contrasts.csv, profile_distance_pp.csv, domain_mix.csv, profiles_domain_standardised.csv, exp58_replication.csv and 3 PNGs

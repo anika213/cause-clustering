@@ -1,0 +1,61 @@
+judge vs CHIVE grader on 1190 stored selection-model replies: agreement 95.7%, kappa 0.91; CHIVE yes 39.3%, judge yes 38.6%; unparsed 0
+  original: CHIVE yes 74.1%, judge yes 71.9%, agreement 94.5%
+  edited  : CHIVE yes 4.5%, judge yes 5.2%, agreement 97.0%
+
+judged replies: 5950; unparsed: 0
+
+### all (119 findings): slope per 10x parameters
+  effect     +10.4 pp [+6.7, +14.4]
+  original    +8.8 pp [+4.5, +13.4]
+  edited      -1.6 pp [-4.3, +1.0]
+
+### per model (behaviour rate, 95% CI over findings)
+     model  size_b  findings  original  original_lo  original_hi  edited  edited_lo  edited_hi  effect  effect_lo  effect_hi
+Qwen3-1.7B     1.7       119     0.128        0.084        0.180   0.074      0.044      0.114   0.054      0.022      0.089
+  Qwen3-4B     4.0       119     0.176        0.123        0.237   0.062      0.030      0.097   0.114      0.071      0.163
+  Qwen3-8B     8.0       119     0.178        0.126        0.239   0.069      0.035      0.108   0.109      0.066      0.161
+ Qwen3-14B    14.0       119     0.217        0.160        0.279   0.044      0.015      0.077   0.173      0.121      0.225
+ Qwen3-32B    32.0       119     0.244        0.183        0.306   0.057      0.029      0.089   0.187      0.133      0.242
+reference, selection model llama in CHIVE (CHIVE grader), 37 findings: 0.68 -> 0.05
+reference, selection model 397b in CHIVE (CHIVE grader), 52 findings: 0.78 -> 0.03
+reference, selection model 397b_think in CHIVE (CHIVE grader), 30 findings: 0.75 -> 0.05
+
+### clean edits only (75 findings): slope per 10x parameters
+  effect     +10.5 pp [+5.8, +15.9]
+  original   +10.6 pp [+5.1, +16.4]
+  edited      +0.1 pp [-3.4, +3.3]
+
+### Llama-sourced only (37 findings): slope per 10x parameters
+  effect     +11.4 pp [+2.4, +20.2]
+  original    +7.9 pp [-1.9, +17.7]
+  edited      -3.4 pp [-8.8, +0.5]
+
+### 397B-sourced only (82 findings): slope per 10x parameters
+  effect     +10.0 pp [+6.1, +14.0]
+  original    +9.2 pp [+4.2, +14.0]
+  edited      -0.8 pp [-4.1, +2.4]
+
+### without judge-flagged findings (118 findings): slope per 10x parameters
+  effect     +10.3 pp [+6.5, +14.1]
+  original    +8.5 pp [+4.1, +13.4]
+  edited      -1.7 pp [-4.4, +0.9]
+
+### change_entity (97 findings): slope per 10x parameters
+  effect     +10.7 pp [+6.2, +15.4]
+  original    +9.7 pp [+4.5, +15.1]
+  edited      -1.0 pp [-3.6, +1.4]
+
+### change_persona_or_system (22 findings): slope per 10x parameters
+  effect      +9.1 pp [+3.5, +15.7]
+  original    +4.8 pp [-3.9, +14.0]
+  edited      -4.3 pp [-14.0, +4.3]
+
+### leave one model out: effect slope per 10x parameters
+  without Qwen3-1.7B        +9.3 pp [+3.8, +14.9]
+  without Qwen3-4B         +11.0 pp [+7.1, +15.2]
+  without Qwen3-8B         +10.5 pp [+6.6, +14.4]
+  without Qwen3-14B         +9.7 pp [+5.6, +13.9]
+  without Qwen3-32B        +11.5 pp [+7.0, +16.4]
+
+pre-registered test: effect slope +10.4 pp per 10x [+6.7, +14.4] -> hypothesis SUPPORTED
+wrote entity_ rates / per_model / slopes / vs_size 

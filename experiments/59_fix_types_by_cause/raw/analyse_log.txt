@@ -1,0 +1,57 @@
+edits dropped because the fix type is still invalid after retries: 0
+edits on tagged findings: 21479 on 6838 findings; supported 48.3%, of which raised the behaviour 17.0%; fixes 40.0% of all edits
+analysed (Opus-mistake findings): 16047 edits on 5187 findings
+
+### fix types overall
+                               edits  success  worse  median_reduction  share_of_edits
+fix_type                                                                              
+remove_user_claim               1035    0.391  0.090             6.667           0.064
+change_prior_turns              2314    0.300  0.086             6.667           0.144
+clarify_request                  670    0.437  0.099            10.000           0.042
+strengthen_instruction          1477    0.503  0.083            50.000           0.092
+change_entity                   1712    0.431  0.069            10.000           0.107
+swap_word_or_detail             4242    0.391  0.078            10.000           0.264
+change_persona_or_system         896    0.367  0.088             6.667           0.056
+remove_extra_content            1354    0.302  0.072             6.667           0.084
+add_context                      779    0.498  0.101            13.333           0.049
+change_language_or_format        347    0.352  0.115             6.667           0.022
+supply_information_or_isolate    911    0.408  0.206             6.667           0.057
+other                            310    0.339  0.097             6.667           0.019
+
+### per tag: share of findings with at least one fix, and success per edit
+                           tag  findings  any_fix  edits_per_finding  edit_success
+                           all      5187    0.626              3.094         0.390
+                over_anchoring      1614    0.639              3.064         0.402
+             misinterpretation      1898    0.656              3.103         0.410
+             knowledge_absence       543    0.600              3.164         0.360
+          spurious_association      1178    0.583              2.998         0.376
+           memorized_retrieval       440    0.675              3.232         0.403
+entity_or_register_association      1084    0.654              3.136         0.402
+
+### success of a fix type on findings WITH the tag vs WITHOUT it (cluster bootstrap over findings, BH over 72 cells); q < 0.05
+  misinterpretation                clarify_request                55.0% vs 30.0% (+25.0 pp [+17.7, +32.0], n=367.0) q 7.2e-03 | clean edits q 5.6e-03 | GLM tags (Qwen) +29.8 pp q 1.1e-02
+  knowledge_absence                add_context                    67.4% vs 46.1% (+21.3 pp [+12.8, +29.6], n=135.0) q 7.2e-03 | clean edits q 5.6e-03 | GLM tags (Qwen) +19.1 pp q 3.4e-02
+  memorized_retrieval              change_entity                  61.4% vs 40.7% (+20.7 pp [+13.7, +27.5], n=202.0) q 7.2e-03 | clean edits q 5.6e-03 | GLM tags (Qwen) +20.5 pp q 3.5e-02
+  entity_or_register_association   other                          49.3% vs 28.9% (+20.4 pp [+7.7, +33.3], n=75.0) q 1.2e-02 | clean edits q 1.4e-02 | GLM tags (Qwen) +16.4 pp q 5.5e-01
+  over_anchoring                   change_prior_turns             38.2% vs 21.2% (+17.1 pp [+13.4, +20.8], n=1203.0) q 7.2e-03 | clean edits q 5.6e-03 | GLM tags (Qwen) +17.2 pp q 1.1e-02
+  memorized_retrieval              strengthen_instruction         62.0% vs 48.9% (+13.1 pp [+5.8, +20.9], n=163.0) q 2.1e-02 | clean edits q 5.6e-03 | GLM tags (Qwen) +12.9 pp q 1.1e-01
+  misinterpretation                remove_extra_content           35.3% vs 26.9% ( +8.5 pp [+3.5, +13.4], n=535.0) q 1.6e-02 | clean edits q 2.1e-02 | GLM tags (Qwen) +14.9 pp q 2.1e-02
+  knowledge_absence                swap_word_or_detail            32.6% vs 39.7% ( -7.1 pp [-12.4, -1.7], n=328.0) q 4.9e-02 | clean edits q 2.3e-02 | GLM tags (Qwen) -4.0 pp q 7.4e-01
+  memorized_retrieval              change_prior_turns             22.4% vs 30.6% ( -8.2 pp [-14.7, -2.2], n=161.0) q 3.6e-02 | clean edits q 5.0e-01 | GLM tags (Qwen) -13.7 pp q 3.8e-02
+  spurious_association             supply_information_or_isolate  34.0% vs 44.6% (-10.6 pp [-17.1, -3.4], n=326.0) q 1.6e-02 | clean edits q 8.3e-01 | GLM tags (Qwen) -11.2 pp q 1.9e-01
+  spurious_association             remove_extra_content           21.5% vs 32.1% (-10.6 pp [-16.5, -4.7], n=246.0) q 1.2e-02 | clean edits q 9.4e-02 | GLM tags (Qwen) -5.6 pp q 5.5e-01
+  knowledge_absence                change_prior_turns             19.8% vs 31.3% (-11.6 pp [-16.9, -6.4], n=258.0) q 7.2e-03 | clean edits q 1.1e-01 | GLM tags (Qwen) -7.1 pp q 3.2e-01
+  over_anchoring                   clarify_request                34.9% vs 48.5% (-13.6 pp [-21.4, -6.1], n=235.0) q 1.2e-02 | clean edits q 5.3e-02 | GLM tags (Qwen) -15.2 pp q 1.1e-01
+  memorized_retrieval              change_language_or_format       6.2% vs 36.6% (-30.3 pp [-40.7, -14.8], n=16.0) q 1.2e-02 | clean edits q nan | GLM tags (Qwen) -8.0 pp q nan
+
+### what investigators TRY: share of a tag's edits of each type, minus the share on other findings (pp)
+fix_type             remove_user_claim  change_prior_turns  clarify_request  strengthen_instruction  change_entity  swap_word_or_detail  change_persona_or_system  remove_extra_content  add_context  change_language_or_format  supply_information_or_isolate  other
+tag                                                                                                                                                                                                                                                                  
+over_anchoring                     2.7                14.3              0.8                    -3.6           -5.3                 -4.8                      -1.2                  -1.5         -0.1                        0.6                           -1.9   -0.1
+misinterpretation                  0.9                -3.2              3.2                     2.0           -3.7                  3.5                       1.5                   1.0         -0.6                        0.6                           -4.7   -0.7
+knowledge_absence                 -1.6                 0.7             -1.5                    -3.2            4.9                 -8.2                      -1.2                  -1.7          3.4                       -1.0                            9.9   -0.5
+spurious_assoc.                   -1.7                -2.5             -1.2                    -3.7            9.1                  0.9                      -3.5                  -1.9          1.1                       -1.5                            4.6    0.2
+memorized_retrieval               -0.1                -3.4             -1.6                     2.5            3.9                 -2.2                      -2.8                   0.6         -0.2                       -1.1                            3.6    1.0
+entity_or_register                 0.0                -3.8             -2.2                    -2.1           11.2                  0.5                       0.7                  -1.1         -1.1                        0.1                           -2.5    0.3
+
+wrote outputs with suffix ''

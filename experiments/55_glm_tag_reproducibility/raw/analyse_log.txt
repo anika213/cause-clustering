@@ -1,0 +1,56 @@
+sample 200: not tagged 0, GLM invalid 0, Gemma invalid/missing 0; analysed 200 (8B 122, 397B 78)
+                            tag          pair  rate_ref  rate_tagger  agreement  kappa  kappa_lo  kappa_hi kappa_label  precision  recall
+                 over_anchoring   GLM vs Opus     0.360        0.385      0.885  0.754     0.655     0.843        good      0.818   0.875
+                 over_anchoring Gemma vs Opus     0.360        0.660      0.670  0.394     0.294     0.500  unreliable      0.523   0.958
+                 over_anchoring  GLM vs Gemma     0.660        0.385      0.685  0.413     0.308     0.517       noisy      0.948   0.553
+              misinterpretation   GLM vs Opus     0.340        0.310      0.920  0.818     0.727     0.897        good      0.919   0.838
+              misinterpretation Gemma vs Opus     0.340        0.360      0.770  0.495     0.364     0.619       noisy      0.653   0.691
+              misinterpretation  GLM vs Gemma     0.360        0.310      0.810  0.575     0.453     0.691       noisy      0.774   0.667
+              knowledge_absence   GLM vs Opus     0.075        0.090      0.975  0.835     0.667     0.963        good      0.778   0.933
+              knowledge_absence Gemma vs Opus     0.075        0.165      0.890  0.489     0.301     0.659       noisy      0.394   0.867
+              knowledge_absence  GLM vs Gemma     0.165        0.090      0.865  0.401     0.213     0.573       noisy      0.667   0.364
+           spurious_association   GLM vs Opus     0.170        0.165      0.885  0.588     0.431     0.729       noisy      0.667   0.647
+           spurious_association Gemma vs Opus     0.170        0.335      0.785  0.450     0.321     0.578       noisy      0.433   0.853
+           spurious_association  GLM vs Gemma     0.335        0.165      0.760  0.384     0.249     0.514  unreliable      0.788   0.388
+            memorized_retrieval   GLM vs Opus     0.100        0.115      0.965  0.818     0.661     0.933        good      0.783   0.900
+            memorized_retrieval Gemma vs Opus     0.100        0.120      0.840  0.184    -0.000     0.365  unreliable      0.250   0.300
+            memorized_retrieval  GLM vs Gemma     0.120        0.115      0.845  0.253     0.060     0.438  unreliable      0.348   0.333
+ entity_or_register_association   GLM vs Opus     0.235        0.250      0.885  0.687     0.557     0.799        good      0.740   0.787
+ entity_or_register_association Gemma vs Opus     0.235        0.105      0.840  0.450     0.290     0.598       noisy      0.857   0.383
+ entity_or_register_association  GLM vs Gemma     0.105        0.250      0.815  0.388     0.235     0.538  unreliable      0.340   0.810
+statistical_or_lexical_artifact   GLM vs Opus     0.235        0.100      0.835  0.427     0.270     0.575       noisy      0.850   0.362
+statistical_or_lexical_artifact Gemma vs Opus     0.235        0.095      0.810  0.334     0.176     0.488  unreliable      0.737   0.298
+statistical_or_lexical_artifact  GLM vs Gemma     0.095        0.100      0.935  0.631     0.422     0.801        good      0.650   0.684
+                            tag        group   n  kappa  kappa_lo  kappa_hi
+                 over_anchoring     Qwen3-8B 122  0.782     0.661     0.885
+                 over_anchoring Qwen3.5-397B  78  0.692     0.504     0.856
+              misinterpretation     Qwen3-8B 122  0.843     0.728     0.937
+              misinterpretation Qwen3.5-397B  78  0.781     0.625     0.913
+              knowledge_absence     Qwen3-8B 122  0.828     0.630     0.963
+              knowledge_absence Qwen3.5-397B  78  0.851     0.000     1.000
+           spurious_association     Qwen3-8B 122  0.520     0.303     0.702
+           spurious_association Qwen3.5-397B  78  0.705     0.439     0.908
+            memorized_retrieval     Qwen3-8B 122  0.755     0.545     0.912
+            memorized_retrieval Qwen3.5-397B  78  1.000     1.000     1.000
+ entity_or_register_association     Qwen3-8B 122  0.620     0.435     0.778
+ entity_or_register_association Qwen3.5-397B  78  0.775     0.597     0.914
+statistical_or_lexical_artifact     Qwen3-8B 122  0.300     0.093     0.501
+statistical_or_lexical_artifact Qwen3.5-397B  78  0.556     0.317     0.765
+                            tag  rate_opus  rate_glm  rate_gemma  k_glm_opus  k_gemma_opus  k_glm_gemma  glm_minus_gemma_vs_opus  d1_lo  d1_hi  glm_gemma_minus_best_with_opus  d2_lo  d2_hi  glm_opus_397B_minus_8B  d3_lo  d3_hi
+                 over_anchoring      0.360     0.385       0.660       0.754         0.394        0.413                    0.360  0.238  0.477                          -0.341 -0.464 -0.211                  -0.090 -0.306  0.111
+              misinterpretation      0.340     0.310       0.360       0.818         0.495        0.575                    0.323  0.201  0.450                          -0.243 -0.385 -0.100                  -0.062 -0.244  0.114
+              knowledge_absence      0.075     0.090       0.165       0.835         0.489        0.401                    0.346  0.136  0.562                          -0.434 -0.598 -0.283                   0.022 -0.773  0.324
+           spurious_association      0.170     0.165       0.335       0.588         0.450        0.384                    0.137 -0.047  0.322                          -0.204 -0.371 -0.049                   0.184 -0.140  0.477
+            memorized_retrieval      0.100     0.115       0.120       0.818         0.184        0.253                    0.634  0.429  0.831                          -0.565 -0.793 -0.325                   0.245  0.088  0.455
+ entity_or_register_association      0.235     0.250       0.105       0.687         0.450        0.388                    0.238  0.044  0.424                          -0.299 -0.468 -0.124                   0.155 -0.081  0.388
+statistical_or_lexical_artifact      0.235     0.100       0.095       0.427         0.334        0.631                    0.093 -0.034  0.228                           0.204 -0.012  0.398                   0.255 -0.050  0.549
+                                 n_opus_has_glm_lacks  over_anchoring  misinterpretation  knowledge_absence  spurious_association  memorized_retrieval  entity_or_register_association  statistical_or_lexical_artifact  no_focus_tag_added
+over_anchoring                                      9             NaN              0.111              0.111                 0.111                  0.0                           0.000                            0.000               0.667
+misinterpretation                                  11           0.364                NaN              0.000                 0.000                  0.0                           0.182                            0.091               0.455
+knowledge_absence                                   1           0.000              0.000                NaN                 1.000                  0.0                           0.000                            0.000               0.000
+spurious_association                               12           0.167              0.000              0.000                   NaN                  0.0                           0.167                            0.000               0.667
+memorized_retrieval                                 2           0.000              0.000              0.000                 0.500                  NaN                           0.000                            0.000               0.500
+entity_or_register_association                     10           0.100              0.100              0.100                 0.100                  0.1                             NaN                            0.000               0.500
+statistical_or_lexical_artifact                    30           0.067              0.033              0.000                 0.033                  0.1                           0.200                              NaN               0.600
+
+wrote results.csv, tagger_comparison.csv, missed_tag_substitutions.csv, kappa_three_taggers.png, tag_usage.png

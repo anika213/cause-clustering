@@ -1,0 +1,8 @@
+,n_opus_has_gemma_lacks,over_anchoring,misinterpretation,knowledge_absence,spurious_association,memorized_retrieval,entity_or_register_association,statistical_or_lexical_artifact,no_focus_tag_added
+over_anchoring,26,,0.1154,0.1923,0.2308,0.1538,0,0.1538,0.2692
+misinterpretation,147,0.381,,0.08844,0.2177,0.1361,0.05442,0.03401,0.3605
+knowledge_absence,32,0.2812,0.2188,,0.375,0.125,0.09375,0.0625,0.1562
+spurious_association,53,0.3585,0.283,0.3774,,0.03774,0,0,0.1887
+memorized_retrieval,79,0.7215,0.07595,0.5316,0.2785,,0,0.01266,0.07595
+entity_or_register_association,231,0.4416,0.08658,0.2771,0.329,0.1472,,0.02597,0.1515
+statistical_or_lexical_artifact,284,0.2958,0.1514,0.1056,0.3944,0.1796,0.05634,,0.1831

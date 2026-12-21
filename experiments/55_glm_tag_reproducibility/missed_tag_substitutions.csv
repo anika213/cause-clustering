@@ -1,0 +1,8 @@
+,n_opus_has_glm_lacks,over_anchoring,misinterpretation,knowledge_absence,spurious_association,memorized_retrieval,entity_or_register_association,statistical_or_lexical_artifact,no_focus_tag_added
+over_anchoring,9,,0.1111,0.1111,0.1111,0,0,0,0.6667
+misinterpretation,11,0.3636,,0,0,0,0.1818,0.09091,0.4545
+knowledge_absence,1,0,0,,1,0,0,0,0
+spurious_association,12,0.1667,0,0,,0,0.1667,0,0.6667
+memorized_retrieval,2,0,0,0,0.5,,0,0,0.5
+entity_or_register_association,10,0.1,0.1,0.1,0.1,0.1,,0,0.5
+statistical_or_lexical_artifact,30,0.06667,0.03333,0,0.03333,0.1,0.2,,0.6

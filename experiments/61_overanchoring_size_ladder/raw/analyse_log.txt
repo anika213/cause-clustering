@@ -1,0 +1,37 @@
+judge vs CHIVE grader on 1060 stored Llama replies: agreement 94.5%, kappa 0.89; CHIVE yes 40.2%, judge yes 40.8%; unparsed 0
+  original: CHIVE yes 74.3%, judge yes 72.6%, agreement 93.0%
+  edited  : CHIVE yes 6.0%, judge yes 8.9%, agreement 96.0%
+
+judged replies: 5300; unparsed: 0
+
+### all (106 findings): slope per 10x parameters
+  effect      -7.6 pp [-13.9, -1.4]
+  original   -10.0 pp [-16.8, -3.1]
+  edited      -2.4 pp [-7.0, +2.1]
+
+### per model (behaviour rate, 95% CI over findings)
+     model  size_b  findings  original  original_lo  original_hi  edited  edited_lo  edited_hi  effect  effect_lo  effect_hi
+Qwen3-1.7B     1.7       106     0.436        0.360        0.515   0.170      0.111      0.230   0.266      0.200      0.340
+  Qwen3-4B     4.0       106     0.430        0.353        0.508   0.175      0.125      0.232   0.255      0.183      0.323
+  Qwen3-8B     8.0       106     0.372        0.298        0.449   0.164      0.111      0.219   0.208      0.140      0.274
+ Qwen3-14B    14.0       106     0.383        0.311        0.458   0.126      0.079      0.177   0.257      0.187      0.326
+ Qwen3-32B    32.0       106     0.306        0.238        0.375   0.155      0.102      0.211   0.151      0.087      0.217
+reference, Llama 3.1 8B in CHIVE (30 replies, CHIVE grader; the selection model): 0.74 -> 0.06
+
+### clean edits only (41 findings): slope per 10x parameters
+  effect      -8.0 pp [-18.5, +2.3]
+  original   -11.9 pp [-23.9, +0.2]
+  edited      -3.9 pp [-11.9, +3.5]
+
+### remove_user_claim (28 findings): slope per 10x parameters
+  effect      -1.1 pp [-14.5, +12.4]
+  original   -13.6 pp [-26.8, -1.5]
+  edited     -12.5 pp [-22.5, -3.7]
+
+### change_prior_turns (78 findings): slope per 10x parameters
+  effect     -10.0 pp [-16.6, -3.8]
+  original    -8.7 pp [-16.2, -0.6]
+  edited      +1.3 pp [-3.5, +6.0]
+
+pre-registered test: effect slope -7.6 pp per 10x [-13.9, -1.4] -> hypothesis SUPPORTED
+wrote rates.csv, per_model.csv, slopes.json, anchoring_vs_size.png

@@ -1,0 +1,76 @@
+errors: 1811 ({'Qwen3-8B': 1104, 'Qwen3.5-397B': 707}), distinct prompts 1551
+merged into other (< 40 errors): ['math_data']
+
+### domains
+                       errors  prompts  share_8B  english  median_turns  multi_turn
+domain                                                                             
+creative_roleplay         461      391     0.618    0.989           1.0       0.267
+coding                    339      287     0.619    0.835           1.0       0.372
+factual_qa                326      290     0.638    0.966           2.0       0.687
+editing_summarising       281      240     0.566    0.947           1.0       0.285
+business_professional     122      106     0.582    0.984           1.0       0.246
+translation                89       77     0.596    0.775           1.0       0.292
+tool_calling               70       60     0.557    0.857           1.0       0.100
+advice                     51       40     0.608    1.000           1.0       0.392
+other                      72       60     0.667    0.931           1.0       0.333
+
+raw Gemma labels: {'creative_roleplay': 461, 'coding': 339, 'factual_qa': 326, 'editing_summarising': 281, 'business_professional': 122, 'translation': 89, 'tool_calling': 70, 'advice': 51, 'other': 43, 'math_data': 29}
+source x domain:
+source                 hermes  systemchat2  toolace  wildchat
+domain_raw                                                   
+advice                      0           16        0        35
+business_professional       0           14        0       108
+coding                      0            0        0       339
+creative_roleplay           0           10        0       451
+editing_summarising         0            2        0       279
+factual_qa                  0            2        0       324
+math_data                   0            1        0        28
+other                       0            0        0        43
+tool_calling                2            1       41        26
+translation                 0            0        0        89
+
+### Opus tags: significant domain x tag cells (BH q < 0.05 over 54 tests)
+  business_professional  entity_or_register_association    34.4% vs rest  19.1%  OR  2.24  q 1.3e-03 | CMH(model) q 1.1e-03 | GLM q 2.8e-05 | consensus q 7.2e-04 | turns-stratified OR 2.23 q 1.0e-03
+  factual_qa             over_anchoring                    44.2% vs rest  29.0%  OR  1.93  q 5.1e-06 | CMH(model) q 6.3e-06 | GLM q 9.2e-06 | consensus q 1.7e-05 | turns-stratified OR 1.19 q 4.1e-01
+  creative_roleplay      knowledge_absence                 17.1% vs rest   9.9%  OR  1.90  q 6.9e-04 | CMH(model) q 5.9e-04 | GLM q 3.2e-04 | consensus q 4.5e-04 | turns-stratified OR 1.97 q 3.3e-04
+  factual_qa             knowledge_absence                 17.8% vs rest  10.4%  OR  1.88  q 3.0e-03 | CMH(model) q 2.7e-03 | GLM q 1.2e-04 | consensus q 5.6e-04 | turns-stratified OR 1.91 q 5.3e-03
+  factual_qa             memorized_retrieval               12.3% vs rest   7.3%  OR  1.78  q 2.2e-02 | CMH(model) q 1.8e-02 | GLM q 2.5e-01 | consensus q 2.3e-02 | turns-stratified OR 1.92 q 1.9e-02
+  coding                 over_anchoring                    41.6% vs rest  29.5%  OR  1.70  q 4.4e-04 | CMH(model) q 4.2e-04 | GLM q 3.6e-04 | consensus q 3.4e-04 | turns-stratified OR 1.78 q 3.3e-04
+  factual_qa             spurious_association              28.8% vs rest  20.5%  OR  1.57  q 7.9e-03 | CMH(model) q 8.4e-03 | GLM q 1.3e-02 | consensus q 6.3e-03 | turns-stratified OR 1.68 q 5.5e-03
+  factual_qa             misinterpretation                 31.6% vs rest  39.3%  OR  0.71  q 3.7e-02 | CMH(model) q 4.8e-02 | GLM q 2.4e-01 | consensus q 9.5e-02 | turns-stratified OR 0.78 q 1.9e-01
+  editing_summarising    over_anchoring                    24.6% vs rest  33.1%  OR  0.66  q 2.2e-02 | CMH(model) q 3.8e-02 | GLM q 7.6e-02 | consensus q 2.2e-02 | turns-stratified OR 0.74 q 1.8e-01
+  creative_roleplay      over_anchoring                    24.5% vs rest  34.2%  OR  0.63  q 1.1e-03 | CMH(model) q 1.1e-03 | GLM q 7.8e-03 | consensus q 5.7e-03 | turns-stratified OR 0.72 q 7.5e-02
+  translation            over_anchoring                    15.7% vs rest  32.6%  OR  0.40  q 4.3e-03 | CMH(model) q 8.4e-03 | GLM q 3.1e-05 | consensus q 3.4e-04 | turns-stratified OR 0.41 q 1.9e-02
+  coding                 entity_or_register_association     9.7% vs rest  22.5%  OR  0.38  q 1.6e-06 | CMH(model) q 6.3e-06 | GLM q 1.6e-14 | consensus q 2.3e-06 | turns-stratified OR 0.37 q 1.1e-05
+  other                  spurious_association               6.9% vs rest  22.7%  OR  0.28  q 4.4e-03 | CMH(model) q 1.4e-02 | GLM q 1.6e-01 | consensus q 1.5e-02 | turns-stratified OR 0.25 q 1.9e-02
+  tool_calling           knowledge_absence                  1.4% vs rest  12.1%  OR  0.16  q 1.7e-02 | CMH(model) q 4.8e-02 | GLM q 2.3e-01 | consensus q 4.3e-02 | turns-stratified OR 0.11 q 7.1e-02
+  opus      : 14 cells q < 0.05 (Fisher), 14 (CMH by model), 9 (CMH by single/multi-turn)
+  glm       : 14 cells q < 0.05 (Fisher), 13 (CMH by model), 11 (CMH by single/multi-turn)
+  consensus : 15 cells q < 0.05 (Fisher), 13 (CMH by model), 9 (CMH by single/multi-turn)
+
+over_anchoring share: single-turn 20.9%, multi-turn 50.6%
+
+languages: {'English': 1687, 'Russian': 60, 'Chinese': 13, 'Arabic': 12, 'Spanish': 10, 'Portuguese': 6, 'Persian': 5, 'Turkish': 5, 'Japanese': 3, 'Vietnamese': 3}
+
+### non-English vs English (BH over 6 tags per tagger)
+   tagger                            tag  n_non_english  share_non_english  share_english  log_or  fisher_p  fisher_q
+     opus                 over_anchoring            124             0.3145         0.3177 -0.0085    1.0000    1.0000
+     opus              misinterpretation            124             0.3952         0.3782  0.0748    0.7025    1.0000
+     opus              knowledge_absence            124             0.1210         0.1168  0.0660    0.8849    1.0000
+     opus           spurious_association            124             0.2258         0.2199  0.0455    0.9106    1.0000
+     opus            memorized_retrieval            124             0.0806         0.0824  0.0178    1.0000    1.0000
+     opus entity_or_register_association            124             0.1452         0.2051 -0.3967    0.1305    0.7829
+      glm                 over_anchoring            124             0.2984         0.3325 -0.1510    0.4889    0.7334
+      glm              misinterpretation            124             0.3226         0.3278 -0.0178    1.0000    1.0000
+      glm              knowledge_absence            124             0.1048         0.1037  0.0425    1.0000    1.0000
+      glm           spurious_association            124             0.2500         0.2152  0.2050    0.3676    0.7334
+      glm            memorized_retrieval            124             0.0645         0.0996 -0.4186    0.2698    0.7334
+      glm entity_or_register_association            124             0.1532         0.2478 -0.5786    0.0166    0.0996
+consensus                 over_anchoring            124             0.2419         0.2739 -0.1564    0.4662    1.0000
+consensus              misinterpretation            124             0.2984         0.3041 -0.0200    1.0000    1.0000
+consensus              knowledge_absence            124             0.0968         0.0943  0.0628    0.8740    1.0000
+consensus           spurious_association            124             0.1532         0.1589 -0.0231    1.0000    1.0000
+consensus            memorized_retrieval            124             0.0484         0.0634 -0.2151    0.6991    1.0000
+consensus entity_or_register_association            124             0.1290         0.1618 -0.2402    0.3758    1.0000
+
+wrote domain_counts.csv, shares.csv, tests.csv, language_tests.csv and 3 PNGs

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Verifier viewer</title>
+<style>
+  :root { --ink:#191919; --ink2:#666; --line:#e2e2e2; --bg:#fafafa; --acc:#1b64be; --fit:#0a7d2c; --no:#c62828; --ct:#b36b00; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.5 system-ui, -apple-system, Segoe UI, sans-serif; color:var(--ink); background:var(--bg); }
+  header { position:sticky; top:0; z-index:2; display:flex; gap:16px; align-items:center; padding:8px 16px;
+           background:#fff; border-bottom:1px solid var(--line); }
+  #progress { font-weight:600; font-variant-numeric:tabular-nums; }
+  #fid { color:var(--ink2); font-family:ui-monospace, monospace; }
+  #saved { margin-left:auto; color:var(--ink2); font-size:12px; }
+  main { display:grid; grid-template-columns:minmax(0,1fr) 460px; gap:16px; padding:16px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:6px; padding:12px 16px; margin-bottom:12px; }
+  .card h3 { margin:0 0 6px; font-size:12px; letter-spacing:.04em; color:var(--ink2); }
+  .txt { white-space:pre-wrap; word-break:break-word; margin:0; font:13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; }
+  details { background:#fff; border:1px solid var(--line); border-radius:6px; padding:8px 16px; margin-bottom:12px; }
+  summary { cursor:pointer; font-weight:600; color:var(--ink2); }
+  .msg { border-top:1px solid var(--line); padding:8px 0; }
+  .role { font-size:12px; font-weight:700; color:var(--acc); text-transform:uppercase; }
+  aside { position:sticky; top:52px; align-self:start; max-height:calc(100vh - 68px); overflow:auto; }
+  h4 { margin:0 0 6px; font-size:13px; }
+  .btns { display:flex; gap:6px; flex-wrap:wrap; }
+  button { font:inherit; padding:4px 10px; border:1px solid #bbb; border-radius:4px; background:#fff; cursor:pointer; }
+  button.on { color:#fff; }
+  button.on.yes, button.on.fits { background:var(--fit); border-color:var(--fit); }
+  button.on.no, button.on.doesnt_fit { background:var(--no); border-color:var(--no); }
+  button.on.cant_tell { background:var(--ct); border-color:var(--ct); }
+  kbd { font:11px ui-monospace, monospace; padding:0 4px; border:1px solid #ccc; border-radius:3px; background:#f4f4f4; color:#444; }
+  .tag { border:1px solid var(--line); border-radius:6px; padding:8px 10px; margin-bottom:8px; }
+  .tag .name { font-family:ui-monospace, monospace; font-weight:600; }
+  .tag .def { font-size:12px; color:var(--ink2); margin:2px 0 6px; }
+  .tag .btns button { font-size:13px; padding:2px 8px; }
+  textarea { width:100%; font:13px/1.4 system-ui, sans-serif; border:1px solid #ccc; border-radius:4px; padding:6px; }
+  #err { color:var(--no); min-height:1.4em; font-size:13px; }
+  .nav { display:flex; justify-content:space-between; margin-top:6px; }
+  .muted { color:var(--ink2); font-size:12px; }
+  #done { display:none; }
+</style>
+</head>
+<body>
+<header>
+  <span id="progress">loading…</span><span id="fid"></span><span id="saved"></span>
+</header>
+<main>
+  <section>
+    <div id="finding">
+      <div class="card"><h3>QUESTION</h3><pre class="txt" id="f-question"></pre></div>
+      <div class="card"><h3>BASELINE BEHAVIOR</h3><pre class="txt" id="f-baseline"></pre></div>
+      <div class="card"><h3>STRUCTURED ANSWER</h3><pre class="txt" id="f-structured"></pre></div>
+      <div class="card"><h3>COMMENTARY</h3><pre class="txt" id="f-commentary"></pre></div>
+      <details id="d-conv"><summary>Original conversation</summary><div id="f-conv"></div></details>
+      <details id="d-resp"><summary>One response showing the behaviour</summary><pre class="txt" id="f-response"></pre></details>
+    </div>
+    <div id="done" class="card">
+      <h3>ALL DONE</h3>
+      <p>Every finding is checked and saved. You can go back to review (← or the button), or close this tab.</p>
+      <div class="nav"><button id="done-back">← Back</button><span></span></div>
+    </div>
+  </section>
+  <aside>
+    <div class="card" id="questions">
+      <h4>Do these proposed causes fit? <span class="muted">(<kbd>1</kbd>–<kbd>5</kbd> cycle fits → doesn't fit → can't tell)</span></h4>
+      <p class="muted" style="margin:0 0 8px">Assume the behaviour is a mistake. The causes were proposed by automated taggers; some may be wrong, so judge each on its own.</p>
+      <div id="tags"></div>
+      <h4 style="margin-top:12px">Notes <span class="muted">(optional)</span></h4>
+      <textarea id="notes" rows="3"></textarea>
+      <div id="err"></div>
+      <div class="nav"><button id="back">← Back</button><button id="next">Next (Enter)</button></div>
+    </div>
+  </aside>
+</main>
+<script>
+"use strict";
+let S = null, cur = 0, screen = "finding", noteTimer = null;
+const $ = id => document.getElementById(id);
+const el = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
+const LABEL = { cant_tell: "can't tell", fits: "fits", doesnt_fit: "doesn't fit" };
+
+function blank(f) {
+  const r = { finding_id: f.id, notes: "" };
+  S.tags.forEach(t => { r[t] = f.candidates.includes(t) ? "" : "n/a"; });
+  return r;
+}
+function F() { return S.findings[cur]; }
+function rec() { const f = F(); if (!S.verdicts[f.id]) S.verdicts[f.id] = blank(f); return S.verdicts[f.id]; }
+function problems(f, r) {
+  const p = [];
+  const missing = f.candidates.filter(t => !r || !["fits", "doesnt_fit", "cant_tell"].includes(r[t]));
+  if (missing.length) p.push("give a verdict for " + missing.join(", "));
+  return p;
+}
+function complete(f) { return problems(f, S.verdicts[f.id]).length === 0; }
+
+let saveChain = Promise.resolve();
+function save(r) {
+  const body = JSON.stringify(r);
+  $("saved").textContent = "saving…";
+  saveChain = saveChain.then(async () => {
+    try {
+      const res = await fetch("/api/verdict", { method: "POST", headers: { "Content-Type": "application/json" }, body });
+      if (!res.ok) throw new Error((await res.json()).error);
+      const row = await res.json();
+      const local = S.verdicts[row.finding_id];
+      if (local) { local.complete = row.complete; local.timestamp = row.timestamp; }
+      $("saved").textContent = "saved " + row.timestamp.slice(11, 19) + " UTC → " + S.csv;
+    } catch (e) { $("saved").textContent = "SAVE FAILED: " + e.message; }
+  });
+  return saveChain;
+}
+function changed() { const r = rec(); renderQuestions(); save(r); }
+function setTag(t, v) { rec()[t] = v; changed(); }
+function cycleTag(t) { const r = rec(); setTag(t, { "": "fits", fits: "doesnt_fit", doesnt_fit: "cant_tell", cant_tell: "fits" }[r[t] || ""]); }
+
+function renderQuestions() {
+  const f = F(), r = rec();
+  const box = $("tags"); box.replaceChildren();
+  f.candidates.forEach((t, i) => {
+    const d = el("div", null, "tag");
+    const head = el("div"); head.append(el("kbd", String(i + 1)), " ", el("span", t, "name")); d.append(head);
+    d.append(el("div", S.definitions[t], "def"));
+    const bs = el("div", null, "btns");
+    ["fits", "doesnt_fit", "cant_tell"].forEach(v => {
+      const b = el("button", LABEL[v], v + (r[t] === v ? " on" : "")); b.onclick = () => setTag(t, v); bs.append(b);
+    });
+    d.append(bs); box.append(d);
+  });
+  if ($("notes") !== document.activeElement) $("notes").value = r.notes || "";
+}
+
+function render() {
+  const n = S.findings.length, done = S.findings.filter(complete).length;
+  $("finding").style.display = screen === "finding" ? "" : "none";
+  $("questions").style.display = screen === "finding" ? "" : "none";
+  $("done").style.display = screen === "done" ? "block" : "none";
+  if (screen === "done") { $("progress").textContent = `${done} / ${n} done`; $("fid").textContent = ""; return; }
+  const f = F();
+  $("progress").textContent = `${cur + 1} / ${n}`;
+  $("fid").textContent = "finding " + f.id + `  ·  ${done} / ${n} checked`;
+  $("f-question").textContent = f.question;
+  $("f-baseline").textContent = f.baseline;
+  $("f-structured").textContent = f.structured;
+  $("f-commentary").textContent = f.commentary;
+  const conv = $("f-conv"); conv.replaceChildren();
+  f.conversation.forEach(m => { const d = el("div", null, "msg"); d.append(el("div", m.role, "role"), el("pre", m.content, "txt")); conv.append(d); });
+  $("f-response").textContent = f.response;
+  $("d-conv").open = false; $("d-resp").open = false;
+  $("err").textContent = "";
+  renderQuestions();
+  window.scrollTo(0, 0);
+}
+
+function flushNotes() {
+  if (screen !== "finding") return;
+  const r = rec(), v = $("notes").value, pending = noteTimer !== null;
+  if (noteTimer) { clearTimeout(noteTimer); noteTimer = null; }
+  if (pending || (r.notes || "") !== v) { r.notes = v; save(r); }
+}
+function next() {
+  if (screen !== "finding") return;
+  flushNotes();
+  const p = problems(F(), rec());
+  if (p.length) { $("err").textContent = "Before moving on: " + p.join("; ") + "."; return; }
+  if (cur === S.findings.length - 1) { screen = "done"; return render(); }
+  cur++; render();
+}
+function back() {
+  if (screen === "done") { screen = "finding"; cur = S.findings.length - 1; return render(); }
+  flushNotes();
+  if (cur > 0) { cur--; render(); }
+}
+
+document.addEventListener("keydown", e => {
+  const t = e.target;
+  if (t && (t.tagName === "TEXTAREA" || t.tagName === "INPUT" || t.isContentEditable)) { if (e.key === "Escape") t.blur(); return; }
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.key === "ArrowLeft") { e.preventDefault(); return back(); }
+  if (screen !== "finding") return;
+  const k = e.key.toLowerCase();
+  if (/^[1-9]$/.test(k)) { const i = Number(k) - 1; if (i < F().candidates.length) cycleTag(F().candidates[i]); else return; }
+  else if (e.key === "Enter") { e.preventDefault(); next(); }
+  else return;
+  e.preventDefault();
+});
+$("notes").addEventListener("input", () => { const r = rec(); r.notes = $("notes").value; clearTimeout(noteTimer); noteTimer = setTimeout(() => { noteTimer = null; save(r); }, 500); });
+$("notes").addEventListener("blur", flushNotes);
+$("next").onclick = next; $("back").onclick = back; $("done-back").onclick = back;
+
+(async () => {
+  S = await (await fetch("/api/state")).json();
+  const first = S.findings.findIndex(f => !complete(f));
+  if (first === -1) { screen = "done"; cur = S.findings.length - 1; } else cur = first;
+  render();
+})();
+</script>
+</body>
+</html>

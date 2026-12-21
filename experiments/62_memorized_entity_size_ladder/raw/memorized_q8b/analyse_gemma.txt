@@ -1,0 +1,54 @@
+judge vs CHIVE grader on 250 stored selection-model replies: agreement 96.4%, kappa 0.92; CHIVE yes 40.4%, judge yes 38.4%; unparsed 0
+  original: CHIVE yes 76.0%, judge yes 72.0%, agreement 94.4%
+  edited  : CHIVE yes 4.8%, judge yes 4.8%, agreement 98.4%
+
+judged replies: 1000; unparsed: 0
+
+### all (25 findings): slope per 10x parameters
+  effect     +14.2 pp [+1.4, +28.0]
+  original   +21.0 pp [+8.8, +33.5]
+  edited      +6.8 pp [-4.4, +18.3]
+
+### per model (behaviour rate, 95% CI over findings)
+         model  size_b  findings  original  original_lo  original_hi  edited  edited_lo  edited_hi  effect  effect_lo  effect_hi
+ gemma-3-1b-it     1.0        25     0.216        0.088        0.360   0.088      0.000      0.200   0.128     -0.008      0.272
+ gemma-3-4b-it     4.0        25     0.592        0.416        0.760   0.184      0.072      0.320   0.408      0.256      0.560
+gemma-3-12b-it    12.0        25     0.496        0.344        0.656   0.128      0.048      0.232   0.368      0.232      0.504
+gemma-3-27b-it    27.0        25     0.560        0.384        0.720   0.216      0.088      0.368   0.344      0.176      0.504
+reference, selection model q8b in CHIVE (CHIVE grader), 12 findings: 0.75 -> 0.05
+reference, selection model q8b_think in CHIVE (CHIVE grader), 13 findings: 0.74 -> 0.07
+judge-flagged findings (rule fixed in the main run): []
+
+### clean edits only (15 findings): slope per 10x parameters
+  effect     +17.1 pp [+0.4, +36.2]
+  original   +20.5 pp [+5.3, +35.9]
+  edited      +3.5 pp [-12.7, +19.9]
+
+### without judge-flagged findings (25 findings): slope per 10x parameters
+  effect     +14.2 pp [+2.0, +27.4]
+  original   +21.0 pp [+8.9, +33.7]
+  edited      +6.8 pp [-3.9, +18.1]
+
+### not in main sample (22 findings): slope per 10x parameters
+  effect     +17.2 pp [+4.0, +32.3]
+  original   +24.7 pp [+12.3, +37.3]
+  edited      +7.5 pp [-5.6, +20.8]
+
+### Qwen3-8B thinking off only (12 findings): slope per 10x parameters
+  effect     +17.5 pp [-4.1, +37.6]
+  original   +21.4 pp [+3.6, +39.2]
+  edited      +3.9 pp [-2.0, +12.5]
+
+### Qwen3-8B thinking on only (13 findings): slope per 10x parameters
+  effect     +11.1 pp [-3.0, +29.6]
+  original   +20.7 pp [+4.1, +37.4]
+  edited      +9.5 pp [-10.9, +29.7]
+
+### leave one model out: effect slope per 10x parameters
+  without gemma-3-1b-it     -7.8 pp [-25.1, +10.2]
+  without gemma-3-4b-it    +16.8 pp [+4.8, +29.9]
+  without gemma-3-12b-it   +13.7 pp [+1.5, +26.8]
+  without gemma-3-27b-it   +23.3 pp [+8.5, +40.7]
+
+pre-registered test: effect slope +14.2 pp per 10x [+1.4, +28.0] -> hypothesis SUPPORTED
+wrote memorized_ rates / per_model / slopes / vs_size _gemma

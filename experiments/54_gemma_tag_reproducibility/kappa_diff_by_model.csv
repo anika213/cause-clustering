@@ -1,0 +1,8 @@
+tag,kappa_8B,kappa_397B,diff_397B_minus_8B,diff_lo,diff_hi
+over_anchoring,0.411,0.3482,-0.06279,-0.131,0.004687
+misinterpretation,0.5832,0.613,0.02982,-0.04719,0.1073
+knowledge_absence,0.6132,0.3909,-0.2223,-0.3309,-0.1176
+spurious_association,0.4971,0.4945,-0.002624,-0.08572,0.0793
+memorized_retrieval,0.2668,0.4069,0.1401,0.005865,0.2781
+entity_or_register_association,0.3843,0.4451,0.06085,-0.0486,0.1696
+statistical_or_lexical_artifact,0.318,0.3532,0.0353,-0.07211,0.1424

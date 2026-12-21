@@ -130,8 +130,9 @@ def main():
                     md.append(f"| {lab} | {grp} | {int(m.sum())} | {agree * 100:.0f}% | {ks} | "
                               f"[[{cm[0][0]}, {cm[0][1]}], [{cm[1][0]}, {cm[1][1]}]] |")
             md.append("")
-        md.append("Kappa is undefined when either side gives the same answer to every finding "
-                  "(e.g. Opus's is_mistake when the sample is is_mistake = true only); agreement is still reported.\n")
+        md.append("Kappa is undefined when both sides give the same answer to every finding, and is 0 by construction "
+                  "when only one side does (e.g. Opus's is_mistake, which is true for the whole mistakes-only sample); "
+                  "use agreement there.\n")
 
     if len(per) >= 2:
         md.append("## Labeller vs labeller\n")

@@ -1,0 +1,8 @@
+,n_opus_has_glm_lacks,over_anchoring,misinterpretation,knowledge_absence,spurious_association,memorized_retrieval,entity_or_register_association,statistical_or_lexical_artifact,no_focus_tag_added
+over_anchoring,83,,0.04819,0.03614,0.07229,0.06024,0.08434,0,0.7108
+misinterpretation,137,0.1387,,0.0219,0.1095,0.0219,0.1387,0.0292,0.5839
+knowledge_absence,41,0.02439,0.02439,,0.2927,0.02439,0.1463,0,0.5122
+spurious_association,112,0.1071,0.03571,0,,0.09821,0.1429,0.01786,0.6339
+memorized_retrieval,36,0,0.02778,0,0.2778,,0.2222,0,0.5
+entity_or_register_association,75,0.09333,0.02667,0.02667,0.1067,0.09333,,0,0.68
+statistical_or_lexical_artifact,283,0.0636,0.03887,0.003534,0.1131,0.09894,0.1378,,0.6042
