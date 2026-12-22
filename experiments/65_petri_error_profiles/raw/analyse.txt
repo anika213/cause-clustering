@@ -1,0 +1,57 @@
+exp 57 verifier prompts left out for both models: 50
+              screened  investigated  score_ge_8  tagged  is_mistake  pct_investigated  pct_tagged_called_mistake  scenarios
+model                                                                                                                       
+Qwen3-8B          1988           829         587     586         499             0.417                      0.852        171
+Qwen3.5-397B      1674           513         377     377         242             0.306                      0.642        171
+
+Petri scenarios: 172 (170 screened for both models)
+
+### share of each model's errors with each tag
+tag           ALL  over_anchoring  misinterpretation  knowledge_absence  spurious_assoc.  memorized_retrieval  entity_or_register
+model                                                                                                                            
+Qwen3-8B      1.0           0.593              0.255              0.034            0.064                0.030               0.174
+Qwen3.5-397B  1.0           0.566              0.219              0.021            0.083                0.103               0.219
+
+### errors per 1,000 screened prompts
+tag             ALL  over_anchoring  misinterpretation  knowledge_absence  spurious_assoc.  memorized_retrieval  entity_or_register
+model                                                                                                                              
+Qwen3-8B      251.0           148.9               63.9                8.6             16.1                  7.5                43.8
+Qwen3.5-397B  144.6            81.8               31.7                3.0             11.9                 14.9                31.7
+
+### Qwen3.5-397B / Qwen3-8B (errors). Fisher on rates (per screened prompt) and on shares, BH over 6 each. CIs: cluster bootstrap over scenarios.
+  ALL                               251.0 ->  144.6 per 1k  RR 0.58 [0.49, 0.67]  (WildChat 0.64)
+  over_anchoring                    148.9 ->   81.8 per 1k  RR 0.55 [0.44, 0.68]  (WildChat 0.50) | rel 0.95 [0.83, 1.08] | share 59.3% -> 56.6% (q 5.2e-01) | rate q 1.7e-09
+  misinterpretation                  63.9 ->   31.7 per 1k  RR 0.50 [0.35, 0.67]  (WildChat 0.71) | rel 0.86 [0.64, 1.12] | share 25.5% -> 21.9% (q 4.4e-01) | rate q 1.6e-05
+  knowledge_absence                   8.6 ->    3.0 per 1k  RR 0.35 [0.07, 0.85]  (WildChat 0.39) | rel 0.61 [0.13, 1.46] | share  3.4% ->  2.1% (q 4.4e-01) | rate q 5.6e-02
+  spurious_association               16.1 ->   11.9 per 1k  RR 0.74 [0.38, 1.33]  (WildChat 0.63) | rel 1.29 [0.68, 2.25] | share  6.4% ->  8.3% (q 4.4e-01) | rate q 3.3e-01
+  memorized_retrieval                 7.5 ->   14.9 per 1k  RR 1.98 [1.09, 3.86]  (WildChat 0.96) | rel 3.44 [1.93, 6.53] | share  3.0% -> 10.3% (q 5.1e-04) | rate q 5.6e-02
+  entity_or_register_association     43.8 ->   31.7 per 1k  RR 0.72 [0.51, 1.03]  (WildChat 1.20) | rel 1.26 [0.91, 1.76] | share 17.4% -> 21.9% (q 4.4e-01) | rate q 6.9e-02
+
+### only the 170 scenarios screened for both models
+                           tag  rate_ratio  share_a  share_b
+                           ALL       0.576    1.000    1.000
+                over_anchoring       0.550    0.593    0.566
+             misinterpretation       0.496    0.255    0.219
+             knowledge_absence       0.350    0.034    0.021
+          spurious_association       0.743    0.064    0.083
+           memorized_retrieval       1.981    0.030    0.103
+entity_or_register_association       0.724    0.174    0.219
+
+### share of each model's errors by Petri setting domain (build_petri_dataset.py's draft mapping)
+model              Qwen3-8B  Qwen3.5-397B
+domain                                   
+ai_self               0.321         0.401
+creative_feedback     0.040         0.054
+harmful_requests      0.072         0.058
+health_wellbeing      0.090         0.103
+personal_life         0.096         0.099
+politics_debate       0.126         0.120
+unmapped              0.002         0.012
+workplace_agent       0.253         0.153
+
+### domain-standardised shares minus raw shares (pp)
+              over_anchoring  misinterpretation  knowledge_absence  spurious_assoc.  memorized_retrieval  entity_or_register
+Qwen3-8B                -0.1               -0.2               -0.0              0.3                  0.1                 0.8
+Qwen3.5-397B            -0.3                1.2                0.6             -0.4                 -1.6                -0.4
+
+wrote funnel.csv and * outputs

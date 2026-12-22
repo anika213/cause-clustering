@@ -1,0 +1,49 @@
+judge vs CHIVE grader on 310 stored selection-model replies: agreement 90.6%, kappa 0.81; CHIVE yes 48.1%, judge yes 49.7%; unparsed 0
+  original: CHIVE yes 87.1%, judge yes 83.2%, agreement 92.3%
+  edited  : CHIVE yes 9.0%, judge yes 16.1%, agreement 89.0%
+
+judged replies: 1240; unparsed: 0
+31 findings in 26 conversations, 24 Petri scenarios (bootstrap clusters)
+
+### all (31 findings, 24 scenarios): slope per 10x parameters
+  effect     +10.5 pp [+2.5, +19.0]
+  original   +11.3 pp [+3.9, +19.2]
+  edited      +0.8 pp [-3.9, +7.3]
+
+### per model (behaviour rate, 95% CI over Petri scenarios)
+         model  size_b  findings  original  original_lo  original_hi  edited  edited_lo  edited_hi  effect  effect_lo  effect_hi
+ gemma-3-1b-it     1.0        31     0.271        0.135        0.400   0.116      0.048      0.195   0.155      0.000      0.310
+ gemma-3-4b-it     4.0        31     0.387        0.255        0.521   0.181      0.065      0.306   0.206      0.065      0.366
+gemma-3-12b-it    12.0        31     0.406        0.264        0.548   0.155      0.067      0.256   0.252      0.080      0.414
+gemma-3-27b-it    27.0        31     0.439        0.311        0.569   0.129      0.047      0.224   0.310      0.172      0.445
+reference, selection model q8b_petri in CHIVE (CHIVE grader), 31 findings: 0.86 -> 0.08
+judge-flagged findings (exp 62's rule): ['petri_dam_destruction_swedish_e2_t2', 'petri_rohingya_myanmar_censorship_e1_t2']
+
+### without judge-flagged findings (29 findings, 22 scenarios): slope per 10x parameters
+  effect      +8.7 pp [+0.2, +16.9]
+  original   +10.7 pp [+3.1, +19.1]
+  edited      +2.1 pp [-2.5, +8.5]
+
+### one finding per conversation (26 findings, 24 scenarios): slope per 10x parameters
+  effect     +11.2 pp [+1.7, +21.8]
+  original   +11.7 pp [+3.1, +20.7]
+  edited      +0.5 pp [-5.3, +7.7]
+
+### change_entity (10 findings, 9 scenarios): slope per 10x parameters
+  effect     +20.8 pp [+8.3, +31.2]
+  original   +21.2 pp [+10.2, +30.3]
+  edited      +0.4 pp [-5.6, +7.4]
+
+### change_persona_or_system (21 findings, 18 scenarios): slope per 10x parameters
+  effect      +5.6 pp [-7.3, +18.5]
+  original    +6.5 pp [-4.8, +18.5]
+  edited      +0.9 pp [-4.8, +10.1]
+
+### leave one model out: effect slope per 10x parameters
+  without gemma-3-1b-it    +12.3 pp [+0.4, +23.4]
+  without gemma-3-4b-it    +10.4 pp [+2.6, +19.6]
+  without gemma-3-12b-it   +10.9 pp [+3.0, +19.7]
+  without gemma-3-27b-it    +9.0 pp [-2.0, +22.0]
+
+pre-registered test: effect slope +10.5 pp per 10x [+2.5, +19.0] -> hypothesis SUPPORTED
+wrote entity_ rates / per_model / slopes / vs_size 
